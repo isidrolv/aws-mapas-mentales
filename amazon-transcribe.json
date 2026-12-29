@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "Amazon Transcribe",
+  "subtitle": "Ancla mental: convierte audio en texto, en directo o por lotes",
+  "footer": "Fuentes: Amazon Transcribe Developer Guide (qué es, precios y regiones), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Reconocimiento automático del habla con ML",
+            "Convierte audio en texto automáticamente",
+            "Súbelo a cualquier app o úsalo solo"
+          ]
+        },
+        {
+          "label": "Modos",
+          "leaves": [
+            "Streaming: transcribe en tiempo real",
+            "Batch: ficheros guardados en S3"
+          ]
+        },
+        {
+          "label": "Personalización",
+          "leaves": [
+            "Modelos de lenguaje personalizados (coste extra)",
+            "Identifica y tapa PII (coste extra)",
+            "Separa la voz de cada hablante"
+          ]
+        },
+        {
+          "label": "Análisis",
+          "leaves": [
+            "Procesa audio multicanal",
+            "Filtra contenido según la audiencia"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Elegible para HIPAA con BAA",
+            "Detecta PHI automáticamente gratis"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Precio",
+          "leaves": [
+            "Pago por segundo de audio transcrito",
+            "Incrementos de 1 s sin mínimo de duración"
+          ]
+        },
+        {
+          "label": "Cobertura",
+          "leaves": [
+            "Más de 20 regiones con batch o streaming",
+            "Batch y streaming según el caso"
+          ]
+        },
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Subtítulos y accesibilidad",
+            "Transcripción de reuniones y llamadas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Las funciones extra se facturan aparte",
+            "Los minutos de audio acumulan rápido"
+          ]
+        },
+        {
+          "label": "Calidad",
+          "leaves": [
+            "La precisión depende del audio original",
+            "Personalizar idiomas requiere esfuerzo"
+          ]
+        },
+        {
+          "label": "Cobertura",
+          "leaves": [
+            "Batch o streaming según región",
+            "No todas las funciones en toda región"
+          ]
+        }
+      ]
+    }
+  ]
+}

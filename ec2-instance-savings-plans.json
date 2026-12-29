@@ -1,0 +1,103 @@
+{
+  "lang": "es",
+  "title": "EC2 Instance Savings Plans",
+  "subtitle": "Ancla mental: máximo descuento a cambio de familia y región fijas",
+  "footer": "Fuentes: AWS Savings Plans User Guide (qué son, tipos de planes) y página oficial Compute and EC2 Instance Savings Plans Pricing, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Compromiso",
+          "leaves": [
+            "Compromiso en $/hora por 1 o 3 años",
+            "Familia de instancias concreta en una región",
+            "Ejemplo: m5 en Virginia del Norte"
+          ]
+        },
+        {
+          "label": "Cobertura",
+          "leaves": [
+            "Hasta 72 % de descuento sobre On-Demand",
+            "Se aplica automáticamente a esa familia",
+            "Uso extra se cobra a tarifa On-Demand"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Cualquier tamaño dentro de la familia",
+            "Cambia de SO o de tenancy",
+            "Entre zonas de disponibilidad de la región"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Recomendaciones en Cost Explorer",
+            "Todo, parcial o sin pago inicial",
+            "Precio fijo durante todo el plazo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Máximo ahorro",
+          "leaves": [
+            "El mayor descuento de los planes de cómputo",
+            "Ideal para familias de instancias estables"
+          ]
+        },
+        {
+          "label": "Sin rigidez diaria",
+          "leaves": [
+            "De c5.xlarge a c5.2xlarge libremente",
+            "De Windows a Linux sin perder el plan"
+          ]
+        },
+        {
+          "label": "Ecosistema",
+          "leaves": [
+            "Cubre EC2 en clústeres ECS, EKS y EMR",
+            "Vale para default, Dedicated y Host"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Compromiso rígido",
+          "leaves": [
+            "Atado a una familia y una región",
+            "Los términos no cambian tras la compra",
+            "Pagas el compromiso aunque no lo uses"
+          ]
+        },
+        {
+          "label": "Cobertura limitada",
+          "leaves": [
+            "Solo EC2: ni Fargate ni Lambda",
+            "Cargo de EKS no cubierto, solo sus EC2",
+            "Cuota Dedicated de $2/h sin descuento"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Instancias u-metal no cubiertas",
+            "Cambiar de familia exige otro plan",
+            "Sin descuento en otras regiones"
+          ]
+        }
+      ]
+    }
+  ]
+}

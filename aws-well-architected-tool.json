@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Well-Architected Tool",
+  "subtitle": "Ancla mental: revisa una carga frente a buenas prácticas de AWS",
+  "footer": "Fuente: AWS Well-Architected Tool User Guide, https://docs.aws.amazon.com/wellarchitected/latest/userguide/tool.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Revisión de cargas", "leaves": ["Documenta y revisa una carga de trabajo", "Plantea preguntas sobre decisiones de arquitectura", "Presenta un plan para mejorar la carga"]},
+      {"label": "Seis pilares", "leaves": ["Incluye excelencia operativa, seguridad y fiabilidad", "También rendimiento, costes y sostenibilidad", "Cada pilar reúne buenas prácticas de AWS"]},
+      {"label": "Lentes de revisión", "leaves": ["Las lentes adaptan las preguntas a un contexto", "Puedes definir lentes con prácticas propias", "Una carga puede revisarse con varias lentes"]},
+      {"label": "Seguimiento de cambios", "leaves": ["Los hitos registran estados de una revisión", "El panel ayuda a consultar riesgos identificados", "Se integra con Trusted Advisor y AppRegistry"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Método consistente", "leaves": ["Facilita conversar sobre decisiones técnicas", "Usa preguntas comunes entre equipos"]},
+      {"label": "Mejora continua", "leaves": ["Ayuda a priorizar riesgos de arquitectura", "Permite comparar revisiones mediante hitos"]},
+      {"label": "Gobernanza de cargas", "leaves": ["Apoya decisiones durante el ciclo del producto", "Permite documentar medidas para cada carga"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Revisión humana", "leaves": ["El equipo debe responder las preguntas", "El resultado depende de la información aportada"]},
+      {"label": "Acciones posteriores", "leaves": ["El plan señala mejoras; el equipo debe ejecutarlas", "Una revisión no es una auditoría de cumplimiento"]},
+      {"label": "Contexto y alcance", "leaves": ["Hay que definir la carga y elegir lentes adecuadas", "Las recomendaciones necesitan revisión contextual"]}
+    ]}
+  ]
+}

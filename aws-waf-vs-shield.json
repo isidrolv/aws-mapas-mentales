@@ -1,0 +1,121 @@
+{
+  "lang": "es",
+  "title": "AWS WAF vs. AWS Shield",
+  "subtitle": "Ancla mental: WAF filtra solicitudes; Shield protege contra DDoS",
+  "footer": "Fuentes: guía de AWS WAF y AWS Shield (qué es WAF, capítulo Shield, capacidades de Shield Advanced, cuotas de WAF) y precios oficiales de AWS WAF y AWS Shield, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "AWS WAF",
+          "leaves": [
+            "Inspecciona solicitudes HTTP y HTTPS",
+            "Bloquea inyección SQL y XSS mediante reglas",
+            "Se asocia a CloudFront, ALB y API Gateway",
+            "Reglas reutilizables en varias aplicaciones"
+          ]
+        },
+        {
+          "label": "Shield Standard",
+          "leaves": [
+            "Protege contra DDoS de capas 3 y 4",
+            "Automático y sin coste adicional",
+            "Mitiga SYN floods y reflexión UDP"
+          ]
+        },
+        {
+          "label": "Shield Advanced",
+          "leaves": [
+            "Amplía la protección DDoS a capa 7",
+            "Protege EC2, ELB, CloudFront, Route 53 y Global Accelerator",
+            "Mitigación automática de capa 7 con WAF"
+          ]
+        },
+        {
+          "label": "Cómo se combinan",
+          "leaves": [
+            "WAF filtra solicitudes; Shield absorbe DDoS",
+            "Advanced incluye WAF estándar en lo protegido",
+            "AWS recomienda usar ambos contra DDoS"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Reglas flexibles",
+          "leaves": [
+            "Filtra por IP, país, cabeceras y regex",
+            "Reglas gestionadas de AWS y Marketplace",
+            "Reglas por tasa frenan ráfagas por IP"
+          ]
+        },
+        {
+          "label": "Respuesta DDoS",
+          "leaves": [
+            "Standard: protección desde el primer día",
+            "Advanced: equipo SRT disponible 24/7",
+            "Advanced: créditos por picos de coste DDoS"
+          ]
+        },
+        {
+          "label": "Visibilidad",
+          "leaves": [
+            "WAF: métricas en tiempo real y muestras",
+            "Advanced: métricas e informes de ataques"
+          ]
+        },
+        {
+          "label": "Pruebas y bots",
+          "leaves": [
+            "Modo Count prueba reglas sin bloquear",
+            "CAPTCHA y Challenge reducen bots"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "WAF: $0,60 por millón de solicitudes",
+            "Advanced: $3.000/mes y compromiso anual",
+            "Bot Control y Fraud Control cuestan aparte",
+            "WAF cambia de tarifas el 1-feb-2027"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Standard no mitiga DDoS de capa 7",
+            "WAF solo inspecciona tráfico HTTP y HTTPS",
+            "Advanced cubre solo recursos elegibles de AWS"
+          ]
+        },
+        {
+          "label": "Cuotas de WAF",
+          "leaves": [
+            "Máximo 5.000 WCU por web ACL",
+            "Cuerpo: 8-16 KB por defecto, hasta 64 KB",
+            "Hasta 10 reglas por tasa por web ACL"
+          ]
+        },
+        {
+          "label": "Requisitos de Advanced",
+          "leaves": [
+            "Exige soporte Business o Enterprise",
+            "Renovación anual automática"
+          ]
+        }
+      ]
+    }
+  ]
+}

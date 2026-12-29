@@ -1,0 +1,110 @@
+{
+  "lang": "es",
+  "title": "Amazon MemoryDB",
+  "subtitle": "Ancla mental: base de datos primaria, entera en RAM y durable",
+  "footer": "Fuentes: Amazon MemoryDB Developer Guide (qué es, características y servicios relacionados), consultada el 28-dic-2026. En la guía del examen CLF-C02 aparece como Amazon MemoryDB for Redis.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Todos los datos viven en memoria",
+            "Compatible con Valkey y Redis OSS",
+            "Mismas estructuras de datos y comandos"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Lecturas en microsegundos",
+            "Escrituras de un dígito en milisegundos",
+            "Hasta 160 millones de TPS por clúster"
+          ]
+        },
+        {
+          "label": "Durabilidad",
+          "leaves": [
+            "Log transaccional Multi-AZ en disco",
+            "Failover automático y recuperación rápidas",
+            "Vale como base de datos primaria"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Escribe más añadiendo shards",
+            "Lee más añadiendo réplicas",
+            "Hasta 500 nodos y 100+ TB por clúster"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "TLS en tránsito y KMS en reposo",
+            "Usuarios y permisos con ACLs",
+            "Snapshots en S3 con 35 días de retención"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Simplicidad",
+          "leaves": [
+            "Migra apps Redis casi sin cambios",
+            "Sustituye el par caché + base de datos"
+          ]
+        },
+        {
+          "label": "Consistencia",
+          "leaves": [
+            "Read-after-write en el nodo primario",
+            "Réplicas con consistencia eventual"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Parcheo y upgrades gestionados por AWS",
+            "Integra CloudWatch, VPC, CloudTrail y SNS",
+            "Nodos Graviton2 disponibles"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Elegir bien",
+          "leaves": [
+            "No es un caché: para eso está ElastiCache",
+            "ElastiCache basta si aceleras otra BD",
+            "Brilla como BD primaria de baja latencia"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "100+ TB por clúster exigen réplica por shard",
+            "500 nodos como máximo por clúster"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Dimensionar shards y réplicas es cosa tuya",
+            "Integra CloudWatch para vigilar latencias"
+          ]
+        }
+      ]
+    }
+  ]
+}

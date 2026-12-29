@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "AWS Systems Manager",
+  "subtitle": "Ancla mental: opera tus nodos sin SSH ni bastiones",
+  "footer": "Fuentes: AWS Systems Manager User Guide (qué es, consola unificada, herramientas) y página oficial de precios de Systems Manager, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Gestión de nodos",
+          "leaves": [
+            "Nodos en AWS, on-prem y multicloud",
+            "Requieren SSM Agent y ser managed nodes",
+            "Vista central por cuenta, región y SO"
+          ]
+        },
+        {
+          "label": "Acceso seguro",
+          "leaves": [
+            "Session Manager sin puertos abiertos",
+            "Sin bastiones, SSH ni PowerShell remoto",
+            "Acceso just-in-time bajo petición"
+          ]
+        },
+        {
+          "label": "Automatización",
+          "leaves": [
+            "Run Command y Automation runbooks",
+            "Patch Manager para parches a escala",
+            "Diagnóstico de nodos no gestionados"
+          ]
+        },
+        {
+          "label": "Herramientas",
+          "leaves": [
+            "Parameter Store guarda configuración",
+            "Inventory, State Manager y Fleet Manager",
+            "OpsCenter para OpsItems e incidencias"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cero puertos de entrada abiertos",
+            "Menos privilegios permanentes (JIT)"
+          ]
+        },
+        {
+          "label": "Eficiencia",
+          "leaves": [
+            "Tareas comunes a miles de nodos",
+            "Consola unificada con diagnósticos"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Run Command y Session Manager gratis en EC2",
+            "Parameter Store estándar gratis",
+            "Sin mínimos ni compromisos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes por función",
+          "leaves": [
+            "Automation: $0,002 por paso",
+            "Parámetros avanzados: $0,05/mes cada uno",
+            "OpsCenter: $2,97 por 1.000 OpsItems"
+          ]
+        },
+        {
+          "label": "Híbrido y multicloud",
+          "leaves": [
+            "Session Manager: $0,05 por sesión",
+            "Run Command: $0,002 por invocación",
+            "JIT node access: $0,0137 por nodo/hora"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Sin SSM Agent no hay gestión",
+            "Pasos executeScript se cobran por segundo",
+            "Incident y Change Manager cerrados a nuevos"
+          ]
+        }
+      ]
+    }
+  ]
+}

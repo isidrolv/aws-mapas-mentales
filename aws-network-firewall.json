@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS Network Firewall",
+  "subtitle": "Ancla mental: el firewall gestionado que inspecciona el tráfico de tu VPC",
+  "footer": "Fuentes: AWS Network Firewall Developer Guide (qué es, versiones de política, reglas Suricata, inspección TLS, grupos gestionados y cuotas) y página de precios de AWS Network Firewall (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué protege",
+          "leaves": [
+            "Firewall gestionado con estado para tu VPC",
+            "Filtra el perímetro y también entre subredes",
+            "Inspección este-oeste y norte-sur con rutas"
+          ]
+        },
+        {
+          "label": "Motores y reglas",
+          "leaves": [
+            "Suricata, IPS libre, para las reglas con estado",
+            "Reglas sin estado: solo en políticas Classic",
+            "Next Generation: motor de firewall y motor IPS",
+            "Inspecciona el paquete entero, no solo cabeceras"
+          ]
+        },
+        {
+          "label": "Despliegue",
+          "leaves": [
+            "Un endpoint de firewall por zona de disponibilidad",
+            "Diriges el tráfico con tablas de rutas de la VPC",
+            "Routed firewall o NAT/Proxy firewall con NAT propio"
+          ]
+        },
+        {
+          "label": "Funciones extra",
+          "leaves": [
+            "Inspección TLS: descifra, inspecciona y recifra",
+            "Active threat defense: reglas de AWS que se actualizan",
+            "Logs de flujo y alertas hacia CloudWatch"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Gestionado",
+          "leaves": [
+            "Sin appliances que instalar ni parchear",
+            "Admite reglas Suricata que ya conoces",
+            "Se gestiona con Firewall Manager y Organizations"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Filtra por dominio, IP, protocolo y contenido",
+            "Detecta protocolos con estado sin mirar el puerto",
+            "Bloquea destinos maliciosos conocidos"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Hasta 100 Gbps por zona de disponibilidad",
+            "Puedes asociar endpoints en otras VPC"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "En N. Virginia: $0,395 por hora y $0,065 por GB",
+            "Inspección TLS y threat defense se pagan aparte",
+            "Filtrar tráfico de otra zona genera cargos cruzados"
+          ]
+        },
+        {
+          "label": "Complejidad de red",
+          "leaves": [
+            "Exige tocar las tablas de rutas de la VPC",
+            "La subred del firewall no admite otras cargas",
+            "El endpoint no filtra el tráfico de su propia subred"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "5 firewalls y 20 políticas por cuenta y Región",
+            "30.000 reglas con estado por política",
+            "20 grupos de reglas con estado por política"
+          ]
+        }
+      ]
+    }
+  ]
+}

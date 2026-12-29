@@ -1,0 +1,101 @@
+{
+  "lang": "es",
+  "title": "AWS Trusted Advisor",
+  "subtitle": "Ancla mental: un auditor que vigila tu cuenta y sugiere mejoras",
+  "footer": "Fuentes: AWS Support User Guide (AWS Trusted Advisor: categorías, checks, refresco y referencia de checks), páginas de AWS Trusted Advisor y FAQs de AWS Premium Support (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Categorías",
+          "leaves": [
+            "Coste, rendimiento, seguridad y tolerancia a fallos",
+            "También límites de servicio y excelencia operativa"
+          ]
+        },
+        {
+          "label": "Comprobaciones",
+          "leaves": [
+            "56 checks gratis para cualquier plan de soporte",
+            "Con planes Business+ o más: 482 checks en total",
+            "Cada check muestra estado y recomendación"
+          ]
+        },
+        {
+          "label": "Estados",
+          "leaves": [
+            "Acción recomendada en rojo",
+            "Investigación recomendada en amarillo",
+            "Sin problemas detectados en verde"
+          ]
+        },
+        {
+          "label": "Refresco",
+          "leaves": [
+            "Basic: el refresco es manual, check a check",
+            "Planes Business+: refresco automático semanal",
+            "En límites, el amarillo marca el 80 % del uso"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin coste",
+          "leaves": [
+            "No cuesta nada: viene con la cuenta AWS",
+            "Detecta recursos sin usar y ahorros posibles"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Avisa si el root no lleva MFA activada",
+            "Encuentra buckets S3 públicos y SG abiertos"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Mide el uso frente a los límites de cada servicio",
+            "Con planes premium: API y reglas EventBridge",
+            "Prioriza recomendaciones con equipo Enterprise"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Acceso",
+          "leaves": [
+            "Categorías completas exigen plan Business o superior",
+            "Basic solo ve 6 checks de seguridad y tolerancia"
+          ]
+        },
+        {
+          "label": "Frescura",
+          "leaves": [
+            "En Basic, sin refresco no verás los cambios",
+            "El uso de cuotas puede tardar hasta 24 h en actualizarse"
+          ]
+        },
+        {
+          "label": "Naturaleza",
+          "leaves": [
+            "Recomienda, pero no aplica ni corrige nada",
+            "El catálogo de checks lo define AWS, no el cliente",
+            "Es una foto puntual, no vigilancia continua"
+          ]
+        }
+      ]
+    }
+  ]
+}

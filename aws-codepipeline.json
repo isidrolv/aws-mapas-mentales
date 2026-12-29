@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS CodePipeline",
+  "subtitle": "Ancla mental: la cinta transportadora de tu CI/CD",
+  "footer": "Fuentes: AWS CodePipeline User Guide (conceptos: pipelines, etapas, acciones, ejecuciones y disparadores), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Estructura",
+          "leaves": [
+            "Pipeline: el flujo de lanzamiento automatizado",
+            "Stages: bloques como build o deploy",
+            "Acciones en serie o en paralelo por stage"
+          ]
+        },
+        {
+          "label": "Acciones",
+          "leaves": [
+            "Tipos: source, build, test, deploy, approval",
+            "Invoke para llamar funciones externas"
+          ]
+        },
+        {
+          "label": "Ejecuciones",
+          "leaves": [
+            "Cada ejecución tiene su ID y estados",
+            "Un stage procesa una ejecución a la vez",
+            "Modos: SUPERSEDED, PARALLEL o QUEUED"
+          ]
+        },
+        {
+          "label": "Disparadores",
+          "leaves": [
+            "Cambio de código o lanzamiento manual",
+            "Webhooks por tags, ramas o pull requests",
+            "CloudWatch Events con CodeCommit y S3"
+          ]
+        },
+        {
+          "label": "Artefactos",
+          "leaves": [
+            "Los artifacts pasan de acción en acción",
+            "Se copian al bucket de artifacts del pipeline"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Control del flujo",
+          "leaves": [
+            "Desactiva transiciones para frenar etapas",
+            "Conditions y rules como puertas de entrada"
+          ]
+        },
+        {
+          "label": "Recuperación",
+          "leaves": [
+            "Reintenta stages fallidos o haz rollback",
+            "La ejecución más nueva sustituye a la vieja"
+          ]
+        },
+        {
+          "label": "Variables",
+          "leaves": [
+            "Variables por pipeline o emitidas por acciones",
+            "Sobrescribe variables en cada ejecución"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Complejidad",
+          "leaves": [
+            "Stage bloqueado mientras ejecuta",
+            "Ejecuciones superseded no se pueden reintentar"
+          ]
+        },
+        {
+          "label": "Mantenimiento",
+          "leaves": [
+            "Inactivo 30 días: el polling se desactiva",
+            "Hay que migrar de polling a eventos"
+          ]
+        },
+        {
+          "label": "Aprendizaje",
+          "leaves": [
+            "Muchos conceptos: stages, rules, conditions",
+            "Ajustar disparadores de terceros lleva tiempo"
+          ]
+        }
+      ]
+    }
+  ]
+}

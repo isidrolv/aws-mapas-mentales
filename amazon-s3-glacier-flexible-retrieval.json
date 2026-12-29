@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "Amazon S3 Glacier Flexible Retrieval",
+  "subtitle": "Ancla mental: archivo económico que se restaura en minutos u horas",
+  "footer": "Fuente: Amazon S3 User Guide, https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Clase de archivo", "leaves": ["La clase S3 usa el identificador GLACIER", "Pensada para datos consultados pocas veces al año", "El objeto permanece dentro de un bucket S3"]},
+      {"label": "Modos de restauración", "leaves": ["Expedited suele tardar de 1 a 5 minutos", "Standard suele tardar de 3 a 5 horas", "Bulk suele tardar de 5 a 12 horas"]},
+      {"label": "Duración y metadatos", "leaves": ["La duración mínima de almacenamiento es de 90 días", "Cada objeto archivado añade 40 KB de metadatos", "De esos metadatos, 8 KB usan tarifa S3 Standard"]},
+      {"label": "Restauración previa", "leaves": ["El objeto archivado no se lee en tiempo real", "Una solicitud de restauración crea una copia temporal", "Bulk no tiene cargo de recuperación"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Archivo económico", "leaves": ["Se adapta a copias de seguridad de largo plazo", "Ofrece alternativas de recuperación por urgencia"]},
+      {"label": "Resiliencia S3", "leaves": ["Diseñada para 99,999999999 % de durabilidad", "Almacena datos en al menos tres zonas"]},
+      {"label": "Gestión integrada", "leaves": ["Puede gestionarse desde la consola S3", "S3 Lifecycle automatiza transiciones de objetos"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Espera de acceso", "leaves": ["La restauración debe completarse antes de leer", "Expedited depende de la capacidad disponible"]},
+      {"label": "Facturación adicional", "leaves": ["El borrado antes de 90 días incurre en cargos", "Los metadatos pesan más para objetos pequeños"]},
+      {"label": "Tamaño y transición", "leaves": ["No existe mínimo facturable de objeto para esta clase", "Lifecycle suele excluir objetos menores de 128 KB"]}
+    ]}
+  ]
+}

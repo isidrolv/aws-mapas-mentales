@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "AWS Security Hub",
+  "subtitle": "Ancla mental: un solo panel para tu postura de seguridad",
+  "footer": "Fuentes: AWS Security Hub CSPM User Guide (introducción, beneficios, AWS Config) y página oficial de precios de AWS Security Hub, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Postura y cumplimiento",
+          "leaves": [
+            "Comprueba controles de seguridad automáticamente",
+            "Estándares FSBP, CIS, PCI DSS y NIST",
+            "Puntuación y recursos que requieren atención"
+          ]
+        },
+        {
+          "label": "Agregación",
+          "leaves": [
+            "Hallazgos de GuardDuty, Inspector y Macie",
+            "También de productos de terceros",
+            "Formato estándar ASFF"
+          ]
+        },
+        {
+          "label": "Automatización",
+          "leaves": [
+            "Reglas para actualizar o suprimir hallazgos",
+            "Respuestas automáticas con EventBridge",
+            "Acciones personalizadas de remediación"
+          ]
+        },
+        {
+          "label": "Organización",
+          "leaves": [
+            "Vista consolidada multicuenta",
+            "Agregación entre regiones",
+            "Consola unificada e integraciones sin coste"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Un solo cristal",
+          "leaves": [
+            "Prioriza lo importante entre fuentes",
+            "Menos esfuerzo de recolección"
+          ]
+        },
+        {
+          "label": "Cumplimiento continuo",
+          "leaves": [
+            "Chequeos automáticos y puntuación",
+            "30 días de prueba gratis"
+          ]
+        },
+        {
+          "label": "Precio simple",
+          "leaves": [
+            "Consola y agregación sin coste",
+            "Essentials: precio por recurso monitorizado",
+            "Sin compromisos iniciales"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "Essentials: $3,75 por unidad de recurso/mes",
+            "Lambda 1/12, ECR 1/18 e IAM 1/125 de unidad",
+            "Threat analytics y Extended se cobran aparte"
+          ]
+        },
+        {
+          "label": "Requisitos",
+          "leaves": [
+            "La mayoría de controles exigen AWS Config",
+            "CIS completo requiere todas las regiones",
+            "Solo hallazgos posteriores a activarlo"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Extended requiere el plan Essentials",
+            "Add-ons fuera de la prueba Essentials",
+            "Hallazgos solo de tu región de activación"
+          ]
+        }
+      ]
+    }
+  ]
+}

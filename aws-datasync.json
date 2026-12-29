@@ -1,0 +1,117 @@
+{
+  "lang": "es",
+  "title": "AWS DataSync",
+  "subtitle": "Ancla mental: mover datos de local a AWS sin fricción",
+  "footer": "Fuentes: AWS DataSync User Guide (qué es y quotas) y AWS DataSync pricing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué hace",
+          "leaves": [
+            "Transfiere archivos y objetos por la red",
+            "Hacia AWS, de AWS y entre nubes ajenas"
+          ]
+        },
+        {
+          "label": "Orígenes locales",
+          "leaves": [
+            "NFS, SMB, HDFS y almacenamiento de objetos",
+            "El agente corre en tus máquinas locales"
+          ]
+        },
+        {
+          "label": "Destinos AWS",
+          "leaves": [
+            "S3, EFS y FSx para archivos",
+            "FSx Windows, Lustre, OpenZFS y ONTAP"
+          ]
+        },
+        {
+          "label": "Otras nubes",
+          "leaves": [
+            "Google Cloud Storage y Azure Blob",
+            "Wasabi, R2, B2, OCI y más proveedores"
+          ]
+        },
+        {
+          "label": "Modos y límites",
+          "leaves": [
+            "Basic: 50 M de objetos por tarea local-AWS",
+            "Enhanced: prácticamente ilimitados",
+            "Hasta 10 Gbps por tarea con agente",
+            "Soporta copias incrementales con cambios"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Velocidad",
+          "leaves": [
+            "Protocolo propio y arquitectura multi-hilo",
+            "Acelera migraciones y réplicas recurrentes"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cifrado y validación de integridad incluidos",
+            "Puntos de acceso VPC para evitar internet",
+            "Acceso a AWS con roles IAM"
+          ]
+        },
+        {
+          "label": "Automatización",
+          "leaves": [
+            "Tareas programadas para réplica continua",
+            "Automatiza infraestructura y proceso de copia"
+          ]
+        },
+        {
+          "label": "Casos",
+          "leaves": [
+            "Archivar datos fríos en S3 Glacier",
+            "Alimentar data lakes y análisis en la nube",
+            "Sincronizar sistemas de ficheros de standby"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Límites",
+          "leaves": [
+            "Basic: 25 M de objetos por tarea entre AWS",
+            "Máximo 50 ejecuciones en cola por tarea",
+            "Sin agente, el máximo es 5 Gbps"
+          ]
+        },
+        {
+          "label": "Costes",
+          "leaves": [
+            "Cobra $0.015/GB y $0.55 por ejecución Enhanced",
+            "Suma cargos de S3, EFS y transferencia",
+            "Usar PrivateLink con tu agente añade cargos"
+          ]
+        },
+        {
+          "label": "Restricciones",
+          "leaves": [
+            "Ruta de fichero de hasta 4.096 bytes",
+            "Componente de ruta de hasta 255 bytes",
+            "Cupo por defecto: 100 tareas por cuenta y región"
+          ]
+        }
+      ]
+    }
+  ]
+}

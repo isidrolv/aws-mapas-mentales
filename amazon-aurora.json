@@ -1,0 +1,114 @@
+{
+  "lang": "es",
+  "title": "Amazon Aurora",
+  "subtitle": "Ancla mental: disco y procesador por separado",
+  "footer": "Fuentes: Amazon Aurora User Guide (clusters, alta disponibilidad, Serverless v2, escalabilidad) y página de precios de Amazon RDS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Arquitectura",
+          "leaves": [
+            "Computo y almacenamiento separados por diseño",
+            "Volumen de cluster con copia en cada AZ",
+            "6 copias de los datos en 3 AZ, síncronas"
+          ]
+        },
+        {
+          "label": "Instancias",
+          "leaves": [
+            "1 escribidor y hasta 15 lectores por cluster",
+            "Los lectores comparten el storage del escribidor",
+            "El endpoint de cluster apunta siempre al primario"
+          ]
+        },
+        {
+          "label": "Failover",
+          "leaves": [
+            "Automático, restaurado en menos de 60 s",
+            "Prioridad de promoción de 0 a 15",
+            "Sin lectores, el primario se repara en <10 min"
+          ]
+        },
+        {
+          "label": "Serverless v2",
+          "leaves": [
+            "1 ACU equivale a 2 GiB de memoria más CPU",
+            "Rango de 0 a 384 ACU en pasos de 0,5",
+            "Escala sin cortar conexiones; a 0 en reposo"
+          ]
+        },
+        {
+          "label": "Variantes",
+          "leaves": [
+            "Compatibles con MySQL y PostgreSQL",
+            "El storage crece solo, sin reprovisionar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Lecturas",
+          "leaves": [
+            "Hasta 15 réplicas con retardo de milisegundos",
+            "El endpoint de lectores reparte las consultas"
+          ]
+        },
+        {
+          "label": "Fiabilidad",
+          "leaves": [
+            "Tolera perder una AZ sin perder datos",
+            "Los datos aguantan aunque fallen las instancias"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas una sola copia del almacenamiento",
+            "Serverless: solo por ACU-hora en uso activo"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Sin I/O freezes ni picos en los backups",
+            "Escalas el compute en minutos, sin reinstalar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Versiones",
+          "leaves": [
+            "Serverless al tope exige versiones recientes",
+            "La plataforma limita el rango de escala"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "El failover corta lecturas y escrituras",
+            "Sin lectores no hay failover, solo reparación"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Multi-región: hay que montar Global Database",
+            "El volumen de cluster no pasa de 256 TiB"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "lang": "es",
+  "title": "Amazon S3",
+  "subtitle": "Ancla mental: objetos en buckets con once nueves de durabilidad",
+  "footer": "Fuentes: Amazon S3 User Guide (What is Amazon S3, versioning, replication, storage classes, lifecycle y default encryption), Amazon S3 Pricing y Amazon S3 Storage Classes (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Estructura",
+          "leaves": [
+            "Bucket: contenedor con nombre único global y región fija",
+            "Objeto: datos y metadatos que se identifican por su clave",
+            "Objeto único de hasta 48,8 TiB; multiparte desde 100 MB"
+          ]
+        },
+        {
+          "label": "Clases y ciclo",
+          "leaves": [
+            "S3 Standard es la clase por defecto al subir objetos",
+            "Un bucket puede mezclar clases de almacenamiento distintas",
+            "S3 Lifecycle mueve o expira objetos según reglas"
+          ]
+        },
+        {
+          "label": "Versionado",
+          "leaves": [
+            "Desactivado por defecto y se activa a nivel de bucket",
+            "Cada cambio guarda una versión con su ID recuperable",
+            "Borrar sin versiones activas deja un marcador de borrado"
+          ]
+        },
+        {
+          "label": "Replicación",
+          "leaves": [
+            "CRR copia entre regiones; SRR copia en la misma región",
+            "La replicación en vivo solo copia objetos nuevos o cambiados",
+            "RTC replica el 99,99 % en 15 minutos con SLA"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Buckets y objetos son privados por defecto al crearse",
+            "Permisos con IAM, políticas de bucket y puntos de acceso",
+            "Object Lock retiene objetos con modelo WORM inmutable",
+            "SSE-S3 cifra automáticamente las cargas nuevas sin coste"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Sirve para data lakes, backup, archivo y sitios web",
+            "Escala sin aprovisionar servidores ni discos",
+            "Se integra con analítica, IoT y aplicaciones móviles"
+          ]
+        },
+        {
+          "label": "Automatización",
+          "leaves": [
+            "Lifecycle mueve datos a clases más frías sin código",
+            "S3 Batch Operations aplica acciones a gran escala"
+          ]
+        },
+        {
+          "label": "Resistencia",
+          "leaves": [
+            "Durabilidad diseñada del 99,999999999 % (11 nueves)",
+            "Replica los datos en al menos tres zonas de disponibilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes variables",
+          "leaves": [
+            "Se paga por almacenamiento, peticiones y salida de datos",
+            "Guardar varias versiones multiplica el almacenamiento facturado",
+            "La transferencia entre regiones para CRR añade coste"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "El versionado activado no vuelve al estado sin versionar",
+            "Servir contenido público exige ajustar Block Public Access"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Las políticas de bucket admiten como máximo 20 KB",
+            "Cada parte de una carga multiparte mide al menos 5 MiB"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "lang": "es",
+  "title": "Amazon Lex",
+  "subtitle": "Ancla mental: chatbots de voz y texto que entienden la intención",
+  "footer": "Fuentes: Amazon Lex V2 Developer Guide (qué es, casos de uso, integraciones y precios), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Motores",
+          "leaves": [
+            "Reconocimiento de voz (ASR) integrado",
+            "Comprensión de lenguaje natural (NLU)",
+            "Detecta la intención del usuario y sus slots"
+          ]
+        },
+        {
+          "label": "Construcción",
+          "leaves": [
+            "El bot se construye, prueba y publica en consola",
+            "Ramas condicionales sin código Lambda"
+          ]
+        },
+        {
+          "label": "IA asistida",
+          "leaves": [
+            "Assisted NLU: un LLM mejora la clasificación",
+            "Vocabularios propios en 17 idiomas extra"
+          ]
+        },
+        {
+          "label": "Alta disponibilidad",
+          "leaves": [
+            "Multi-Region Replication para bots globales",
+            "Un mismo bot para voz y texto"
+          ]
+        },
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Soporte al cliente con paso a agentes humanos",
+            "Citas, reservas y recordatorios",
+            "Helpdesk interno: contraseñas y tickets"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin equipo de ML",
+          "leaves": [
+            "Con frases de ejemplo basta para empezar",
+            "Lex gestiona el diálogo y ajusta respuestas"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Lambda aporta la lógica de negocio al bot",
+            "Conecta con Connect, Comprehend y Kendra",
+            "Slack, Teams, WhatsApp o Messenger"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pago solo por peticiones de texto o de voz",
+            "Free tier para probar sin inversión inicial"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Escalado automático sin aprovisionar nada",
+            "Publica en web, móvil y plataformas de chat"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Diseño",
+          "leaves": [
+            "Intents y slots exigen diseño cuidadoso",
+            "Las conversaciones complejas acaban en código",
+            "Afinar el bot lleva iteraciones de prueba"
+          ]
+        },
+        {
+          "label": "Coste de peticiones",
+          "leaves": [
+            "Cada petición se cobra: los picos suben el coste",
+            "Las solicitudes pueden ser de voz o de texto"
+          ]
+        },
+        {
+          "label": "Funciones disponibles",
+          "leaves": [
+            "No todas las funciones están en todos los idiomas",
+            "Ramas condicionales: bots tras el 17-ago-2022"
+          ]
+        }
+      ]
+    }
+  ]
+}

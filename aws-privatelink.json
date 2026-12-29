@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS PrivateLink",
+  "subtitle": "Ancla mental: acceso privado a servicios, sin salir a internet",
+  "footer": "Fuentes: guía de AWS PrivateLink (qué es, conceptos, endpoints de interfaz) y página oficial de precios de PrivateLink, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Conexión privada",
+          "leaves": [
+            "Conecta tu VPC a servicios por IP privada",
+            "Sin IGW, NAT, IP pública ni VPN",
+            "El tráfico no sale de la red de AWS"
+          ]
+        },
+        {
+          "label": "Tipos de endpoints",
+          "leaves": [
+            "Interface: servicios AWS, SaaS y otras cuentas",
+            "Resource y Tunnel: recursos y segmentos CIDR",
+            "Gateway Load Balancer: appliances de seguridad",
+            "Gateway (S3/DynamoDB) no usa PrivateLink"
+          ]
+        },
+        {
+          "label": "Cómo se accede",
+          "leaves": [
+            "Una ENI con IP privada por subred",
+            "DNS privado resuelve el nombre del servicio",
+            "Security groups y endpoint policies controlan"
+          ]
+        },
+        {
+          "label": "Compartir servicios",
+          "leaves": [
+            "El proveedor publica un endpoint service con LB",
+            "Permisos por principal; acepta o rechaza conexiones",
+            "Endpoints de interfaz también entre regiones"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Reduce la superficie expuesta a internet",
+            "Controlas qué endpoints son alcanzables",
+            "Endpoint policies limitan principals IAM"
+          ]
+        },
+        {
+          "label": "Simplicidad",
+          "leaves": [
+            "Como si el servicio estuviera en tu VPC",
+            "DNS privado con los mismos nombres públicos",
+            "Se crea con consola, CLI o CloudFormation"
+          ]
+        },
+        {
+          "label": "Escenarios híbridos",
+          "leaves": [
+            "Acceso desde on-premises a servicios",
+            "Compartir servicios entre cuentas y partners"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "Cargo por hora por endpoint y AZ",
+            "Datos: $0,01 por GB (primer PB)",
+            "Entre regiones: $0,05/h por región remota"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "El proveedor debe aceptar la conexión",
+            "DNS privado exige DNS hostnames y resolution",
+            "Los endpoints no responden a ping (ICMP)"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Una subred por AZ, no varias",
+            "No se crean en subredes compartidas",
+            "El endpoint service requiere load balancer"
+          ]
+        }
+      ]
+    }
+  ]
+}

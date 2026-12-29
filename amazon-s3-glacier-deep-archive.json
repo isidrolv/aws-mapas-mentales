@@ -1,0 +1,110 @@
+{
+  "lang": "es",
+  "title": "Amazon S3 Glacier Deep Archive",
+  "subtitle": "Ancla mental: el archivo más barato, recuperable en horas",
+  "footer": "Fuentes: Amazon S3 User Guide (Understanding S3 Glacier storage classes y Understanding and managing Amazon S3 storage classes), Amazon S3 storage classes y Amazon S3 Pricing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Clase de archivo",
+          "leaves": [
+            "La opción de almacenamiento más barata de AWS",
+            "Durabilidad del 99,999999999 % en 3 o más zonas",
+            "Disponibilidad del 99,99 % tras restaurar el objeto",
+            "Recargo por cada GB de datos recuperados"
+          ]
+        },
+        {
+          "label": "Restauración",
+          "leaves": [
+            "Es archivo: no hay acceso en tiempo real",
+            "RestoreObject crea una copia temporal para leer",
+            "Standard: dentro de 12 horas; Bulk: dentro de 48"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Duración mínima de almacenamiento: 180 días",
+            "Añade 40 KB de metadatos facturados por objeto",
+            "Sin tier expedited: solo Standard y Bulk"
+          ]
+        },
+        {
+          "label": "Uso recomendado",
+          "leaves": [
+            "Para cumplir normas que exigen conservar datos años",
+            "Pensada para retener datos de 7 a 10 años o más",
+            "Alternativa gestionada a las cintas magnéticas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Ahorro",
+          "leaves": [
+            "Almacena a largo plazo al coste más bajo del cloud",
+            "La recuperación Bulk cuesta una fracción de la Standard"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Ideal para conservación digital con retención multi-anual",
+            "Sirve también para backup y recuperación ante desastres"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Se gestiona con las API y funciones de S3",
+            "Carga directa con PUT y migración por S3 Lifecycle",
+            "También se restaura con S3 Batch Operations"
+          ]
+        },
+        {
+          "label": "Resiliencia",
+          "leaves": [
+            "Misma durabilidad y resiliencia que S3 Standard",
+            "Resistente a la pérdida física de una zona de disponibilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Restricciones",
+          "leaves": [
+            "Borrar antes de 180 días cobra el tiempo que falta",
+            "El prorrateo castiga si rotas datos con frecuencia",
+            "Con miles de objetos pequeños, los 40 KB encarecen"
+          ]
+        },
+        {
+          "label": "Acceso",
+          "leaves": [
+            "Leer un objeto exige esperar de 12 a 48 horas",
+            "La copia restaurada se paga a tarifa de S3 Standard"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Inútil si la aplicación necesita lecturas frecuentes",
+            "La copia temporal expira y hay que restaurar de nuevo"
+          ]
+        }
+      ]
+    }
+  ]
+}

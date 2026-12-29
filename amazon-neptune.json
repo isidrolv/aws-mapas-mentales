@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "Amazon Neptune",
+  "subtitle": "Ancla mental: grafo gestionado para datos muy conectados",
+  "footer": "Fuentes: Amazon Neptune User Guide (What Is Amazon Neptune: introducción, componentes, réplicas, disponibilidad, seguridad) y página de producto Amazon Neptune (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Grafo",
+          "leaves": [
+            "Billones de relaciones, consultas en milisegundos",
+            "Modelo propiedad: Gremlin y openCypher",
+            "Modelo RDF: consultas SPARQL"
+          ]
+        },
+        {
+          "label": "Cluster",
+          "leaves": [
+            "Un primario escribe; hasta 15 réplicas leen",
+            "El volumen replica los datos entre varias AZs",
+            "Las réplicas pueden estar en AZs distintas"
+          ]
+        },
+        {
+          "label": "Almacenamiento",
+          "leaves": [
+            "SSD virtualizada: tolerante a fallos, autocurativa",
+            "Los fallos de disco se reparan sin corte",
+            "Backups continuos a S3 y punto en el tiempo"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cifrado en reposo con claves KMS",
+            "Cifrado en tránsito y aislamiento en VPC"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Modelado",
+          "leaves": [
+            "Lo que en SQL es un enredo, en grafo es un salto",
+            "Reduce la complejidad del código de la app"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Consultas de grafo con latencia de milisegundos",
+            "Diseñado para más de 99,99 % de disponibilidad"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Sin hardware, parches ni configuración manual",
+            "Tras un crash, se reinicia sin reconstruir caché"
+          ]
+        },
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Recomendadores, fraude y grafos de conocimiento",
+            "Descubrimiento de fármacos y seguridad de red"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Modelo fijo",
+          "leaves": [
+            "El modelo (propiedad o RDF) se fija al crear",
+            "Un clúster no combina ambos modelos"
+          ]
+        },
+        {
+          "label": "Especialización",
+          "leaves": [
+            "SPARQL y Gremlin hay que aprenderlos de verdad",
+            "Sin experiencia en grafos, el diseño se alarga"
+          ]
+        },
+        {
+          "label": "Escritura",
+          "leaves": [
+            "Todas las escrituras pasan por el primario",
+            "Las réplicas solo leen, no escriben",
+            "Hasta 15 réplicas por clúster: más, no se puede"
+          ]
+        }
+      ]
+    }
+  ]
+}

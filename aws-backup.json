@@ -1,0 +1,101 @@
+{
+  "lang": "es",
+  "title": "AWS Backup",
+  "subtitle": "Ancla mental: una sola política de copias para todos tus servicios",
+  "footer": "Fuentes: AWS Backup Developer Guide (qué es, opciones de planes, bóvedas, Vault Lock y recursos admitidos) y AWS Backup pricing (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué centraliza",
+          "leaves": [
+            "Copias de EC2, EBS, RDS, EFS, S3, DynamoDB y FSx",
+            "También VMware, NAS, SQL Server y Oracle locales",
+            "No gobierna las copias que hagas fuera del servicio"
+          ]
+        },
+        {
+          "label": "Planes y reglas",
+          "leaves": [
+            "Un plan define frecuencia, ventana y retención",
+            "Retención de snapshots: de 1 día a 100 años",
+            "Copias continuas con PITR: retención de 1 a 35 días"
+          ]
+        },
+        {
+          "label": "Bóvedas",
+          "leaves": [
+            "Contenedor con clave KMS y política de acceso",
+            "El contenido de cada copia es inmutable",
+            "Vault Lock en modo gobernanza o cumplimiento"
+          ]
+        },
+        {
+          "label": "Copias y ciclo",
+          "leaves": [
+            "Copia entre regiones y entre cuentas de la organización",
+            "Pasa de almacenamiento caliente a frío según tu regla",
+            "En frío, la retención mínima es de 90 días"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Un solo sitio",
+          "leaves": [
+            "Consola, API y CLI para todos los servicios",
+            "Panel con el estado de copias y restauraciones"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Audit Manager con controles e informes diarios",
+            "Vault Lock impide borrar copias, incluso a root"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Aplica planes por etiqueta a grupos de recursos",
+            "Políticas entre cuentas con AWS Organizations"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas almacenamiento, restauración y transferencia",
+            "Probar una restauración se cobra por punto de recuperación"
+          ]
+        },
+        {
+          "label": "Copias completas",
+          "leaves": [
+            "No todos los recursos admiten copias incrementales",
+            "En esos casos cada copia es completa y encarece"
+          ]
+        },
+        {
+          "label": "Solapamientos",
+          "leaves": [
+            "Algunos servicios ya tienen su propio backup nativo",
+            "Puedes acabar pagando dos veces por lo mismo",
+            "Ya en frío, no puedes cambiar la regla de transición"
+          ]
+        }
+      ]
+    }
+  ]
+}

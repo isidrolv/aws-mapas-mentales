@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "title": "Amazon Lightsail",
+  "subtitle": "Ancla mental: un VPS de precio fijo para tu primera web",
+  "footer": "Fuentes: Amazon Lightsail User Guide (What is Amazon Lightsail) y página de precios de Amazon Lightsail (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "La forma más fácil de empezar en AWS",
+            "VPS, bases de datos y CDN en un panel",
+            "Para webs y proyectos personales"
+          ]
+        },
+        {
+          "label": "Planes",
+          "leaves": [
+            "Precio mensual fijo y predecible",
+            "Todo incluido: RAM, vCPU, SSD y tráfico",
+            "Linux desde 5 USD/mes con IPv4"
+          ]
+        },
+        {
+          "label": "Catálogo",
+          "leaves": [
+            "Instancias con firewall integrado",
+            "Bases de datos MySQL y PostgreSQL",
+            "Balanceadores, CDN y bucket de objetos",
+            "Contenedores y discos SSD de bloque"
+          ]
+        },
+        {
+          "label": "Apps de un clic",
+          "leaves": [
+            "WordPress, LAMP o Windows listos",
+            "IP estática y DNS incluidos de serie"
+          ]
+        },
+        {
+          "label": "Conexión con AWS",
+          "leaves": [
+            "VPC peering con 90+ servicios AWS",
+            "Gestión por consola, API o agente IA"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Simplicidad",
+          "leaves": [
+            "Un servidor funcionando en minutos",
+            "Presupuesto cerrado: sin sorpresas",
+            "Sin la curva de aprendizaje de EC2"
+          ]
+        },
+        {
+          "label": "Todo incluido",
+          "leaves": [
+            "SSH y RDP de un clic en el navegador",
+            "Monitoreo del servidor incluido",
+            "Snapshots manuales y automáticos"
+          ]
+        },
+        {
+          "label": "Crecimiento",
+          "leaves": [
+            "Crece con discos, snapshots y balanceador",
+            "Base de datos con plan de alta disponibilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Techo técnico",
+          "leaves": [
+            "Planes fijos: menos opciones que EC2",
+            "Pensado para proyectos simples"
+          ]
+        },
+        {
+          "label": "Tarifas variables",
+          "leaves": [
+            "El tráfico extra se paga como excedente",
+            "Windows cuesta casi el doble al mes"
+          ]
+        },
+        {
+          "label": "Copias y discos",
+          "leaves": [
+            "Los discos adicionales tienen coste",
+            "Las instantáneas almacenadas se facturan"
+          ]
+        }
+      ]
+    }
+  ]
+}

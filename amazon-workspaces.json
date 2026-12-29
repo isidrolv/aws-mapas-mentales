@@ -1,0 +1,100 @@
+{
+  "lang": "es",
+  "title": "Amazon WorkSpaces",
+  "subtitle": "Ancla mental: escritorios virtuales completos, desde la nube",
+  "footer": "Fuentes: Página de producto de Amazon WorkSpaces (beneficios, familia de productos y casos de uso), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "VDI totalmente gestionado en la nube",
+            "Entornos de trabajo para personas y agentes IA",
+            "Sin infraestructura on-prem que mantener"
+          ]
+        },
+        {
+          "label": "Pago",
+          "leaves": [
+            "Mensual o por hora, según uso",
+            "Sin contratos obligatorios"
+          ]
+        },
+        {
+          "label": "Familia",
+          "leaves": [
+            "DaaS: escritorios gestionados a escala",
+            "WorkSpaces Applications (antes AppStream 2.0)",
+            "Secure Browser (antes WorkSpaces Web)",
+            "VDI partners: tu software favorito en AWS"
+          ]
+        },
+        {
+          "label": "Garantías",
+          "leaves": [
+            "SLA de 99,9 % con respaldo financiero",
+            "19 regiones para servicios DaaS"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Los datos nunca tocan el dispositivo",
+            "Misma identidad y control para IA y personas"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Tamaño por rol: diseño o desarrollo",
+            "Escalado según la demanda"
+          ]
+        },
+        {
+          "label": "Casos",
+          "leaves": [
+            "Trabajo remoto e híbrido",
+            "Empleados temporales sin equipos propios",
+            "Agentes de contact center remotos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "El coste mensual suma por usuario",
+            "Instancias grandes para gráficos: más caro"
+          ]
+        },
+        {
+          "label": "Red",
+          "leaves": [
+            "Sin buena conexión no hay buena experiencia",
+            "La latencia manda en el día a día"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Administrar directorio y usuarios es tuyo",
+            "La familia de productos añade decisiones"
+          ]
+        }
+      ]
+    }
+  ]
+}

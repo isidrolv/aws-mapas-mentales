@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "AWS Artifact",
+  "subtitle": "Ancla mental: los papeles de cumplimiento de AWS, a un clic",
+  "footer": "Fuentes: AWS Artifact User Guide (qué es, gestión de acuerdos y precios), AWS Artifact FAQs y página de producto de AWS Artifact (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Informes",
+          "leaves": [
+            "Descargas bajo demanda de documentos de seguridad",
+            "ISO, PCI y SOC, más certificaciones de acreditadoras",
+            "También informes de ISV de AWS Marketplace"
+          ]
+        },
+        {
+          "label": "Acuerdos",
+          "leaves": [
+            "Revisas, aceptas y sigues el estado de tus acuerdos",
+            "BAA para HIPAA y anexos de brecha de datos",
+            "Acuerdo de cuenta o acuerdo de organización"
+          ]
+        },
+        {
+          "label": "Organización",
+          "leaves": [
+            "La cuenta de administración acepta para todas",
+            "Cada cuenta puede aceptar su propio acuerdo",
+            "Exige Organizations con todas las funciones"
+          ]
+        },
+        {
+          "label": "Acceso",
+          "leaves": [
+            "Portal de autoservicio dentro de la consola",
+            "Hay que aceptar el NDA de Artifact para descargar",
+            "Assurance Assistant: respuestas con IA a dudas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Autoservicio",
+          "leaves": [
+            "Sin abrir casos ni esperar a Soporte",
+            "Descargas ilimitadas, todas las veces que quieras",
+            "Notificaciones de documentos nuevos o actualizados"
+          ]
+        },
+        {
+          "label": "Auditoría",
+          "leaves": [
+            "Entregas los informes a auditores o reguladores",
+            "Incluyen guías de responsabilidad compartida",
+            "Puedes dar acceso limitado a un auditor con IAM"
+          ]
+        },
+        {
+          "label": "Ahorro",
+          "leaves": [
+            "Un acuerdo aceptado cubre toda la organización",
+            "Gratuito para cualquier cuenta de AWS"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Acredita a AWS, no a tu propia arquitectura",
+            "Tú respondes por el cumplimiento de tu empresa",
+            "Los informes de ISV requieren Vendor Insights"
+          ]
+        },
+        {
+          "label": "Confidencialidad",
+          "leaves": [
+            "Cada acuerdo es confidencial: no se comparte fuera",
+            "Compartir un informe depende de sus términos",
+            "El NDA de Artifact se acepta aparte del de Amazon"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Al salir de la organización, pierdes el acuerdo",
+            "Las cuentas miembro no reciben aviso al salir",
+            "No puedes aceptar un acuerdo para solo algunas cuentas"
+          ]
+        }
+      ]
+    }
+  ]
+}

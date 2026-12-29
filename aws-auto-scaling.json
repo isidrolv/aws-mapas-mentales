@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Auto Scaling",
+  "subtitle": "Ancla mental: ajusta capacidad cuando cambia la demanda",
+  "footer": "Fuente: Amazon EC2 Auto Scaling User Guide, https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Grupos de instancias", "leaves": ["Un Auto Scaling group reúne instancias EC2", "Define capacidad mínima, deseada y máxima", "Usa una plantilla para lanzar instancias"]},
+      {"label": "Políticas de escalado", "leaves": ["Puede añadir o quitar capacidad según la demanda", "Admite seguimiento de objetivos y previsiones", "También permite modificar capacidad manualmente"]},
+      {"label": "Salud y equilibrio", "leaves": ["Sustituye instancias que no superan sus controles", "Puede distribuir instancias entre varias zonas", "Registra instancias sanas en el balanceador"]},
+      {"label": "Opciones de compra", "leaves": ["Un grupo puede combinar tipos de instancia", "Puede usar instancias On-Demand y Spot", "Capacity Rebalancing ayuda ante riesgo Spot"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Elasticidad automática", "leaves": ["Añade capacidad para atender picos de carga", "Reduce capacidad cuando la demanda disminuye"]},
+      {"label": "Mayor disponibilidad", "leaves": ["Reemplaza instancias EC2 deterioradas", "Varias zonas ayudan a resistir un fallo local"]},
+      {"label": "Coste del servicio", "leaves": ["EC2 Auto Scaling no añade tarifa propia", "Se pagan EC2, EBS y otros recursos utilizados"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Ajuste de políticas", "leaves": ["Los límites deben reflejar la demanda esperada", "Un umbral inadecuado puede escalar tarde"]},
+      {"label": "Estado de aplicación", "leaves": ["La reducción puede terminar instancias activas", "Las cargas con estado necesitan planificar la salida"]},
+      {"label": "Dependencias externas", "leaves": ["El escalado necesita capacidad EC2 disponible", "Las alarmas y recursos asociados generan cargos"]}
+    ]}
+  ]
+}

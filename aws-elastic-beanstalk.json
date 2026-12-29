@@ -1,0 +1,110 @@
+{
+  "lang": "es",
+  "title": "AWS Elastic Beanstalk",
+  "subtitle": "Ancla mental: tú subes el código, AWS monta el entorno",
+  "footer": "Fuentes: AWS Elastic Beanstalk Developer Guide (What is AWS Elastic Beanstalk y platform support policy) y página oficial del servicio (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "PaaS: despliegue web sin gestionar infra",
+            "Provisiona EC2 o EKS, balanceo y escalado",
+            "Vigila la salud del entorno por ti"
+          ]
+        },
+        {
+          "label": "Plataformas",
+          "leaves": [
+            "Go, Java, .NET, Node.js, PHP, Python, Ruby",
+            "Contenedores Docker con tu propio stack",
+            "Cluster: sin plataforma; tú traes imagen"
+          ]
+        },
+        {
+          "label": "Dos modos",
+          "leaves": [
+            "Standard: apps sobre instancias EC2",
+            "Cluster: varias apps en un EKS común",
+            "Cluster: despliegues y escalado más rápidos"
+          ]
+        },
+        {
+          "label": "Entornos",
+          "leaves": [
+            "Entorno web y entorno worker",
+            "Consola, EB CLI, GitHub Action, IaC"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Sin cargo propio: pagas los recursos",
+            "Standard rentable con pocas apps"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Productividad",
+          "leaves": [
+            "Subes el código y el entorno se monta",
+            "Balanceo, escalado y salud gestionados",
+            "Métricas y eventos en la propia consola"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Los recursos viven en tu cuenta AWS",
+            "La flota escala sola con la demanda"
+          ]
+        },
+        {
+          "label": "Casos ideales",
+          "leaves": [
+            "Webs y APIs para equipos sin DevOps",
+            "Prototipos y MVP en minutos",
+            "Activo: nuevas regiones desde dic-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Plataformas caducan",
+          "leaves": [
+            "Las ramas de plataforma se retiran",
+            "Rama retirada: sin parches ni soporte",
+            "90 días de gracia tras la retirada"
+          ]
+        },
+        {
+          "label": "Restricciones",
+          "leaves": [
+            "Windows solo en modo Standard",
+            "En Cluster tu app va en contenedor"
+          ]
+        },
+        {
+          "label": "Coste a escala",
+          "leaves": [
+            "Cada entorno Standard repite su pila",
+            "Cluster suma el EKS: 0,10 USD/hora",
+            "Muchas apps grandes: mejor otra vía"
+          ]
+        }
+      ]
+    }
+  ]
+}

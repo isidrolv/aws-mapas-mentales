@@ -1,0 +1,100 @@
+{
+  "lang": "es",
+  "title": "AWS Cost and Usage Report",
+  "subtitle": "Ancla mental: el libro mayor de tu factura, línea a línea",
+  "footer": "Fuentes: AWS Cost and Usage Reports User Guide (What are AWS Cost and Usage Reports), páginas AWS Cost and Usage Reports Features y FAQs, y Well-Architected Cost Optimization Pillar de AWS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Formato",
+          "leaves": [
+            "El set de datos de coste más completo",
+            "CSV o Parquet en tu propio bucket de S3",
+            "Incluye un archivo de manifiesto",
+            "Líneas por producto, uso y operación"
+          ]
+        },
+        {
+          "label": "Detalle",
+          "leaves": [
+            "Desglose por hora, día o mes",
+            "Hasta nivel de recurso individual",
+            "Desglose por etiquetas que tú defines",
+            "Reparte coste de ECS, EKS, S3 y NAT"
+          ]
+        },
+        {
+          "label": "Entrega",
+          "leaves": [
+            "Primera entrega en hasta 24 horas",
+            "Actualización diaria; hasta 3 al día",
+            "Cada versión acumula el mes en curso",
+            "Se finaliza tras la factura de cierre"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Análisis",
+          "leaves": [
+            "Consúltalo con SQL usando Athena",
+            "Cárgalo en Redshift o Quick (QuickSight)",
+            "Ábrelo también en hojas de cálculo"
+          ]
+        },
+        {
+          "label": "Asignación de costes",
+          "leaves": [
+            "Repasa el gasto por equipo o proyecto",
+            "Investiga picos con detalle horario",
+            "Base para cuadros de mando de FinOps"
+          ]
+        },
+        {
+          "label": "Adecuación",
+          "leaves": [
+            "El bucket y los datos siguen siendo tuyos",
+            "Versiona o sobrescribe, tú eliges",
+            "Crea informes también por API"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Volumen",
+          "leaves": [
+            "Un informe puede pasar de 1 millón de filas",
+            "Puede pesar más de un gigabyte",
+            "Si es enorme, se parte en varios archivos"
+          ]
+        },
+        {
+          "label": "Cadencia",
+          "leaves": [
+            "Son estimaciones hasta el fin de mes",
+            "Tras finalizar admite créditos y abonos",
+            "Cada servicio reporta a horas distintas"
+          ]
+        },
+        {
+          "label": "Requisitos",
+          "leaves": [
+            "Necesitas un bucket S3 propio",
+            "Athena requiere configurar la tabla"
+          ]
+        }
+      ]
+    }
+  ]
+}

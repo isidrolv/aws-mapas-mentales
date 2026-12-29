@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Launch Wizard",
+  "subtitle": "Ancla mental: despliegue guiado para aplicaciones complejas",
+  "footer": "Fuente: AWS Overview, https://docs.aws.amazon.com/whitepapers/latest/aws-overview/management-governance.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Despliegue guiado", "leaves": ["Guía el dimensionamiento y la configuración", "Aprovisiona recursos AWS para una aplicación", "Parte de requisitos introducidos por el usuario"]},
+      {"label": "Cargas compatibles", "leaves": ["Incluye despliegues de Microsoft SQL Server", "También contempla sistemas SAP basados en HANA", "Tiene una guía para Microsoft Active Directory"]},
+      {"label": "Selección de recursos", "leaves": ["Puede recomendar instancias EC2 y volúmenes EBS", "Tiene en cuenta rendimiento y número de nodos", "Permite revisar las opciones antes de aprobar"]},
+      {"label": "Estimación y plantillas", "leaves": ["Presenta una estimación del coste del despliegue", "Actualiza la estimación al modificar recursos", "Genera plantillas reutilizables de CloudFormation"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Menos tareas manuales", "leaves": ["Configura los recursos seleccionados por ti", "Evita aprovisionar cada pieza por separado"]},
+      {"label": "Planificación previa", "leaves": ["Muestra el coste estimado antes de desplegar", "Permite ajustar recursos antes de la aprobación"]},
+      {"label": "Coste del asistente", "leaves": ["Launch Wizard no tiene cargo adicional", "Se pagan los recursos AWS que aprovisiona"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Alcance del servicio", "leaves": ["Se orienta a soluciones compatibles específicas", "Hay que proporcionar requisitos de la carga"]},
+      {"label": "Recursos facturables", "leaves": ["Las instancias y volúmenes desplegados tienen coste", "Una estimación no sustituye la factura real"]},
+      {"label": "Operación posterior", "leaves": ["Los controladores AD autogestionados requieren mantenimiento", "Las plantillas pueden necesitar adaptación posterior"]}
+    ]}
+  ]
+}

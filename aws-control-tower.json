@@ -1,0 +1,102 @@
+{
+  "lang": "es",
+  "title": "AWS Control Tower",
+  "subtitle": "Ancla mental: landing zone gobernada en menos de una hora",
+  "footer": "Fuentes: AWS Control Tower User Guide (qué es, características) y página oficial de precios de AWS Control Tower, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Landing zone",
+          "leaves": [
+            "Multi-cuenta con buenas prácticas",
+            "Orquesta Organizations, Service Catalog e Identity Center",
+            "Lista en menos de una hora"
+          ]
+        },
+        {
+          "label": "Controles",
+          "leaves": [
+            "Preventivos, detectivos y proactivos",
+            "Obligatorios, recomendados y electivos",
+            "Evita el drift de las mejores prácticas"
+          ]
+        },
+        {
+          "label": "Account Factory",
+          "leaves": [
+            "Cuentas nuevas con plantillas aprobadas",
+            "Aprovisionamiento y enrolamiento automático",
+            "Basada en productos de Service Catalog"
+          ]
+        },
+        {
+          "label": "Supervisión",
+          "leaves": [
+            "Dashboard de cuentas y controles",
+            "Recursos no conformes por cuenta y OU",
+            "Preventivos como SCP y detectivos como Config"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Rapidez gobernada",
+          "leaves": [
+            "Cuentas nuevas en minutos, conformes",
+            "Estándares corporativos desde el inicio"
+          ]
+        },
+        {
+          "label": "Gobierno continuo",
+          "leaves": [
+            "SCPs y Config ya configurados",
+            "Alerta de desviaciones y no conformidad"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Control Tower no cuesta extra",
+            "Organizations e Identity Center gratis"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes indirectos",
+          "leaves": [
+            "Pagas Config, CloudTrail, S3 y SNS",
+            "Config: $0,003 por configuration item",
+            "CloudTrail: $2 por 100.000 eventos"
+          ]
+        },
+        {
+          "label": "Cargas efímeras",
+          "leaves": [
+            "Spot y Auto Scaling inflan Config",
+            "Cada creación y borrado graba un CI"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Más útil con varias cuentas",
+            "Detective controls en regiones soportadas",
+            "NAT Gateway se factura si lo activas"
+          ]
+        }
+      ]
+    }
+  ]
+}

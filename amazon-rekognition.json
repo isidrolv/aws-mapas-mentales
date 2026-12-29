@@ -1,0 +1,111 @@
+{
+  "lang": "es",
+  "title": "Amazon Rekognition",
+  "subtitle": "Ancla mental: ojos de IA para tus imágenes y vídeos",
+  "footer": "Fuentes: Amazon Rekognition Developer Guide (qué es, capacidades, casos de uso y beneficios), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Análisis de imagen",
+          "leaves": [
+            "Detecta objetos, escenas y conceptos etiquetados",
+            "Lee texto impreso y manuscrito en varios idiomas",
+            "Detecta contenido inapropiado con etiquetas finas",
+            "Analiza caras: emociones, edad y atributos"
+          ]
+        },
+        {
+          "label": "Análisis de vídeo",
+          "leaves": [
+            "Las mismas detecciones sobre vídeo almacenado",
+            "Segmenta vídeo: frames negros y créditos",
+            "Caras en streaming y prueba de liveness"
+          ]
+        },
+        {
+          "label": "Famosos y colecciones",
+          "leaves": [
+            "Reconoce decenas de miles de celebridades",
+            "Busca caras indexadas en colecciones propias",
+            "Verifica que hay un usuario real (liveness)"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "API simple, sin experiencia en machine learning",
+            "Analiza lo que guardas en S3; llama desde Lambda"
+          ]
+        },
+        {
+          "label": "Personalización",
+          "leaves": [
+            "Custom Labels: detecta tus propios objetos",
+            "Adaptadores afinan la moderación con ejemplos",
+            "Mide calidad, color, nitidez y contraste"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin equipo ML",
+          "leaves": [
+            "Visión por computador con una sola llamada",
+            "AWS añade etiquetas nuevas sin que hagas nada"
+          ]
+        },
+        {
+          "label": "Escala y precio",
+          "leaves": [
+            "De prototipo a millones de imágenes sin planificar",
+            "Pago por uso, sin mínimos ni compromiso"
+          ]
+        },
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Verificar identidad comparando caras",
+            "Moderar contenido de usuarios a gran escala",
+            "Detectar EPI para normas de seguridad",
+            "Bibliotecas de fotos buscables por contenido"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Cada llamada suma: vigila el volumen",
+            "El free tier solo cubre el arranque"
+          ]
+        },
+        {
+          "label": "Calidad",
+          "leaves": [
+            "Los resultados dependen de la calidad de la imagen",
+            "Devuelve scores de confianza: fija tu umbral",
+            "Custom Labels exige etiquetar ejemplos propios"
+          ]
+        },
+        {
+          "label": "Privacidad",
+          "leaves": [
+            "Procesar rostros pide base legal y consentimiento",
+            "Las colecciones guardan vectores faciales en AWS"
+          ]
+        }
+      ]
+    }
+  ]
+}

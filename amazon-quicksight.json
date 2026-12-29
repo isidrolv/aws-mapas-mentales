@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "Amazon QuickSight",
+  "subtitle": "Ancla mental: BI de AWS con dashboards y SPICE",
+  "footer": "Fuentes: documentación de AWS Quick/QuickSight (What is AWS Quick; SPICE) y anuncio oficial del blog de BI de AWS: AWS Quick Sight evolves to AWS Quick, 9-oct-2025 (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Servicio",
+          "leaves": [
+            "Servicio de BI: visualización y análisis de datos",
+            "Crea dashboards, análisis y conjuntos de datos",
+            "Se incrusta en aplicaciones propias"
+          ]
+        },
+        {
+          "label": "SPICE",
+          "leaves": [
+            "SPICE: motor de cálculo en memoria",
+            "Cada dataset usa SPICE o consulta directa",
+            "Capacidad SPICE por cuenta y por región",
+            "En Enterprise, SPICE cifra los datos en reposo"
+          ]
+        },
+        {
+          "label": "Estado del servicio",
+          "leaves": [
+            "Evolucionó a AWS Quick (anuncio de oct-2025)",
+            "QuickSight sigue como Quick Sight, una función",
+            "APIs y SDKs existentes siguen funcionando igual"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Suscripción mensual por usuario",
+            "Reader 3 USD, Reader Pro 20, Author Pro 40",
+            "El precio de Author Pro bajó de 50 a 40 USD"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Velocidad",
+          "leaves": [
+            "SPICE acelera consultas y cálculos complejos",
+            "Datos en SPICE se reutilizan sin coste extra"
+          ]
+        },
+        {
+          "label": "Continuidad",
+          "leaves": [
+            "Dashboards, datasets y permisos sin cambios",
+            "Sin migración de datos para adoptar Quick",
+            "Certificaciones SOC, ISO, GDPR y FedRAMP vigentes"
+          ]
+        },
+        {
+          "label": "Adopción",
+          "leaves": [
+            "Preguntas en lenguaje natural sobre tus datos",
+            "BI al alcance de toda la organización",
+            "Consola web sin infraestructura que mantener"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Marca en transición",
+          "leaves": [
+            "El nombre cambió: hoy es AWS Quick, no QuickSight",
+            "La guía CLF-C02 actual lista Amazon Quick",
+            "Novedades de Quick solo en algunas regiones al inicio"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Se paga por usuario, no por uso de cómputo",
+            "Capacidad SPICE extra se compra aparte"
+          ]
+        },
+        {
+          "label": "Datos",
+          "leaves": [
+            "SPICE no es en vivo: hay que refrescarlo",
+            "Fuera de tu región no hay SPICE asignado"
+          ]
+        }
+      ]
+    }
+  ]
+}

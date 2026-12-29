@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Client VPN",
+  "subtitle": "Ancla mental: acceso remoto de usuarios a redes de AWS",
+  "footer": "Fuente: AWS Client VPN Administrator Guide, https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/what-is.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Acceso remoto", "leaves": ["VPN gestionada para usuarios individuales", "Un cliente compatible con OpenVPN inicia la sesión", "Conecta con recursos de AWS y redes locales"]},
+      {"label": "Autenticación", "leaves": ["Admite certificados y autenticación federada", "Puede integrarse con Active Directory", "Las conexiones emplean TLS"]},
+      {"label": "Red y rutas", "leaves": ["El endpoint concentra las sesiones de clientes", "Puede asociarse a subredes de una VPC", "Las rutas indican a qué redes dirigir tráfico"]},
+      {"label": "Autorización y registro", "leaves": ["Las reglas limitan qué usuarios acceden a una red", "Puede registrar eventos de conexión", "El portal permite descargar cliente y configuración"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Menos administración", "leaves": ["AWS gestiona el servicio de acceso remoto", "La capacidad escala con los usuarios conectados"]},
+      {"label": "Una conexión", "leaves": ["Permite acceso a AWS y a recursos locales", "Se integra con VPC y Directory Service"]},
+      {"label": "Visibilidad operativa", "leaves": ["Permite supervisar sesiones de cliente", "El administrador puede terminar conexiones activas"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Configuración inicial", "leaves": ["Por defecto no hay reglas de autorización", "Cada usuario necesita configuración de cliente"]},
+      {"label": "Coste de conexión", "leaves": ["Se cobra por asociación de endpoint y conexión", "El registro en CloudWatch puede generar cargos"]},
+      {"label": "Alcance de red", "leaves": ["Las rutas y grupos de seguridad deben configurarse", "No sustituye una VPN entre dos sedes"]}
+    ]}
+  ]
+}

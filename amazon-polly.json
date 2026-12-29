@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "Amazon Polly",
+  "subtitle": "Ancla mental: texto a voz con voces casi humanas",
+  "footer": "Fuentes: Amazon Polly Developer Guide (qué es, motores de voz y casos de uso), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Servicio en la nube que convierte texto en voz",
+            "Solo pagas por el texto que sintetizas"
+          ]
+        },
+        {
+          "label": "Voces",
+          "leaves": [
+            "Cuatro motores: generativa, long-form, neural y standard",
+            "Las generativas son las más realistas",
+            "Estilo Newscaster para narrar noticias"
+          ]
+        },
+        {
+          "label": "Idiomas",
+          "leaves": [
+            "Soporta múltiples idiomas y voces",
+            "Elige la voz ideal por país o mercado"
+          ]
+        },
+        {
+          "label": "Caché",
+          "leaves": [
+            "Guarda y reutiliza el audio sin coste extra",
+            "Reduce el coste en frases repetidas"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Certificado para cargas HIPAA",
+            "También apto para PCI DSS (pagos)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Aplicaciones multilingües con la voz adecuada",
+            "Aumenta la accesibilidad de tus apps",
+            "Mejora el engagement del usuario"
+          ]
+        },
+        {
+          "label": "Casos de uso",
+          "leaves": [
+            "Lectores de noticias y juegos",
+            "Plataformas de eLearning",
+            "Accesibilidad para personas con discapacidad visual",
+            "Dispositivos IoT que hablan"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Sin mínimos: pagas por uso",
+            "Reutilizar audio almacenado sale gratis"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Cada carácter sintetizado se cobra",
+            "El caché es tu amigo: sin él, pagas dos veces"
+          ]
+        },
+        {
+          "label": "Voz",
+          "leaves": [
+            "Cuatro calidades: elegir bien importa",
+            "Newscaster solo con el motor neural"
+          ]
+        },
+        {
+          "label": "Disponibilidad regional",
+          "leaves": [
+            "No todas las voces están en todas las regiones",
+            "Los motores no admiten siempre los mismos idiomas"
+          ]
+        }
+      ]
+    }
+  ]
+}

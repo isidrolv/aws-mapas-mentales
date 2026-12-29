@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "Amazon GuardDuty",
+  "subtitle": "Ancla mental: el vigilante que detecta amenazas en tus logs",
+  "footer": "Fuentes: Amazon GuardDuty User Guide (qué es, fuentes de datos, planes de protección) y página oficial de precios de GuardDuty, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Detección continua",
+          "leaves": [
+            "Vigila CloudTrail, VPC Flow Logs y DNS",
+            "Threat intelligence y modelos de ML",
+            "La fuente base se activa sola al habilitarlo"
+          ]
+        },
+        {
+          "label": "Planes de protección",
+          "leaves": [
+            "S3, EKS, RDS, Lambda y runtime",
+            "Malware en EBS, S3 y backups",
+            "AI Protection para Bedrock y SageMaker"
+          ]
+        },
+        {
+          "label": "Hallazgos",
+          "leaves": [
+            "Genera findings con el recurso afectado",
+            "Extended Threat Detection: ataques multietapa",
+            "Avisos casi en tiempo real con EventBridge"
+          ]
+        },
+        {
+          "label": "Organización",
+          "leaves": [
+            "Multicuenta con AWS Organizations",
+            "Integración con Security Hub y Detective",
+            "Findings de muestra para practicar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin fricción",
+          "leaves": [
+            "Detección base sin agentes",
+            "Prueba gratis de 30 días por cuenta y región"
+          ]
+        },
+        {
+          "label": "Cobertura amplia",
+          "leaves": [
+            "Credenciales, criptominería y exfiltración",
+            "De red a SO, contenedores e IA"
+          ]
+        },
+        {
+          "label": "Coste controlado",
+          "leaves": [
+            "Pago por volumen analizado, con tramos",
+            "Con agente runtime, VPC Flow Logs gratis",
+            "Consola muestra el gasto estimado"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes variables",
+          "leaves": [
+            "CloudTrail: $4 por millón de eventos",
+            "Flow Logs y DNS: $1 por GB inicial",
+            "Cada plan suma su propio cargo"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Genera hallazgos; no los remedia por ti",
+            "Volúmenes EBS de más de 2 TB no se escanean",
+            "Algunas funciones varían por región"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Runtime Monitoring requiere agente",
+            "El escaneo on-demand no tiene prueba gratis",
+            "Snapshots EBS se facturan aparte"
+          ]
+        }
+      ]
+    }
+  ]
+}

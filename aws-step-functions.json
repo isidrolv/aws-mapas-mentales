@@ -1,0 +1,102 @@
+{
+  "lang": "es",
+  "title": "AWS Step Functions",
+  "subtitle": "Ancla mental: flujos visuales con máquinas de estados, sin pegar código",
+  "footer": "Fuentes: AWS Step Functions Developer Guide (qué es, tipos de flujo e integraciones), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Workflows: máquinas de estados paso a paso",
+            "Cada estado es una tarea de un servicio AWS",
+            "Las ejecuciones son instancias del flujo"
+          ]
+        },
+        {
+          "label": "Dos tipos",
+          "leaves": [
+            "Standard: hasta 1 año, auditable, exactly-once",
+            "Express: hasta 5 min, at-least-once",
+            "Express: 100.000 ejecuciones por segundo",
+            "Standard: se paga por transición de estado"
+          ]
+        },
+        {
+          "label": "Integraciones",
+          "leaves": [
+            "SDK: llama a más de 400 servicios AWS",
+            "Optimizadas: Lambda, Glue, Batch, ECS...",
+            "Patrones: respuesta, job (.sync) y callback"
+          ]
+        },
+        {
+          "label": "Consola",
+          "leaves": [
+            "Visualiza, edita y depura el flujo",
+            "Historial de ejecución paso a paso (Standard)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Menos código",
+          "leaves": [
+            "Orquesta sin escribir lógica de pegamento",
+            "Retry y Catch: errores gestionados en el flujo"
+          ]
+        },
+        {
+          "label": "Patrones",
+          "leaves": [
+            "Choice: decide según los datos de entrada",
+            "Human-in-the-loop con task token (callback)",
+            "Parallel: procesa a la vez por ramas",
+            "Map: itera un dataset en paralelo"
+          ]
+        },
+        {
+          "label": "Casos",
+          "leaves": [
+            "Pipelines de ETL con Glue y de ML",
+            "Procesos largos con aprobaciones humanas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Standard cobra por transición de estado",
+            "Express cobra por número y duración"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Express: solo patrón Request Response",
+            "Express: historial a CloudWatch, no en consola"
+          ]
+        },
+        {
+          "label": "Diseño",
+          "leaves": [
+            "Flujos complejos: la definición crece mucho",
+            "Debug fino exige leer la definición JSON"
+          ]
+        }
+      ]
+    }
+  ]
+}

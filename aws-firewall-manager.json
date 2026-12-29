@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS Firewall Manager",
+  "subtitle": "Ancla mental: una política de firewall para toda la organización",
+  "footer": "Fuentes: AWS WAF, AWS Firewall Manager and AWS Shield Advanced Developer Guide (Firewall Manager, requisitos previos, tipos de política, alcance, administradores, cumplimiento y cuotas), página de precios de AWS Firewall Manager y AWS General Reference (servicios en cierre total) (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué administra",
+          "leaves": [
+            "WAF, Shield Advanced, Network Firewall y DNS Firewall",
+            "También grupos de seguridad y ACL de red de VPC",
+            "Firewalls de terceros: Palo Alto y Fortinet"
+          ]
+        },
+        {
+          "label": "Políticas y alcance",
+          "leaves": [
+            "Una política por tipo; puedes crear varias",
+            "Alcance por cuenta, por OU o por etiquetas",
+            "Se aplica sola a cuentas y recursos nuevos"
+          ]
+        },
+        {
+          "label": "Administradores",
+          "leaves": [
+            "Un administrador por defecto y hasta 9 más",
+            "Alcance por cuentas, Regiones y tipos de política",
+            "La cuenta de administración crea el administrador"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Estado de cumplimiento por cuenta y por recurso",
+            "Puedes auditar o remediar lo no conforme",
+            "Integra los hallazgos con Security Hub CSPM"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "A escala",
+          "leaves": [
+            "Configuras la protección una vez para toda la organización",
+            "Protege todos los recursos de un tipo o con una etiqueta",
+            "No repites la política en cada cuenta"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Ves qué recursos incumplen y por qué",
+            "Suscribe cuentas nuevas a Shield Advanced",
+            "Delegas administración por OU o por tipo"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Incluido sin coste si tienes Shield Advanced",
+            "Se paga por política y Región, no por cuenta"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Requisitos",
+          "leaves": [
+            "Exige Organizations con todas las funciones activas",
+            "Exige AWS Config en cada cuenta y Región",
+            "Las reglas de Config que crea se pagan aparte"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "$100 al mes por política en la mayoría de Regiones",
+            "Se suman WAF, Network Firewall y Config",
+            "En algunas Regiones la política supera los $100"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "50 políticas por organización y Región",
+            "20 OUs y hasta 2.500 cuentas por política",
+            "No quita protecciones al salir del alcance sin tu permiso",
+            "WAF Classic llegó a fin de soporte el 7-oct-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

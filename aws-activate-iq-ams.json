@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS Activate, AWS IQ y AWS Managed Services",
+  "subtitle": "Ancla mental: créditos para startups, expertos y operaciones gestionadas",
+  "footer": "Fuentes: Página de AWS for Startups (Activate), página de AWS Managed Services y AWS General Reference (Services in Full Shutdown: AWS IQ), consultadas el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Activate",
+          "leaves": [
+            "Hasta 200.000 USD en créditos Activate",
+            "AWS for Startups reúne más de 350.000 startups",
+            "Créditos para infra, datos y modelos IA"
+          ]
+        },
+        {
+          "label": "IQ",
+          "leaves": [
+            "Conectaba con expertos AWS certificados",
+            "Cerrado: fin de soporte el 20-may-2026"
+          ]
+        },
+        {
+          "label": "AMS",
+          "leaves": [
+            "Opera tu cloud 24x7 con tier 1",
+            "Monitoriza, parchea y optimiza costes",
+            "150+ guardrails y checks de seguridad"
+          ]
+        },
+        {
+          "label": "Números AMS",
+          "leaves": [
+            "80 % de incidentes detectados antes",
+            "Hasta 97 % de operaciones automatizadas",
+            "10-15 % de ahorro anual de media"
+          ]
+        },
+        {
+          "label": "Programa",
+          "leaves": [
+            "Hitos: de la idea al IPO",
+            "Mentores de la red de startups"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Activate",
+          "leaves": [
+            "Del prototipo a la Serie A con soporte",
+            "Startup Advisor desde el IDE"
+          ]
+        },
+        {
+          "label": "AMS",
+          "leaves": [
+            "Cumplimiento acelerado: PCI, ISO, SOC",
+            "FedRAMP Moderate preautorizado"
+          ]
+        },
+        {
+          "label": "Red",
+          "leaves": [
+            "Red de 140.000+ partners",
+            "Co-build y co-marketing con AWS"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "IQ",
+          "leaves": [
+            "IQ ya no existe: no busques expertos ahí",
+            "Una guía anterior de CLF-C02 incluía AWS IQ"
+          ]
+        },
+        {
+          "label": "AMS",
+          "leaves": [
+            "Servicio enterprise: no para particulares",
+            "Cede control operativo a AWS"
+          ]
+        },
+        {
+          "label": "Activate",
+          "leaves": [
+            "Créditos con condiciones y solicitud",
+            "Requiere solicitud y elegibilidad"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "AWS Global Accelerator",
+  "subtitle": "Ancla mental: IP anycast fijas y la red global de AWS",
+  "footer": "Fuentes: AWS Global Accelerator Developer Guide (qué es, cómo funciona, health checks, traffic dials y pesos) y página oficial de precios, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Entrada fija anycast",
+          "leaves": [
+            "Dos IPv4 estáticas anycast de AWS",
+            "Dual-stack: dos IPv4 y dos IPv6",
+            "Puedes traer tus propias IP (BYOIP)"
+          ]
+        },
+        {
+          "label": "Cómo enruta",
+          "leaves": [
+            "Entra a la red AWS en el edge más cercano",
+            "Elige endpoint por salud, cercanía y pesos",
+            "Endpoints: NLB, ALB, EC2 o Elastic IP"
+          ]
+        },
+        {
+          "label": "Control de tráfico",
+          "leaves": [
+            "Traffic dial por grupo de endpoints",
+            "Pesos por endpoint: 0-255, defecto 128",
+            "Health checks automáticos y failover"
+          ]
+        },
+        {
+          "label": "Dos tipos",
+          "leaves": [
+            "Standard: disponibilidad y rendimiento global",
+            "Custom routing: destino exacto por IP y puerto",
+            "TCP y UDP; termina TCP en el edge"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Menos latencia y más throughput por red AWS",
+            "Evita la congestión de internet público"
+          ]
+        },
+        {
+          "label": "Disponibilidad",
+          "leaves": [
+            "Failover instantáneo a endpoints sanos",
+            "IPs fijas aunque cambies de región"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Blue/green y A/B con dials y pesos",
+            "Preserva IP del cliente en algunos endpoints",
+            "Compatible con zonal shift de ARC"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "Fijo: $0,025/hora por acelerador",
+            "DT-Premium por GB en dirección dominante",
+            "Se suma al data transfer estándar"
+          ]
+        },
+        {
+          "label": "Comportamiento",
+          "leaves": [
+            "Conexiones vivas no cambian de endpoint al fallar",
+            "Idle timeout fijo: 340 s TCP, 30 s UDP",
+            "Fragmentos TCP se descartan en el edge"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Al borrar el acelerador pierdes sus IP",
+            "Custom routing: solo IPv4 y sin failover",
+            "Sin endpoints sanos, enruta a todos"
+          ]
+        }
+      ]
+    }
+  ]
+}

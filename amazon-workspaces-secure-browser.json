@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "Amazon WorkSpaces Secure Browser",
+  "subtitle": "Ancla mental: navegador remoto aislado para recursos web",
+  "footer": "Fuente: WorkSpaces Secure Browser Administration Guide, https://docs.aws.amazon.com/workspaces-web/latest/adminguide/what-is-workspaces-secure-browser.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Navegador remoto", "leaves": ["Servicio de navegador gestionado en la nube", "El contenido web se procesa aislado en AWS", "Se usa desde el navegador que ya tiene el usuario"]},
+      {"label": "Acceso a aplicaciones", "leaves": ["Facilita acceso a sitios privados y apps SaaS", "No exige instalar un cliente especializado", "Cada sesión usa un navegador actualizado"]},
+      {"label": "Controles de sesión", "leaves": ["Admite reglas para permitir o bloquear URL", "Controla portapapeles, archivos e impresión", "Puede restringir redes o dispositivos de acceso"]},
+      {"label": "Estado del servicio", "leaves": ["Antes se llamaba Amazon WorkSpaces Web", "Cerró a clientes nuevos el 29-oct-2026", "Los clientes existentes pueden seguir utilizándolo"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Aislamiento web", "leaves": ["El contenido se transmite desde un entorno remoto", "Ayuda a reducir la exposición del dispositivo local"]},
+      {"label": "Gestión simplificada", "leaves": ["AWS gestiona capacidad e imágenes del navegador", "Evita mantener infraestructura de navegador propia"]},
+      {"label": "Acceso controlado", "leaves": ["Permite aplicar políticas de navegación por sesión", "Facilita acceso a sitios internos y servicios SaaS"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Cierre a altas", "leaves": ["Los clientes nuevos ya no pueden contratarlo", "AWS documenta alternativas para la migración"]},
+      {"label": "Dependencia de red", "leaves": ["La sesión requiere transmitir contenido al navegador", "La experiencia depende de la conexión del usuario"]},
+      {"label": "Alcance de uso", "leaves": ["Está diseñado para cargas de trabajo web", "No equivale a un escritorio virtual completo"]}
+    ]}
+  ]
+}

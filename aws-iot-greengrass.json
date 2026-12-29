@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS IoT Greengrass",
+  "subtitle": "Ancla mental: procesa datos cerca del dispositivo, en el borde",
+  "footer": "Fuente: AWS IoT Greengrass V2 Developer Guide, https://docs.aws.amazon.com/greengrass/v2/developerguide/what-is-iot-greengrass.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Aplicaciones edge", "leaves": ["Runtime abierto para aplicaciones de IoT en el borde", "Ejecuta componentes en dispositivos locales", "Puede comunicarse con AWS IoT Core"]},
+      {"label": "Procesamiento local", "leaves": ["Filtra y agrega datos cerca de su origen", "Ejecuta predicciones con modelos de aprendizaje", "Reacciona a eventos de la red local"]},
+      {"label": "Componentes software", "leaves": ["Admite componentes preconstruidos y propios", "Puede ejecutar Lambda, contenedores y procesos", "Gestiona el despliegue de aplicaciones edge"]},
+      {"label": "Estado de versiones", "leaves": ["La documentación actual corresponde a V2", "AWS terminó el soporte de V1 el 7-oct-2026", "Las API y recursos de V1 dejaron de estar disponibles"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Trabajo sin conexión", "leaves": ["Los componentes pueden actuar localmente", "Los mensajes MQTT pueden guardarse para reintento"]},
+      {"label": "Menos tráfico", "leaves": ["Filtra datos antes de enviarlos a la nube", "Agrega información generada por dispositivos"]},
+      {"label": "Flexibilidad local", "leaves": ["El software se empaqueta como componentes", "Puede interactuar con dispositivos de la red local"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Migración de versión", "leaves": ["Las soluciones V1 deben migrarse a V2", "V1 ya no recibe soporte de AWS"]},
+      {"label": "Operación local", "leaves": ["Hay que instalar el runtime en el dispositivo", "Los componentes necesitan configuración y permisos"]},
+      {"label": "Sincronización", "leaves": ["Los shadows locales requieren el componente adecuado", "La sincronización con la nube debe configurarse"]}
+    ]}
+  ]
+}

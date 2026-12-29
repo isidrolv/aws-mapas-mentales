@@ -1,0 +1,115 @@
+{
+  "lang": "es",
+  "title": "AWS Support",
+  "subtitle": "Ancla mental: del Basic gratis al Enterprise con TAM",
+  "footer": "Fuentes: AWS Support User Guide (AWS Support plans; Developer, Business, and Enterprise On-Ramp end of support), Compare AWS Support plans, AWS Support Plan Pricing, páginas de los planes (Developer, Enterprise On-Ramp, Business Support+, Enterprise) y AWS Premium Support FAQs (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Basic",
+          "leaves": [
+            "Incluido gratis en toda cuenta AWS",
+            "Casos de cuenta, facturación y cuotas",
+            "Trusted Advisor con checks básicos"
+          ]
+        },
+        {
+          "label": "Developer",
+          "leaves": [
+            "Email en horario laboral, 1 contacto",
+            "Guía general: < 24 h hábiles",
+            "Sistema dañado: < 12 h hábiles"
+          ]
+        },
+        {
+          "label": "Business Support+",
+          "leaves": [
+            "24x7 por teléfono, web y chat",
+            "Crítico: expertos en < 30 minutos",
+            "Más de 500 checks de Trusted Advisor",
+            "Desde 29 USD/cuenta o % del gasto"
+          ]
+        },
+        {
+          "label": "Enterprise On-Ramp",
+          "leaves": [
+            "24x7 con TAM y ingenieros élite",
+            "Crítico: respuesta < 30 minutos",
+            "1 AWS Countdown al año incluido"
+          ]
+        },
+        {
+          "label": "Enterprise",
+          "leaves": [
+            "TAM designado para tu cuenta",
+            "Producción crítica: < 15 minutos",
+            "Security Incident Response sin coste"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Escalable",
+          "leaves": [
+            "De lo gratuito a cobertura 24x7 élite",
+            "Sin contrato largo: pago mensual"
+          ]
+        },
+        {
+          "label": "Herramientas",
+          "leaves": [
+            "API de Support para automatizar casos",
+            "App de AWS Support dentro de Slack",
+            "Ayuda con software de terceros popular"
+          ]
+        },
+        {
+          "label": "Valor",
+          "leaves": [
+            "Revisiones Well-Architected con expertos",
+            "AWS Health avisa de impactos a tus recursos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Retiro 2027",
+          "leaves": [
+            "Vigentes: Basic, Business+, Enterprise y Unified",
+            "Developer, Business y On-Ramp acaban 1-1-2027",
+            "Developer y Business sin altas desde 2-dic-2025",
+            "On-Ramp sube a Enterprise sin hacer nada"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas el mayor de: mínimo o % del gasto",
+            "Enterprise: 10 % hasta 150k USD/mes",
+            "Unified Operations: mínimo 50.000 USD"
+          ]
+        },
+        {
+          "label": "Letra pequeña",
+          "leaves": [
+            "Los tiempos son objetivos, no garantía",
+            "Unified Operations exige 90 días",
+            "Developer: sin soporte nocturno ni festivos",
+            "Los retirados solo siguen en GovCloud"
+          ]
+        }
+      ]
+    }
+  ]
+}

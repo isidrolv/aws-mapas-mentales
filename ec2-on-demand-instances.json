@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "EC2 On-Demand Instances",
+  "subtitle": "Ancla mental: pago por segundo, sin compromiso ni interrupciones",
+  "footer": "Fuentes: Amazon EC2 User Guide (On-Demand Instances y cuotas) y página oficial Amazon EC2 On-Demand Pricing, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Pago por uso",
+          "leaves": [
+            "Por segundo, con mínimo de 60 s",
+            "Precio fijo por segundo en ejecución",
+            "Sin compromisos a largo plazo"
+          ]
+        },
+        {
+          "label": "Control total",
+          "leaves": [
+            "Tú decides arrancar, parar o terminar",
+            "Solo pagas el estado running",
+            "Hibernar y reiniciar bajo tu control"
+          ]
+        },
+        {
+          "label": "Facturación",
+          "leaves": [
+            "Por segundos en Linux y Windows",
+            "SLES se cobra por hora completa",
+            "EBS-optimized gratis en generación actual"
+          ]
+        },
+        {
+          "label": "Cuotas",
+          "leaves": [
+            "Por vCPU y familia de instancias",
+            "Standard: 5 vCPUs por defecto (ajustable)",
+            "Suben automáticamente con el uso"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Ideal para cargas cortas e irregulares",
+            "Sin planificar compras ni hardware",
+            "Escala y para cuando quieras"
+          ]
+        },
+        {
+          "label": "Disponibilidad",
+          "leaves": [
+            "Para cargas que no pueden interrumpirse",
+            "Capacidad reservable al mismo precio"
+          ]
+        },
+        {
+          "label": "Previsibilidad",
+          "leaves": [
+            "Precio conocido y estable por segundo",
+            "Al parar, dejas de pagar el cómputo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Precio",
+          "leaves": [
+            "Sin descuento: tarifa base de referencia",
+            "Savings Plans, Spot o RI salen más baratos",
+            "Capacidad reservada sin usar también se paga"
+          ]
+        },
+        {
+          "label": "Extras",
+          "leaves": [
+            "Créditos CPU de T unlimited se cobran",
+            "IPs elásticas se cobran, usadas o no",
+            "AMD SEV-SNP suma un 10 % por hora"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Las cuotas por vCPU pueden frenar el escalado",
+            "Familias P, G e Inf empiezan con cuota 0",
+            "Reservas cuentan en tu cuota aunque estén libres"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "lang": "es",
+  "title": "Amazon EFS",
+  "subtitle": "Ancla mental: una carpeta NFS en la nube que crece sola",
+  "footer": "Fuentes: Amazon EFS User Guide (qué es, cuotas, access points) y página de precios de Amazon EFS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Sistema de archivos NFS gestionado en la nube",
+            "Protocolo NFSv4.1 o NFSv4.0, sin servidores",
+            "Crece y se encoge solo hasta petabytes"
+          ]
+        },
+        {
+          "label": "Montajes",
+          "leaves": [
+            "Varios clientes lo montan a la vez",
+            "Hasta 25.000 conexiones por sistema",
+            "1 mount target por AZ y 1 VPC por sistema"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Regional: datos redundantes en varias AZ",
+            "One Zone: los datos viven en una sola AZ",
+            "Compatible con EC2, ECS, EKS, Lambda, Fargate"
+          ]
+        },
+        {
+          "label": "Clases de datos",
+          "leaves": [
+            "Standard: SSD con latencia submilisegundo",
+            "Infrequent Access: se toca pocas veces al trimestre",
+            "Archive: se toca pocas veces al año"
+          ]
+        },
+        {
+          "label": "Access Points",
+          "leaves": [
+            "Fijan usuario POSIX y directorio raíz",
+            "Hasta 10.000 por sistema de archivos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin gestión",
+          "leaves": [
+            "No se provisiona ni administra capacidad",
+            "Sin mínimos ni cuota de configuración",
+            "El throughput elástico escala con la carga"
+          ]
+        },
+        {
+          "label": "Compartición",
+          "leaves": [
+            "Ideal para home dirs, web y contenido",
+            "Consistencia fuerte: lees lo último escrito"
+          ]
+        },
+        {
+          "label": "Disponibilidad",
+          "leaves": [
+            "El Regional sobrevive a la caída de una AZ",
+            "Cifrado en tránsito y en reposo"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas solo el almacenamiento y el uso real",
+            "Free tier: 5 GB al mes durante 12 meses"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Red",
+          "leaves": [
+            "Montar desde otra región degrada el rendimiento",
+            "Para máximo throughput, latencia de 1 ms o menos",
+            "Cruzar AZ al montar cuesta 0,01 USD por GB"
+          ]
+        },
+        {
+          "label": "Compatibilidad",
+          "leaves": [
+            "No soporta clientes de Windows",
+            "Sin ACL de NFS ni Kerberos"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Un archivo no pasa de 47,9 TiB",
+            "One Zone: si cae la AZ, pueden perderse datos",
+            "Solo 1 VPC por sistema; otra cuenta, con ajustes"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "El throughput elástico factura los GB movidos",
+            "One Zone no tiene free tier"
+          ]
+        }
+      ]
+    }
+  ]
+}

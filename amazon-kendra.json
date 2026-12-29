@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "Amazon Kendra",
+  "subtitle": "Ancla mental: búsqueda empresarial que entiende la pregunta",
+  "footer": "Fuentes: Amazon Kendra Developer Guide (qué es, ediciones, precios) y aviso oficial de cambio de disponibilidad, consultadas el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Búsqueda semántica",
+          "leaves": [
+            "Entiende preguntas en lenguaje natural",
+            "Usa similitud semántica, no solo palabras clave",
+            "Responde con el pasaje o el documento correcto"
+          ]
+        },
+        {
+          "label": "Índices",
+          "leaves": [
+            "GenAI Enterprise: máxima precisión para RAG",
+            "Basic Enterprise y Basic Developer como opciones",
+            "El índice GenAI sirve a Q Business y Bedrock"
+          ]
+        },
+        {
+          "label": "Conectores",
+          "leaves": [
+            "Conecta SharePoint, S3 y otros orígenes",
+            "Rastrea y sincroniza los documentos solos"
+          ]
+        },
+        {
+          "label": "Consultas",
+          "leaves": [
+            "Factoides: quién, qué, cuándo o dónde",
+            "Descriptivas: devuelve el pasaje entero"
+          ]
+        },
+        {
+          "label": "Estado del servicio",
+          "leaves": [
+            "Ya no admite clientes nuevos",
+            "AWS recomienda Bedrock Knowledge Bases"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Precisión",
+          "leaves": [
+            "Devuelve respuestas, no listas de enlaces",
+            "Reordena resultados de otro buscador (rerank)"
+          ]
+        },
+        {
+          "label": "Integración y seguridad",
+          "leaves": [
+            "Integrado con S3, Q Business y Bedrock",
+            "Filtra resultados por usuario y por grupo"
+          ]
+        },
+        {
+          "label": "Arranque",
+          "leaves": [
+            "Prueba de 750 horas durante 30 días",
+            "Gestiona documentos desde consola o API"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Cerrado a nuevos",
+          "leaves": [
+            "Los proyectos nuevos empiezan en Bedrock KB",
+            "Al no admitir altas, planea la migración"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "El índice se factura aun estando vacío",
+            "Escanear y sincronizar orígenes cuesta extra"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Developer Edition no sirve para producción",
+            "La calidad depende de indexar bien los datos"
+          ]
+        }
+      ]
+    }
+  ]
+}

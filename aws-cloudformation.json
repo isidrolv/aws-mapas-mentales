@@ -1,0 +1,119 @@
+{
+  "lang": "es",
+  "title": "AWS CloudFormation",
+  "subtitle": "Ancla mental: tu infraestructura descrita como un plan versionable",
+  "footer": "Fuentes: AWS CloudFormation User Guide (cuotas del servicio, change sets, detección de drift y rollback triggers) y página de precios de AWS CloudFormation (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Plantillas",
+          "leaves": [
+            "JSON o YAML que describe todos los recursos",
+            "Máximo 500 recursos por plantilla",
+            "La plantilla de más de 50 KiB va en un bucket S3"
+          ]
+        },
+        {
+          "label": "Stacks",
+          "leaves": [
+            "Un stack es un grupo de recursos gestionados a la vez",
+            "Al fallar, el stack se revierte por rollback",
+            "Los StackSets replican el stack entre cuentas y regiones"
+          ]
+        },
+        {
+          "label": "Change sets",
+          "leaves": [
+            "Previsualiza cambios y borrados antes de aplicarlos",
+            "Solo se aplican cuando tú decides ejecutarlo"
+          ]
+        },
+        {
+          "label": "Drift",
+          "leaves": [
+            "Detecta desviaciones entre el estado real y la plantilla",
+            "Los estados posibles: IN_SYNC, DRIFTED o NOT_CHECKED"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "El servicio es gratis; pagas los recursos que crea",
+            "Recursos de terceros: $0,0009 por operación handler"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cambia tu infraestructura sin tocarla a mano",
+            "El change set muestra el impacto antes de tocar nada"
+          ]
+        },
+        {
+          "label": "Consistencia",
+          "leaves": [
+            "Entornos idénticos: desarrollo, staging y producción",
+            "La plantilla es el único registro de la infraestructura"
+          ]
+        },
+        {
+          "label": "Recuperación",
+          "leaves": [
+            "Los rollback triggers vigilan alarmas durante el cambio",
+            "Puedes reanudar un rollback a medias sin perder cambios"
+          ]
+        },
+        {
+          "label": "Gobernanza",
+          "leaves": [
+            "La infraestructura queda versionada y auditable",
+            "Los hooks validan y transforman recursos al deployar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Límites",
+          "leaves": [
+            "500 recursos por plantilla: exige plantillas anidadas",
+            "Los templates grandes requieren S3 como repositorio"
+          ]
+        },
+        {
+          "label": "Complejidad",
+          "leaves": [
+            "Aprender la sintaxis y los recursos lleva tiempo",
+            "Cada tipo de recurso tiene reglas propias de update"
+          ]
+        },
+        {
+          "label": "Riesgos",
+          "leaves": [
+            "Un borrado de stack elimina sus recursos de verdad",
+            "Sin protección, un borrado accidental no tiene vuelta"
+          ]
+        },
+        {
+          "label": "Drift",
+          "leaves": [
+            "El drift se revierte al desplegar: puede borrar hotfixes",
+            "No soporta drift en recursos que no lo implementen"
+          ]
+        }
+      ]
+    }
+  ]
+}

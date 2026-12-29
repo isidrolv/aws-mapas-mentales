@@ -1,0 +1,112 @@
+{
+  "lang": "es",
+  "title": "Amazon Macie",
+  "subtitle": "Ancla mental: el radar que encuentra datos sensibles en tus buckets de S3",
+  "footer": "Fuentes: Amazon Macie User Guide (qué es, descubrimiento de datos sensibles, formatos y clases admitidos, tipos de hallazgos y cuotas) y página de precios de Amazon Macie (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué detecta",
+          "leaves": [
+            "Datos sensibles en S3 con ML y patrones",
+            "Identificadores gestionados: PII, financiero y credenciales",
+            "Identificadores propios: regex que tú defines"
+          ]
+        },
+        {
+          "label": "Dos análisis",
+          "leaves": [
+            "Descubrimiento automático: muestrea objetos a diario",
+            "Jobs de descubrimiento: análisis profundo y periódico",
+            "Ambos generan hallazgos de datos sensibles"
+          ]
+        },
+        {
+          "label": "Inventario y hallazgos",
+          "leaves": [
+            "Evalúa y vigila los buckets para seguridad y acceso",
+            "Hallazgos de política: bucket público o compartido",
+            "Guarda los hallazgos durante 90 días"
+          ]
+        },
+        {
+          "label": "Alcance de archivos",
+          "leaves": [
+            "No analiza imágenes, audio, vídeo ni multimedia",
+            "Admite CSV, JSON, Parquet, PDF, Office, ZIP y TAR",
+            "Descomprime: hasta 10 niveles y 1.000.000 de archivos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Visibilidad",
+          "leaves": [
+            "Sabes dónde vive el dato sensible sin configurar jobs",
+            "Panel con buckets públicos o compartidos fuera",
+            "Inventario con tamaño, objetos y cifrado por bucket"
+          ]
+        },
+        {
+          "label": "Automatización",
+          "leaves": [
+            "Hallazgos hacia EventBridge y Security Hub CSPM",
+            "Jobs programados para vigilar el cumplimiento",
+            "Administrador central para cuentas de Organizations"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Prueba gratis de 30 días por cuenta",
+            "Cuota de 5 TB al mes en jobs, ampliable a 1 PB"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Solo S3",
+          "leaves": [
+            "No analiza bases de datos ni otros almacenes",
+            "Salta Glacier Deep Archive y S3 Express One Zone",
+            "No entra en buckets de directorio de S3"
+          ]
+        },
+        {
+          "label": "Límites de archivos",
+          "leaves": [
+            "Un archivo mayor que la cuota se omite entero",
+            "Lo no soportado se trata como objeto no clasificable",
+            "Necesita acceso a la clave para leer lo cifrado"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Se paga por bucket, por objeto y por GB inspeccionado",
+            "Los jobs suman cargos de GET y LIST de S3",
+            "Descomprimir archivos grandes puede subir el coste"
+          ]
+        },
+        {
+          "label": "Hallazgos",
+          "leaves": [
+            "Genera hallazgos: no corrige ni bloquea nada",
+            "Los de política solo aparecen tras un cambio"
+          ]
+        }
+      ]
+    }
+  ]
+}

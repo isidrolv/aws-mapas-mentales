@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Compute Optimizer",
+  "subtitle": "Ancla mental: recomienda el tamaño adecuado según el uso",
+  "footer": "Fuente: AWS Compute Optimizer User Guide, https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Análisis de recursos", "leaves": ["Analiza configuración y métricas de utilización", "Sugiere tamaños o cambios de recursos", "También identifica recursos inactivos"]},
+      {"label": "Recursos compatibles", "leaves": ["Evalúa instancias EC2 y volúmenes EBS", "También admite Lambda y ECS en Fargate", "Incluye otros recursos compatibles como RDS"]},
+      {"label": "Datos y métricas", "leaves": ["Usa métricas de CloudWatch para su análisis", "El periodo predeterminado es de 14 días", "Las métricas mejoradas amplían el periodo a 93 días"]},
+      {"label": "Presentación de hallazgos", "leaves": ["Muestra gráficos de uso reciente y estimado", "Permite comparar varias recomendaciones", "Los resultados se pueden exportar"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Optimización de coste", "leaves": ["Ayuda a detectar capacidad sobredimensionada", "Puede señalar recursos que ya no se usan"]},
+      {"label": "Análisis centralizado", "leaves": ["Puede reunir hallazgos de varias regiones", "Admite visibilidad entre cuentas de una organización"]},
+      {"label": "Coste predeterminado", "leaves": ["El análisis de métricas por defecto no añade coste", "No requiere programar para usar la consola"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Activación previa", "leaves": ["No analiza recursos hasta que lo actives", "Necesita suficientes métricas para recomendar"]},
+      {"label": "Funciones de pago", "leaves": ["El historial ampliado de métricas tiene coste", "Las métricas externas requieren configuración"]},
+      {"label": "Decisión final", "leaves": ["Una recomendación debe revisarse antes de aplicarla", "Solo analiza los tipos de recurso compatibles"]}
+    ]}
+  ]
+}

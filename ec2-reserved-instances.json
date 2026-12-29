@@ -1,0 +1,123 @@
+{
+  "lang": "es",
+  "title": "EC2 Reserved Instances",
+  "subtitle": "Ancla mental: un descuento de facturación, no una instancia",
+  "footer": "Fuentes: EC2 User Guide (Reserved Instances: resumen, alcance, tipos y cuotas) y guía de decisión de opciones de compra de EC2 (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué son",
+          "leaves": [
+            "Descuento de facturación, no instancias",
+            "Se aplica a uso On-Demand que coincide",
+            "El descuento es inmediato al comprar"
+          ]
+        },
+        {
+          "label": "Atributos",
+          "leaves": [
+            "Tipo de instancia, región, plataforma, tenancy",
+            "Término de 1 o 3 años, sin renovación",
+            "Al expirar, la instancia pasa a pagar On-Demand"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Regional: vale en cualquier AZ de la región",
+            "Zonal: reserva capacidad en una AZ concreta",
+            "El tamaño flexible aplica a Linux/Unix"
+          ]
+        },
+        {
+          "label": "Pago",
+          "leaves": [
+            "All Upfront: todo por adelantado",
+            "Partial: parte al inicio, resto con descuento",
+            "No Upfront: exige historial de facturación"
+          ]
+        },
+        {
+          "label": "Tipos",
+          "leaves": [
+            "Standard: máximo descuento, no se intercambia",
+            "Convertible: se intercambia por otra distinta",
+            "Solo Standard se vende en el marketplace"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Ahorro",
+          "leaves": [
+            "Hasta 72 % menos que el precio On-Demand",
+            "Cuanto más pagas por adelantado, más ahorras"
+          ]
+        },
+        {
+          "label": "Capacidad",
+          "leaves": [
+            "Zonal: capacidad asegurada en esa AZ",
+            "Zonal te deja pasar la cuota de instancias"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "El descuento se aplica solo, sin más pasos",
+            "Standard se puede vender si ya no la usas"
+          ]
+        },
+        {
+          "label": "Capas",
+          "leaves": [
+            "Se aplica antes que cualquier Savings Plan",
+            "El marketplace permite comprar RIs ajenas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Rigidez",
+          "leaves": [
+            "No se puede cancelar tras la compra",
+            "Cambia tipo, región o SO y deja de aplicar",
+            "El término se paga aunque no uses la instancia"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Regional no reserva capacidad alguna",
+            "No aplica a instancias Spot"
+          ]
+        },
+        {
+          "label": "Contexto",
+          "leaves": [
+            "AWS recomienda Savings Plans por su flexibilidad",
+            "Las familias nuevas pueden no soportar RIs"
+          ]
+        },
+        {
+          "label": "Cuotas",
+          "leaves": [
+            "20 RIs nuevas por región al mes por defecto",
+            "Zonal: 20 por AZ al mes y no se pueden colar"
+          ]
+        }
+      ]
+    }
+  ]
+}

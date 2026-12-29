@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "Amazon SageMaker AI",
+  "subtitle": "Ancla mental: construir, entrenar y desplegar ML sin gestionar servidores",
+  "footer": "Fuentes: Amazon SageMaker AI Developer Guide (qué es, cambio de nombre y precios), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Ciclo de ML",
+          "leaves": [
+            "Construir, entrenar y desplegar modelos ML",
+            "Entorno de producción listo para alojarlos",
+            "UI que se usa desde varios IDEs"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Servicio totalmente gestionado",
+            "Sin construir ni mantener tus propios servidores"
+          ]
+        },
+        {
+          "label": "Cambio de nombre",
+          "leaves": [
+            "Antes 'Amazon SageMaker'; ahora SageMaker AI",
+            "Renombrado el 3 de diciembre de 2024"
+          ]
+        },
+        {
+          "label": "Plataforma unificada",
+          "leaves": [
+            "SageMaker nuevo: datos, analítica e IA juntos",
+            "Lakehouse, gobernanza y Unified Studio",
+            "Incluye Bedrock para IA generativa"
+          ]
+        },
+        {
+          "label": "Modelos",
+          "leaves": [
+            "Algoritmos gestionados para datos enormes",
+            "Trae tus propios algoritmos y frameworks"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Velocidad",
+          "leaves": [
+            "De la idea a producción en pocos pasos",
+            "Entrenamiento distribuido ajustado a tu flujo"
+          ]
+        },
+        {
+          "label": "Despliegue",
+          "leaves": [
+            "Despliega a entorno seguro y escalable",
+            "Un clic desde la consola de SageMaker"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Free tier disponible para arrancar",
+            "Sin servidores propios: tiempo para el ML"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Renombre y confusión",
+          "leaves": [
+            "El nombre cambió en 2024; hay dos 'SageMaker'",
+            "Los espacios de nombres antiguos siguen vigentes"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "El free tier no cubre entrenamientos largos",
+            "Precios por uso: presupuesta antes de entrenar"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "La plataforma unificada añade piezas que aprender",
+            "SageMaker AI es una pieza dentro de la plataforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

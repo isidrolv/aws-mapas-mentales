@@ -1,0 +1,116 @@
+{
+  "lang": "es",
+  "title": "Amazon RDS",
+  "subtitle": "Ancla mental: la BD relacional donde AWS hace la faena",
+  "footer": "Fuentes: Amazon RDS User Guide (resumen, réplicas, copias automáticas, cuotas) y página de precios de Amazon RDS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Motores",
+          "leaves": [
+            "MySQL, PostgreSQL, MariaDB, Oracle, SQL Server y Db2",
+            "Cada motor con sus versiones soportadas",
+            "Clases db.m*, db.c*, db.r*, db.t*, db.z*, db.x*"
+          ]
+        },
+        {
+          "label": "Multi-AZ",
+          "leaves": [
+            "Standby síncrono en otra AZ, a cargo de AWS",
+            "Failover automático al detectar fallos",
+            "DB cluster: 2 lectores en 3.ª AZ que sirven lecturas"
+          ]
+        },
+        {
+          "label": "Réplicas",
+          "leaves": [
+            "Réplicas de solo lectura, asíncronas",
+            "Hasta 15 por instancia primaria por defecto",
+            "También entre regiones, con canal seguro"
+          ]
+        },
+        {
+          "label": "Copias automáticas",
+          "leaves": [
+            "Retención de 0 a 35 días",
+            "Restaura a cualquier punto del periodo",
+            "La primera es completa, las demás incrementales",
+            "Hasta 100 snapshots manuales por región"
+          ]
+        },
+        {
+          "label": "Almacenamiento",
+          "leaves": [
+            "SSD general o Provisioned IOPS, por GB",
+            "PiOPS: 1.000 a 256.000 IOPS, 100 GiB a 64 TiB",
+            "Storage magnético en desuso desde 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Gestión",
+          "leaves": [
+            "AWS gestiona parches, backups y recuperación",
+            "Sin tocar el hardware ni el sistema"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Añade réplicas para escalar las lecturas",
+            "Cambia la clase de instancia sin reinstalar"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "On-Demand por hora, sin compromiso",
+            "RIs de RDS: hasta 69 % menos en carga estable"
+          ]
+        },
+        {
+          "label": "Extras",
+          "leaves": [
+            "Sin coste por replicar Multi-AZ entre AZ",
+            "Free tier: 750 h/mes de t3.micro, 12 meses"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Afinar las consultas sigue siendo tuyo",
+            "El acceso al SO exige la opción RDS Custom"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas el storage provisionado, no el usado",
+            "Instancia parada: sigue costando su storage"
+          ]
+        },
+        {
+          "label": "Copias",
+          "leaves": [
+            "En Multi-AZ cluster, la retención mínima es 1 día",
+            "Cambiar retencia a 0 causa una interrupción"
+          ]
+        }
+      ]
+    }
+  ]
+}

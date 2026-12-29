@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "Amazon Comprehend",
+  "subtitle": "Ancla mental: NLP que extrae sentido y sentimiento del texto",
+  "footer": "Fuentes: Amazon Comprehend Developer Guide (qué es, insights, Custom, flywheels y precios), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué extrae",
+          "leaves": [
+            "Entidades: personas, lugares y objetos",
+            "Frases clave del documento",
+            "Sentimiento: positivo, neutro o negativo",
+            "Idioma dominante del texto"
+          ]
+        },
+        {
+          "label": "Más insights",
+          "leaves": [
+            "PII: direcciones, cuentas y teléfonos",
+            "Sentimiento por cada entidad (targeted)",
+            "Sintaxis: partes del discurso"
+          ]
+        },
+        {
+          "label": "Modos",
+          "leaves": [
+            "Análisis en tiempo real o trabajos asíncronos",
+            "Entrada UTF-8; custom acepta PDF e imágenes"
+          ]
+        },
+        {
+          "label": "Custom",
+          "leaves": [
+            "Clasificadores con tus propias categorías",
+            "Reconocedores de tus términos propios",
+            "Flywheels gestionan versiones del modelo"
+          ]
+        },
+        {
+          "label": "Clustering",
+          "leaves": [
+            "Agrupa documentos por temas (topic modeling)",
+            "Útil para corpus grandes y desordenados"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin expertise",
+          "leaves": [
+            "NLP potente con una API simple",
+            "Modelos preentrenados y siempre mejorando"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Analiza millones de documentos",
+            "Tiempo real con Firehose o con Lambda"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cifra resultados y volumen con tu KMS",
+            "Control de acceso con IAM"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Privacidad",
+          "leaves": [
+            "Puede guardar contenido para mejorar modelos",
+            "Revisa la política antes de datos sensibles"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas por documentos analizados",
+            "Entrenar custom y su endpoint se cobran"
+          ]
+        },
+        {
+          "label": "Calidad",
+          "leaves": [
+            "Los modelos genéricos no entienden tu jerga",
+            "Custom exige datos etiquetados tuyos"
+          ]
+        }
+      ]
+    }
+  ]
+}

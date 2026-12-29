@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS License Manager",
+  "subtitle": "Ancla mental: controla el uso de licencias en varias cuentas",
+  "footer": "Fuente: AWS License Manager User Guide, https://docs.aws.amazon.com/license-manager/latest/userguide/license-manager.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Inventario de licencias", "leaves": ["Centraliza el seguimiento de licencias de software", "Muestra uso entre cuentas y regiones", "Admite licencias propias mediante BYOL"]},
+      {"label": "Reglas de consumo", "leaves": ["Permite definir límites estrictos o flexibles", "Puede medir vCPU, núcleos, sockets o equipos", "El panel ayuda a preparar auditorías"]},
+      {"label": "Licencias distribuidas", "leaves": ["Los fabricantes pueden distribuir derechos de uso", "Los derechos pueden compartirse con cuentas", "Registra el uso y la hora de cada préstamo"]},
+      {"label": "Servicios integrados", "leaves": ["Se integra con EC2 y AWS Organizations", "Systems Manager amplía el inventario a servidores locales", "Marketplace puede crear licencias de vendedores"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Control centralizado", "leaves": ["Facilita revisar el uso en varias cuentas", "Las reglas ayudan a evitar exceso de consumo"]},
+      {"label": "Uso de licencias", "leaves": ["BYOL permite reutilizar licencias existentes", "Compara el uso con los derechos distribuidos"]},
+      {"label": "Datos para auditoría", "leaves": ["El panel mantiene visible el consumo", "Los eventos y métricas facilitan el seguimiento"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Condiciones legales", "leaves": ["Debes conocer los términos de cada fabricante", "El inventario no reemplaza una revisión legal"]},
+      {"label": "Configuración previa", "leaves": ["Las reglas y límites deben definirse correctamente", "El inventario local requiere integración adecuada"]},
+      {"label": "Dependencias de uso", "leaves": ["La visibilidad depende de recursos compatibles", "Cada cuenta consumidora necesita permisos"]}
+    ]}
+  ]
+}

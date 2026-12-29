@@ -1,0 +1,104 @@
+{
+  "lang": "es",
+  "title": "AWS Cost Explorer",
+  "subtitle": "Ancla mental: tu gráfico de gasto, con bola de cristal",
+  "footer": "Fuentes: AWS Cost Management User Guide (What is AWS Cost Explorer; Getting started; Using the default Cost Explorer reports; Scheduling email delivery of dashboard reports), página de producto AWS Cost Explorer y página Cloud Financial Management de AWS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Datos",
+          "leaves": [
+            "Hasta los últimos 13 meses de historial",
+            "Previsión de gasto hasta 18 meses",
+            "Se refresca al menos cada 24 horas",
+            "Usa el mismo conjunto de datos que el CUR"
+          ]
+        },
+        {
+          "label": "Informes",
+          "leaves": [
+            "Vistas preconfiguradas listas para usar",
+            "Crea, guarda y comparte informes",
+            "Informes con envío programado por email"
+          ]
+        },
+        {
+          "label": "Análisis",
+          "leaves": [
+            "Filtra por servicio, región o cuenta",
+            "Granularidad diaria o mensual",
+            "Compara periodos: mes contra mes",
+            "Pregunta en lenguaje natural con IA"
+          ]
+        },
+        {
+          "label": "Precios",
+          "leaves": [
+            "La interfaz web es gratis",
+            "API a 0,01 USD por petición paginada"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Decisiones",
+          "leaves": [
+            "Anticipa la factura con la previsión",
+            "Señala qué servicios disparan el gasto",
+            "Recomienda qué Reserved Instances comprar"
+          ]
+        },
+        {
+          "label": "Productividad",
+          "leaves": [
+            "Empieza con informes ya configurados",
+            "Top 5 tendencias de coste al abrir",
+            "Análisis ad hoc visual, sin SQL"
+          ]
+        },
+        {
+          "label": "Profundidad",
+          "leaves": [
+            "Granularidad horaria y por recurso (opcional)",
+            "Detecta anomalías y explora sus causas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Activación",
+          "leaves": [
+            "No se puede desactivar tras activarla",
+            "Solo se activa desde la consola web",
+            "El mes actual tarda un día en verse"
+          ]
+        },
+        {
+          "label": "Demoras",
+          "leaves": [
+            "El resto del historial tarda días",
+            "Algunos datos tardan más de 24 h"
+          ]
+        },
+        {
+          "label": "Previsión y exportación",
+          "leaves": [
+            "La previsión es solo una estimación",
+            "Para análisis total, descarga el CSV"
+          ]
+        }
+      ]
+    }
+  ]
+}

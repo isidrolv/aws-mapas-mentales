@@ -1,0 +1,103 @@
+{
+  "lang": "es",
+  "title": "AWS Snow Family",
+  "subtitle": "Ancla mental: petabytes en un dispositivo físico, sin depender de la red",
+  "footer": "Fuentes: AWS Snowball Edge Developer Guide (dispositivos, protección de datos y cambio de disponibilidad), página de producto AWS Snowball, blog AWS Snow device updates y lista Services in Full Shutdown (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Dispositivos físicos para mover datos sin red",
+            "También ejecutan cómputo de AWS en el borde",
+            "Son de AWS: se alquilan por trabajo, no se compran"
+          ]
+        },
+        {
+          "label": "Dispositivos vigentes",
+          "leaves": [
+            "Snowball Edge Storage Optimized: 210 TB útiles",
+            "Snowball Edge Compute Optimized: 28 TB NVMe",
+            "Ambos con 104 vCPU y 416 GB de memoria"
+          ]
+        },
+        {
+          "label": "Trabajo y envío",
+          "leaves": [
+            "Pides el dispositivo con un bucket S3 de destino",
+            "Se desbloquea con AWS OpsHub y se conecta a tu LAN",
+            "Al volver, AWS mueve los datos a S3 y los verifica"
+          ]
+        },
+        {
+          "label": "Cifrado y seguridad",
+          "leaves": [
+            "Tu clave KMS cifra el código de desbloqueo del trabajo",
+            "Datos en reposo con SSE y en tránsito con SSL",
+            "TPM, 256 bits y borrado según guías NIST al devolverlo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin red",
+          "leaves": [
+            "Mueve petabytes cuando el ancho de banda no alcanza",
+            "Procesa datos en sitio sin conexión a internet"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Hasta 1,5 GB/s de transferencia en Storage Optimized",
+            "Un puerto de hasta 100 Gbit para cargar datos"
+          ]
+        },
+        {
+          "label": "Cadena de custodia",
+          "leaves": [
+            "Chasis reforzado con sellos y detección de manipulación",
+            "Etiquetas NFC para verificar que el dispositivo es legítimo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Fin del servicio",
+          "leaves": [
+            "Cerrado a clientes nuevos desde el 7-nov-2025",
+            "Soporte en regiones comerciales hasta el 31-dic-2026",
+            "GovCloud y ADC con trabajos activos no se ven afectados"
+          ]
+        },
+        {
+          "label": "Dispositivos retirados",
+          "leaves": [
+            "Snowcone: soporte terminado el 12-nov-2025",
+            "Snowmobile: soporte terminado el 14-mar-2024",
+            "Snowblade: soporte terminado el 12-nov-2024"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Solo un puerto de red utilizable a la vez",
+            "Los cables y ópticas los pones tú",
+            "Alternativas: DataSync, Data Transfer Terminal u Outposts"
+          ]
+        }
+      ]
+    }
+  ]
+}

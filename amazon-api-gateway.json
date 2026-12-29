@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "Amazon API Gateway",
+  "subtitle": "Ancla mental: la puerta única por la que tu API entra y sale",
+  "footer": "Fuentes: FAQ oficial de Amazon API Gateway (aws.amazon.com/api-gateway/faqs: tipos de API, throttling, caché, seguridad, facturación) y Developer Guide, consultadas el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Tipos de API",
+          "leaves": [
+            "HTTP API: proxy ligero a Lambda o HTTP, más rápida",
+            "REST API: gestión completa: planes, claves y SDKs",
+            "WebSocket API: conexiones persistentes en tiempo real"
+          ]
+        },
+        {
+          "label": "Tráfico",
+          "leaves": [
+            "Escala a cientos de miles de llamadas concurrentes",
+            "Throttling por método o ruta, con tasa y burst"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Solo endpoints HTTPS; certificados propios opcionales",
+            "Auth con IAM, Cognito o authorizers Lambda",
+            "Protección automática contra DDoS de capa 3 y 7"
+          ]
+        },
+        {
+          "label": "Backends",
+          "leaves": [
+            "Integra con Lambda, Step Functions, HTTP y VPC",
+            "Integraciones privadas vía VPC Links"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Sin servidores: AWS gestiona toda la capa de API",
+            "Versiones y stages: despliegues sin cortar clientes"
+          ]
+        },
+        {
+          "label": "Protección",
+          "leaves": [
+            "Cache por stage para no llamar al backend cada vez",
+            "Throttling protege el backend ante picos de tráfico"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Sin tarifa mínima: pagas por millón de llamadas",
+            "WebSocket se factura por mensajes y minutos conectados"
+          ]
+        },
+        {
+          "label": "Desarrollo",
+          "leaves": [
+            "SDKs de cliente para Android, iOS, JS, Ruby y Java",
+            "Importa y exporta definiciones OpenAPI y Swagger"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "HTTP vs REST",
+          "leaves": [
+            "HTTP API no soporta planes de uso ni monetización",
+            "HTTP API no genera SDKs de cliente"
+          ]
+        },
+        {
+          "label": "Solo REST",
+          "leaves": [
+            "La cache solo existe en APIs REST",
+            "Documentación y Swagger solo en REST API",
+            "Resource policies solo disponibles en REST APIs"
+          ]
+        },
+        {
+          "label": "Tráfico",
+          "leaves": [
+            "El throttle devuelve 429 si superas la tasa fijada",
+            "Los mensajes WebSocket no superan 128 KB"
+          ]
+        }
+      ]
+    }
+  ]
+}

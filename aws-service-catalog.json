@@ -1,0 +1,101 @@
+{
+  "lang": "es",
+  "title": "AWS Service Catalog",
+  "subtitle": "Ancla mental: catálogo de productos aprobados, listos para lanzar",
+  "footer": "Fuentes: AWS Service Catalog Developer Guide (qué es, beneficios) y página oficial de precios de Service Catalog y AppRegistry, consultados el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Catálogo gobernado",
+          "leaves": [
+            "Productos IT aprobados para AWS",
+            "Portafolios con restricciones y etiquetas",
+            "Versiones que se propagan a los portafolios"
+          ]
+        },
+        {
+          "label": "Autoservicio",
+          "leaves": [
+            "El usuario lanza productos por sí mismo",
+            "Acceso por usuarios y grupos de IAM",
+            "Sin acceso directo a los servicios base"
+          ]
+        },
+        {
+          "label": "Gobierno",
+          "leaves": [
+            "Restringe tipo de instancia y configuración",
+            "Mismo producto en varios portafolios",
+            "Compartir entre cuentas de la organización"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "1.000 llamadas API gratis por cuenta y mes",
+            "Después, $0,0007 por llamada",
+            "AppRegistry: apps y tags siempre gratis"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Estandarización",
+          "leaves": [
+            "Misma configuración aprobada en toda la org",
+            "Cumplimiento por diseño"
+          ]
+        },
+        {
+          "label": "Agilidad",
+          "leaves": [
+            "Lanzamientos rápidos sin tickets",
+            "Actualiza una vez, actualiza todo"
+          ]
+        },
+        {
+          "label": "Coste mínimo",
+          "leaves": [
+            "Sin cuotas ni compromisos",
+            "1.000 llamadas gratis cubren montajes típicos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes indirectos",
+          "leaves": [
+            "Pagas los recursos lanzados",
+            "Al superar 1.000 API calls, $0,0007 cada una"
+          ]
+        },
+        {
+          "label": "Administración",
+          "leaves": [
+            "Hay que curar productos y versiones",
+            "Configurar restricciones lleva trabajo",
+            "Multi-cuenta requiere montar hub y spokes"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Solo despliega lo publicado por el admin",
+            "El autoservicio depende de portafolios compartidos"
+          ]
+        }
+      ]
+    }
+  ]
+}

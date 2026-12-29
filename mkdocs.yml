@@ -1,0 +1,218 @@
+site_name: "Mapas mentales de AWS"
+site_description: "Infografías handwritten de servicios de AWS: propiedades, ventajas y desventajas con fuentes oficiales."
+site_url: https://isidrolv.github.io/aws-mapas-mentales/
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.indexes
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: "Cambiar a modo oscuro"
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: "Cambiar a modo claro"
+plugins:
+  - search:
+      lang: es
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Inicio: index.md
+  - "Cómputo":
+      - computo/index.md
+      - "Amazon EC2": computo/amazon-ec2.md
+      - "EC2 Spot Instances": computo/ec2-spot-instances.md
+      - "EC2 On-Demand Instances": computo/ec2-on-demand-instances.md
+      - "Compute Savings Plans": computo/compute-savings-plans.md
+      - "EC2 Instance Savings Plans": computo/ec2-instance-savings-plans.md
+      - "EC2 Reserved Instances": computo/ec2-reserved-instances.md
+      - "EC2 Dedicated Hosts": computo/ec2-dedicated-hosts.md
+      - "AWS Lambda": computo/aws-lambda.md
+      - "AWS Fargate": computo/aws-fargate.md
+      - "AWS Batch": computo/aws-batch.md
+      - "AWS Elastic Beanstalk": computo/aws-elastic-beanstalk.md
+      - "Amazon Lightsail": computo/amazon-lightsail.md
+      - "Amazon ECS": computo/amazon-ecs.md
+      - "Amazon EKS": computo/amazon-eks.md
+      - "Amazon ECR": computo/amazon-ecr.md
+      - "AWS Outposts, Local Zones y Wavelength": computo/aws-outposts-local-zones-wavelength.md
+  - "Redes y entrega de contenido":
+      - redes/index.md
+      - "AWS Transit Gateway": redes/aws-transit-gateway.md
+      - "Amazon Route 53": redes/amazon-route-53.md
+      - "AWS PrivateLink": redes/aws-privatelink.md
+      - "AWS Global Accelerator": redes/aws-global-accelerator.md
+      - "Amazon CloudFront": redes/amazon-cloudfront.md
+      - "AWS Direct Connect": redes/aws-direct-connect.md
+      - "AWS Site-to-Site VPN": redes/aws-site-to-site-vpn.md
+      - "AWS VPN CloudHub": redes/aws-vpn-cloudhub.md
+      - "Amazon VPC": redes/amazon-vpc.md
+      - "Application Load Balancer": redes/application-load-balancer.md
+      - "Network Load Balancer": redes/network-load-balancer.md
+      - "Gateway Load Balancer": redes/gateway-load-balancer.md
+      - "Classic Load Balancer": redes/classic-load-balancer.md
+      - "Amazon API Gateway": redes/amazon-api-gateway.md
+      - "AWS Client VPN": redes/aws-client-vpn.md
+  - "Almacenamiento":
+      - almacenamiento/index.md
+      - "Amazon S3": almacenamiento/amazon-s3.md
+      - "Amazon S3 Standard-IA": almacenamiento/amazon-s3-standard-ia.md
+      - "Amazon S3 Glacier Instant Retrieval": almacenamiento/amazon-s3-glacier-instant-retrieval.md
+      - "Amazon S3 Glacier Flexible Retrieval": almacenamiento/amazon-s3-glacier-flexible-retrieval.md
+      - "Amazon S3 Glacier Deep Archive": almacenamiento/amazon-s3-glacier-deep-archive.md
+      - "Amazon S3 Intelligent-Tiering": almacenamiento/amazon-s3-intelligent-tiering.md
+      - "Amazon EBS": almacenamiento/amazon-ebs.md
+      - "Amazon EFS": almacenamiento/amazon-efs.md
+      - "EC2 Instance Store": almacenamiento/ec2-instance-store.md
+      - "AWS Backup": almacenamiento/aws-backup.md
+      - "Amazon FSx": almacenamiento/amazon-fsx.md
+      - "AWS Elastic Disaster Recovery": almacenamiento/aws-elastic-disaster-recovery.md
+  - "Bases de datos y análisis":
+      - bases-datos/index.md
+      - "Amazon RDS": bases-datos/amazon-rds.md
+      - "Amazon Aurora": bases-datos/amazon-aurora.md
+      - "Amazon DynamoDB": bases-datos/amazon-dynamodb.md
+      - "Amazon Redshift": bases-datos/amazon-redshift.md
+      - "Amazon ElastiCache": bases-datos/amazon-elasticache.md
+      - "Amazon MemoryDB": bases-datos/amazon-memorydb-for-redis.md
+      - "Amazon Neptune": bases-datos/amazon-neptune.md
+      - "Amazon QLDB": bases-datos/amazon-qldb.md
+      - "Amazon Timestream": bases-datos/amazon-timestream.md
+      - "Amazon DocumentDB (with MongoDB compatibility)": bases-datos/amazon-documentdb.md
+      - "Amazon OpenSearch Service": bases-datos/amazon-opensearch-service.md
+      - "Amazon Athena": bases-datos/amazon-athena.md
+      - "AWS Glue": bases-datos/aws-glue.md
+      - "Amazon EMR": bases-datos/amazon-emr.md
+      - "Amazon QuickSight": bases-datos/amazon-quicksight.md
+      - "AWS Data Exchange": bases-datos/aws-data-exchange.md
+  - "Integración y mensajería":
+      - integracion/index.md
+      - "Amazon SQS (Simple Queue Service)": integracion/amazon-sqs.md
+      - "Amazon SNS (Simple Notification Service)": integracion/amazon-sns.md
+      - "Amazon EventBridge": integracion/amazon-eventbridge.md
+      - "Amazon Kinesis Data Streams": integracion/amazon-kinesis-data-streams.md
+      - "Amazon MSK": integracion/amazon-msk.md
+      - "AWS Step Functions": integracion/aws-step-functions.md
+  - "Migración y transferencia de datos":
+      - migracion/index.md
+      - "AWS Database Migration Service (DMS)": migracion/aws-database-migration-service.md
+      - "AWS Application Migration Service (MGN)": migracion/aws-application-migration-service.md
+      - "AWS DataSync": migracion/aws-datasync.md
+      - "AWS Storage Gateway": migracion/aws-storage-gateway.md
+      - "AWS Transfer Family": migracion/aws-transfer-family.md
+      - "AWS Migration Hub": migracion/aws-migration-hub.md
+      - "AWS Application Discovery Service": migracion/aws-application-discovery-service.md
+      - "AWS Schema Conversion Tool (SCT)": migracion/aws-schema-conversion-tool.md
+      - "AWS Snow Family": migracion/aws-snow-family.md
+      - "Migration Evaluator": migracion/aws-migration-evaluator.md
+  - "Seguridad, identidad y cumplimiento":
+      - seguridad/index.md
+      - "AWS IAM": seguridad/aws-iam.md
+      - "AWS WAF vs. AWS Shield": seguridad/aws-waf-vs-shield.md
+      - "AWS Shield Advanced": seguridad/aws-shield-advanced.md
+      - "Amazon GuardDuty": seguridad/amazon-guardduty.md
+      - "Amazon Inspector": seguridad/amazon-inspector.md
+      - "AWS Security Hub": seguridad/aws-security-hub.md
+      - "IAM Permission Sets": seguridad/iam-permission-sets.md
+      - "Service Control Policies (SCP)": seguridad/service-control-policies.md
+      - "AWS IAM Identity Center": seguridad/aws-iam-identity-center.md
+      - "Amazon Cognito": seguridad/amazon-cognito.md
+      - "AWS Key Management Service (KMS)": seguridad/aws-kms.md
+      - "AWS Secrets Manager": seguridad/aws-secrets-manager.md
+      - "AWS Certificate Manager (ACM)": seguridad/aws-certificate-manager.md
+      - "AWS Audit Manager": seguridad/aws-audit-manager.md
+      - "Amazon Macie": seguridad/amazon-macie.md
+      - "Amazon Detective": seguridad/amazon-detective.md
+      - "AWS Network Firewall": seguridad/aws-network-firewall.md
+      - "AWS Firewall Manager": seguridad/aws-firewall-manager.md
+      - "AWS Artifact": seguridad/aws-artifact.md
+      - "AWS CloudHSM": seguridad/aws-cloudhsm.md
+      - "AWS Directory Service": seguridad/aws-directory-service.md
+      - "AWS Resource Access Manager (RAM)": seguridad/aws-ram.md
+  - "Administración y gobernanza":
+      - administracion/index.md
+      - "AWS Organizations": administracion/aws-organizations.md
+      - "AWS Control Tower": administracion/aws-control-tower.md
+      - "AWS Service Catalog": administracion/aws-service-catalog.md
+      - "AWS Systems Manager": administracion/aws-systems-manager.md
+      - "AWS Config": administracion/aws-config.md
+      - "AWS Config Rules": administracion/aws-config-rules.md
+      - "Amazon CloudWatch": administracion/amazon-cloudwatch.md
+      - "AWS Trusted Advisor": administracion/aws-trusted-advisor.md
+      - "AWS CloudTrail": administracion/aws-cloudtrail.md
+      - "AWS CloudFormation": administracion/aws-cloudformation.md
+      - "AWS Auto Scaling": administracion/aws-auto-scaling.md
+      - "AWS Compute Optimizer": administracion/aws-compute-optimizer.md
+      - "AWS Health Dashboard": administracion/aws-health-dashboard.md
+      - "AWS Launch Wizard": administracion/aws-launch-wizard.md
+      - "AWS License Manager": administracion/aws-license-manager.md
+      - "AWS Resource Groups y Tag Editor": administracion/aws-resource-groups-tag-editor.md
+      - "AWS Well-Architected Tool": administracion/aws-well-architected-tool.md
+      - "Service Quotas": administracion/aws-service-quotas.md
+  - "Facturación, precios y soporte":
+      - finanzas/index.md
+      - "AWS Budgets": finanzas/aws-budgets.md
+      - "AWS Cost Explorer": finanzas/aws-cost-explorer.md
+      - "AWS Cost and Usage Report": finanzas/aws-cost-and-usage-report.md
+      - "AWS Billing Conductor": finanzas/aws-billing-conductor.md
+      - "AWS Pricing Calculator": finanzas/aws-pricing-calculator.md
+      - "AWS Marketplace": finanzas/aws-marketplace.md
+      - "AWS Support": finanzas/aws-support-plans.md
+  - "Herramientas de desarrollador":
+      - herramientas/index.md
+      - "Acceso a AWS: consola, CLI y SDK": herramientas/acceso-a-aws.md
+      - "AWS Cloud9": herramientas/aws-cloud9.md
+      - "AWS AppConfig": herramientas/aws-appconfig.md
+      - "AWS CodeCommit": herramientas/aws-codecommit.md
+      - "AWS CodeBuild": herramientas/aws-codebuild.md
+      - "AWS CodeDeploy": herramientas/aws-codedeploy.md
+      - "AWS CodePipeline": herramientas/aws-codepipeline.md
+      - "AWS CodeArtifact": herramientas/aws-codeartifact.md
+      - "AWS CodeStar": herramientas/aws-codestar.md
+      - "AWS X-Ray": herramientas/aws-x-ray.md
+      - "AWS Amplify": herramientas/aws-amplify.md
+      - "AWS AppSync": herramientas/aws-appsync.md
+      - "AWS Device Farm": herramientas/aws-device-farm.md
+  - "Inteligencia artificial y machine learning":
+      - ia/index.md
+      - "Amazon SageMaker AI": ia/amazon-sagemaker.md
+      - "Amazon Comprehend": ia/amazon-comprehend.md
+      - "Amazon Kendra": ia/amazon-kendra.md
+      - "Amazon Lex": ia/amazon-lex.md
+      - "Amazon Polly": ia/amazon-polly.md
+      - "Amazon Rekognition": ia/amazon-rekognition.md
+      - "Amazon Textract": ia/amazon-textract.md
+      - "Amazon Transcribe": ia/amazon-transcribe.md
+      - "Amazon Translate": ia/amazon-translate.md
+      - "Amazon Q": ia/amazon-q.md
+      - "AWS Quick": ia/aws-quick.md
+  - "Internet de las cosas (IoT)":
+      - iot/index.md
+      - "AWS IoT Core": iot/aws-iot-core.md
+      - "AWS IoT Greengrass": iot/aws-iot-greengrass.md
+  - "Aplicaciones de negocio y usuario final":
+      - negocio/index.md
+      - "Amazon Connect": negocio/amazon-connect.md
+      - "Amazon Simple Email Service (SES)": negocio/amazon-ses.md
+      - "Amazon WorkSpaces": negocio/amazon-workspaces.md
+      - "Amazon AppStream 2.0": negocio/amazon-appstream.md
+      - "Amazon WorkSpaces Secure Browser": negocio/amazon-workspaces-secure-browser.md
+      - "AWS Activate, AWS IQ y AWS Managed Services": negocio/aws-activate-iq-ams.md

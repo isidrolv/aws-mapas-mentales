@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Directory Service",
+  "subtitle": "Ancla mental: directorios para identidades y aplicaciones en AWS",
+  "footer": "Fuente: AWS Directory Service Administration Guide, https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Directorio gestionado", "leaves": ["Managed Microsoft AD usa Active Directory real", "AWS supervisa y recupera el directorio", "Admite extensiones de esquema y grupos"]},
+      {"label": "Conector AD", "leaves": ["AD Connector conecta con el AD local", "Reenvía la autenticación al directorio local", "No requiere sincronizar el directorio"]},
+      {"label": "Directorio simple", "leaves": ["Simple AD es compatible con AD mediante Samba 4", "Incluye cuentas, grupos y políticas de grupo", "Es un directorio independiente en la nube"]},
+      {"label": "Aplicaciones compatibles", "leaves": ["Managed AD se integra con WorkSpaces", "Identity Center puede usar Managed AD", "Permite unir instancias EC2 al dominio"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Identidad existente", "leaves": ["Reutiliza credenciales de un AD local", "La confianza permite conectar directorios"]},
+      {"label": "Operación gestionada", "leaves": ["AWS realiza instantáneas diarias", "Admite controladores de dominio adicionales"]},
+      {"label": "Opciones distintas", "leaves": ["Elige un proxy o un directorio propio", "Standard y Enterprise atienden distintas escalas"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Límites de Simple AD", "leaves": ["Simple AD no admite relaciones de confianza", "Simple AD no admite MFA ni extensiones de esquema"]},
+      {"label": "Dependencia local", "leaves": ["AD Connector depende del directorio local", "Los usuarios y contraseñas se administran allí"]},
+      {"label": "Compatibilidad", "leaves": ["Simple AD no es Microsoft AD completo", "AD Connector y Simple AD no admiten RDS SQL Server"]}
+    ]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "Service Quotas",
+  "subtitle": "Ancla mental: consulta y solicita aumentos de límites de AWS",
+  "footer": "Fuente: Service Quotas User Guide, https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Cuotas de servicio", "leaves": ["Una cuota limita recursos u operaciones de AWS", "Cada servicio establece valores predeterminados", "Las cuotas pueden ser globales o regionales"]},
+      {"label": "Consola central", "leaves": ["Permite consultar cuotas de varios servicios", "Muestra si una cuota se puede aumentar", "Distingue entre valor predeterminado y aplicado"]},
+      {"label": "Solicitud de aumento", "leaves": ["Permite pedir aumentos de cuotas ajustables", "El alcance puede ser de cuenta o recurso", "AWS revisa las solicitudes de aumento"]},
+      {"label": "Seguimiento de uso", "leaves": ["Puede mostrar gráficos de utilización", "La gestión automática avisa antes de agotar cuotas", "La consola, CLI y API permiten consultar cuotas"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Visión central", "leaves": ["Consulta límites sin visitar cada servicio", "Facilita planificar capacidad entre regiones"]},
+      {"label": "Aumento anticipado", "leaves": ["Permite solicitar más capacidad antes de necesitarla", "Muestra el valor aplicado tras un aumento"]},
+      {"label": "Avisos de uso", "leaves": ["La gestión automática puede notificar utilización", "Los gráficos ayudan a detectar límites próximos"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Aprobación no garantizada", "leaves": ["Una solicitud puede aprobarse parcialmente", "AWS también puede rechazar el aumento solicitado"]},
+      {"label": "Cuotas no ajustables", "leaves": ["No todas las cuotas permiten solicitar aumento", "El alcance de una cuota varía según el servicio"]},
+      {"label": "Tiempos de gestión", "leaves": ["La revisión de un aumento puede tardar", "Conviene solicitar capacidad antes de un pico"]}
+    ]}
+  ]
+}

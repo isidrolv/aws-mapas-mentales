@@ -1,0 +1,111 @@
+{
+  "lang": "es",
+  "title": "Amazon EKS",
+  "subtitle": "Ancla mental: Kubernetes sin operar el plano de control",
+  "footer": "Fuentes: Amazon EKS User Guide (What is Amazon EKS) y página de precios de Amazon EKS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Kubernetes gestionado por AWS",
+            "AWS opera y escala el plano de control",
+            "Certificado conforme a Kubernetes"
+          ]
+        },
+        {
+          "label": "Modos",
+          "leaves": [
+            "Estándar: tú cuidas los nodos EC2",
+            "Auto Mode: AWS también gestiona nodos",
+            "Anywhere e híbrido: tu datacenter"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "0,10 USD/h por clúster (estándar)",
+            "Soporte extendido: 0,60 USD/hora",
+            "Nodos, EBS e IPv4 se pagan aparte"
+          ]
+        },
+        {
+          "label": "Versiones",
+          "leaves": [
+            "Cada versión: 14 meses de soporte",
+            "12 meses más en soporte extendido"
+          ]
+        },
+        {
+          "label": "Acceso",
+          "leaves": [
+            "IAM junto al RBAC de Kubernetes",
+            "Herramientas K8s de la comunidad valen"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Menos operación",
+          "leaves": [
+            "Sin operar etcd ni el API server",
+            "Auto Mode parchea y escala nodos",
+            "Despliegues más rápidos, menos carga"
+          ]
+        },
+        {
+          "label": "Ecosistema",
+          "leaves": [
+            "Apps K8s corren sin refactorizar",
+            "Argo CD y ACK como capacidades",
+            "Plugins y herramientas comunitarias"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Todo el catálogo EC2, Graviton incluido",
+            "Fargate para pods sin servidores",
+            "Clústeres locales en Outposts también"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste base",
+          "leaves": [
+            "Cobra por clúster aunque esté vacío",
+            "Un clúster por entorno multiplica coste",
+            "No actualizar: de 0,10 a 0,60 USD/h"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Kubernetes sigue siendo complejo",
+            "En estándar, parchear nodos es tuyo",
+            "El tráfico plano-nodos se tarifica"
+          ]
+        },
+        {
+          "label": "Ciclo de versiones",
+          "leaves": [
+            "Actualiza cada ~14 meses o paga",
+            "El extendido solo dura 12 meses"
+          ]
+        }
+      ]
+    }
+  ]
+}

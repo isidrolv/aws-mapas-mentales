@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "title": "AWS Budgets",
+  "subtitle": "Ancla mental: techo de gasto con avisos a tiempo",
+  "footer": "Fuentes: AWS Cost Management User Guide (Managing your costs with AWS Budgets; Configuring budget actions), página AWS Budgets Pricing y página Cloud Financial Management de AWS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Tipos de presupuesto",
+          "leaves": [
+            "Presupuestos de coste y de uso",
+            "De utilización y cobertura de RI",
+            "De utilización y cobertura de Savings Plans",
+            "De coste de IA: Bedrock, Kiro y AWS Quick"
+          ]
+        },
+        {
+          "label": "Alertas",
+          "leaves": [
+            "Avisos por gasto real y por previsión",
+            "A email, temas SNS o a ambos",
+            "Alertas también en apps de chat",
+            "Actualiza datos hasta 3 veces al día"
+          ]
+        },
+        {
+          "label": "Acciones",
+          "leaves": [
+            "Aplican políticas IAM o SCP",
+            "Pueden frenar instancias EC2 y RDS",
+            "Automáticas o con aprobación manual",
+            "Pueden bloquear peticiones de Bedrock"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Periodos a medida por proyecto",
+            "Filtrado por servicio, cuenta o etiqueta",
+            "Compatible con facturación consolidada"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Precio",
+          "leaves": [
+            "Monitorizar y recibir alertas es gratis",
+            "Los dos primeros con acciones, gratis",
+            "Siguientes con acciones: 0,10 USD al día"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Avisa de la previsión antes de pasarte",
+            "Actúa por ti al superar un umbral",
+            "Un presupuesto por equipo o proyecto"
+          ]
+        },
+        {
+          "label": "Visibilidad",
+          "leaves": [
+            "Vigila RI y Savings Plans sin usar",
+            "Alerta en minutos del gasto de IA",
+            "Reportes por email diarios o periódicos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Retraso",
+          "leaves": [
+            "El aviso llega horas después del gasto",
+            "Puedes pasarte antes de recibir alerta",
+            "Entre actualizaciones pasan 8-12 horas"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Sin uso compartido entre cuentas",
+            "Solo ve un presupuesto quien tiene acceso",
+            "Cada informe por email: 0,01 USD"
+          ]
+        },
+        {
+          "label": "Alcance de acciones",
+          "leaves": [
+            "EC2 y RDS solo en tu propia cuenta",
+            "Los de IA por usuario solo alertan"
+          ]
+        }
+      ]
+    }
+  ]
+}

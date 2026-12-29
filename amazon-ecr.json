@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "title": "Amazon ECR",
+  "subtitle": "Ancla mental: el registro privado de imágenes de AWS",
+  "footer": "Fuentes: Amazon ECR User Guide (What is Amazon ECR y features) y página de precios de Amazon ECR (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Registro de imágenes gestionado por AWS",
+            "Privado, con permisos IAM por recurso",
+            "Docker, imágenes OCI y artefactos OCI"
+          ]
+        },
+        {
+          "label": "Funciones",
+          "leaves": [
+            "Ciclo de vida limpia lo no usado",
+            "Escaneo de vulnerabilidades al push",
+            "Réplica entre regiones y cuentas",
+            "Pull-through cache de registros externos"
+          ]
+        },
+        {
+          "label": "Firma",
+          "leaves": [
+            "Firma automática al subir imágenes",
+            "Tags inmutables si los activas"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Extensión natural de ECS y EKS",
+            "Push y pull con tu CLI de siempre"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Pagas almacenamiento y transferencia",
+            "Firma y réplica: opt-in facturables"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Permisos finos con políticas IAM",
+            "Acceso sin claves fijas vía IAM",
+            "Escanea antes de desplegar nada"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Alta disponibilidad y escalado (HA)",
+            "Limpieza automática programable",
+            "Caché de imágenes externas cerca"
+          ]
+        },
+        {
+          "label": "Ecosistema",
+          "leaves": [
+            "Nativo para ECS, EKS y Batch",
+            "Publica imágenes abiertas en ECR Public"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Los pulls repetidos suman transferencia",
+            "Réplica duplica el almacenamiento"
+          ]
+        },
+        {
+          "label": "Gobernanza",
+          "leaves": [
+            "Tags mutables salvo que los cierres",
+            "El registro público es otro servicio"
+          ]
+        },
+        {
+          "label": "Regional",
+          "leaves": [
+            "Cada imagen vive en su región por defecto",
+            "Copiar entre regiones hay que activarlo"
+          ]
+        }
+      ]
+    }
+  ]
+}

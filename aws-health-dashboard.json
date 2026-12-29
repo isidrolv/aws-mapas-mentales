@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Health Dashboard",
+  "subtitle": "Ancla mental: avisos de salud generales y de tu cuenta",
+  "footer": "Fuente: AWS Health User Guide, https://docs.aws.amazon.com/health/latest/ug/what-is-aws-health.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Vista pública", "leaves": ["Muestra eventos públicos de servicios de AWS", "No exige cuenta ni inicio de sesión", "Permite filtrar por servicio y región"]},
+      {"label": "Vista de cuenta", "leaves": ["Al iniciar sesión muestra eventos de tu cuenta", "Incluye cambios abiertos, recientes y programados", "Conserva un registro de eventos de 90 días"]},
+      {"label": "Vista de organización", "leaves": ["Puede mostrar eventos de AWS Organizations", "Reúne sucesos para las cuentas de la organización", "Separa eventos abiertos y cambios programados"]},
+      {"label": "Notificaciones y API", "leaves": ["AWS Health emite eventos a EventBridge", "La API integra eventos con otras herramientas", "El panel está disponible sin coste adicional"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Prevención operativa", "leaves": ["Avisa de actividades planificadas por AWS", "Ofrece orientación sobre eventos en curso"]},
+      {"label": "Acceso inmediato", "leaves": ["El panel de cuenta no requiere instalación", "La vista pública sirve sin credenciales AWS"]},
+      {"label": "Automatización", "leaves": ["EventBridge recibe eventos de Health sin cargo", "La API permite integrar sistemas de terceros"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Información pública", "leaves": ["La vista pública no muestra eventos de tu cuenta", "Los detalles personalizados requieren iniciar sesión"]},
+      {"label": "Acceso a la API", "leaves": ["La API requiere un plan de soporte compatible", "El plan depende de la región y de la cuenta"]},
+      {"label": "Alcance del panel", "leaves": ["Muestra eventos de AWS, no toda tu aplicación", "La vista de cuenta tiene historial limitado a 90 días"]}
+    ]}
+  ]
+}

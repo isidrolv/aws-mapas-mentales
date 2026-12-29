@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS IoT Core",
+  "subtitle": "Ancla mental: conecta dispositivos y servicios mediante mensajes",
+  "footer": "Fuente: AWS IoT Core Developer Guide, https://docs.aws.amazon.com/iot/latest/developerguide/what-is-aws-iot.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Conexión de dispositivos", "leaves": ["Conecta dispositivos entre sí y con servicios AWS", "El broker usa publicación y suscripción MQTT", "HTTPS permite publicar mensajes"]},
+      {"label": "Protocolos compatibles", "leaves": ["Admite MQTT y MQTT sobre WebSockets seguros", "IoT Core for LoRaWAN conecta dispositivos LoRaWAN", "Hay SDK para aplicaciones de dispositivos"]},
+      {"label": "Estado del dispositivo", "leaves": ["Device Shadow guarda el estado en la nube", "Distingue estado deseado y estado reportado", "El estado puede consultarse aunque esté desconectado"]},
+      {"label": "Reglas y acciones", "leaves": ["Las reglas filtran datos de mensajes MQTT", "Pueden guardar información en S3 o DynamoDB", "También pueden invocar funciones Lambda"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Integración cloud", "leaves": ["Conecta sensores con análisis y almacenamiento", "Las reglas pueden activar una máquina de estados"]},
+      {"label": "Estados persistentes", "leaves": ["Las apps consultan el shadow sin conexión al equipo", "El dispositivo puede actualizarse al reconectar"]},
+      {"label": "Administración", "leaves": ["La consola permite gestionar objetos y políticas", "Las API y SDK permiten automatizar la gestión"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Acceso y permisos", "leaves": ["Las reglas necesitan permisos para usar otros servicios", "Hay que gestionar certificados y políticas"]},
+      {"label": "Mensajes y estado", "leaves": ["Los mensajes no garantizan orden de llegada", "El shadow requiere coordinación entre apps y equipos"]},
+      {"label": "Costes asociados", "leaves": ["Las acciones generan cargos de servicios usados", "Las cuotas de mensajería deben revisarse"]}
+    ]}
+  ]
+}

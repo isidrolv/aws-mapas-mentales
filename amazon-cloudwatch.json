@@ -1,0 +1,117 @@
+{
+  "lang": "es",
+  "title": "Amazon CloudWatch",
+  "subtitle": "Ancla mental: el pulso completo de tus métricas, logs y alarmas",
+  "footer": "Fuentes: Amazon CloudWatch User Guide (conceptos de métricas, retención de datos, límites de alarmas, dashboards y CloudWatch Logs) y página de precios de Amazon CloudWatch (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Métricas",
+          "leaves": [
+            "Definidas por espacio de nombres y dimensiones",
+            "Hasta 30 dimensiones por métrica",
+            "Cada combinación de dimensiones es una métrica",
+            "Resolución estándar de 1 minuto; alta de 1 segundo"
+          ]
+        },
+        {
+          "label": "Retención",
+          "leaves": [
+            "1 minuto: 15 días; 5 minutos: 63 días",
+            "1 hora: conservado 455 días (15 meses)",
+            "Datos subminuto: solo 3 horas"
+          ]
+        },
+        {
+          "label": "Alarmas",
+          "leaves": [
+            "Por umbral, anomalías o expresiones de métricas",
+            "Compuestas: combinan varias alarmas en una",
+            "Acciones: SNS, Lambda y Auto Scaling"
+          ]
+        },
+        {
+          "label": "Logs",
+          "leaves": [
+            "Log groups por aplicación, servicio o recurso",
+            "Retención por defecto: los logs no expiran",
+            "Consultas ad hoc en tiempo real con Insights"
+          ]
+        },
+        {
+          "label": "Dashboards",
+          "leaves": [
+            "Globales: no pertenecen a una región concreta",
+            "Hasta 500 widgets por dashboard"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Integración",
+          "leaves": [
+            "Los servicios AWS envían sus métricas sin coste",
+            "Métricas, logs y alarmas en un solo servicio",
+            "Dashboards automáticos gratis por recurso"
+          ]
+        },
+        {
+          "label": "Detección",
+          "leaves": [
+            "Alerta rápida ante desviaciones o anomalías",
+            "Histórico de 15 meses para analizar tendencias"
+          ]
+        },
+        {
+          "label": "Respuesta",
+          "leaves": [
+            "Notifica por email, SMS, HTTP y lanza Lambda",
+            "Cierra el bucle: de la alerta a la acción"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Métrica custom: $0,30 al mes en el primer tramo",
+            "Logs: $0,50 por GB ingerido en clase estándar",
+            "Alarma estándar: $0,10 por métrica alarma al mes"
+          ]
+        },
+        {
+          "label": "Cardinalidad",
+          "leaves": [
+            "Más dimensiones, más métricas: se paga cada una",
+            "GetMetricData se cobra siempre, sin free tier"
+          ]
+        },
+        {
+          "label": "Retención",
+          "leaves": [
+            "Los datos viejos solo se leen a mayor resolución",
+            "Si no pones retención, el almacenamiento crece sin límite"
+          ]
+        },
+        {
+          "label": "Dashboards",
+          "leaves": [
+            "Desde el cuarto dashboard se paga $3 al mes",
+            "Cada llamada a GetMetricWidgetImage tiene coste"
+          ]
+        }
+      ]
+    }
+  ]
+}

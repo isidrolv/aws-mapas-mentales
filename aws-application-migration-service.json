@@ -1,0 +1,117 @@
+{
+  "lang": "es",
+  "title": "AWS Application Migration Service (MGN)",
+  "subtitle": "Ancla mental: tu servidor completo, replicado y listo en EC2",
+  "footer": "Fuentes: AWS Transform MGN User Guide (qué es, terminología y regiones), AWS Transform MGN FAQs (precios, facturación y seguridad) y AWS Transform MGN pricing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué hace",
+          "leaves": [
+            "Rehosting automático de servidores a EC2 nativos",
+            "Replicación continua a nivel de bloque",
+            "El cutover final suele durar minutos"
+          ]
+        },
+        {
+          "label": "Fuentes admitidas",
+          "leaves": [
+            "Servidores físicos, VMware vSphere e Hyper-V",
+            "Nubes ajenas y EC2 entre regiones o cuentas",
+            "También de EC2-Classic a VPC"
+          ]
+        },
+        {
+          "label": "Sistema operativo",
+          "leaves": [
+            "Windows Server y distribuciones Linux",
+            "IPv4 e IPv6, este solo en regiones dual-stack"
+          ]
+        },
+        {
+          "label": "Arquitectura",
+          "leaves": [
+            "Agente en cada servidor origen",
+            "EC2 de replicación gestionado por AWS",
+            "Instancias de prueba y de cutover bajo demanda",
+            "Tres plantillas: replicar, lanzar y post-lanzar"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Destino: AZs, Local Zones y Outposts",
+            "Agrupar servidores en aplicaciones y olas",
+            "Los datos replicados se quedan en tu VPC",
+            "Rebautizado como AWS Transform MGN"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Downtime mínimo",
+          "leaves": [
+            "Tests no disruptivos antes del cutover",
+            "La fuente sigue operando mientras se replica"
+          ]
+        },
+        {
+          "label": "Sin cambios",
+          "leaves": [
+            "No hay que tocar apps ni arquitectura",
+            "Un mismo proceso para muchas cargas"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Operaciones en bloque a nivel de ola o app",
+            "Migra grandes números de servidores a la vez"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Período gratis de 90 días por servidor",
+            "Ruta privada por VPN o Direct Connect",
+            "Post-lanzamiento: DR, cambio de SO y licencias"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste oculto",
+          "leaves": [
+            "Cobra EC2 y EBS aunque estés en el periodo gratis",
+            "Pasados 90 días, se cobra por hora"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Solo rehosting: el refactoring va aparte",
+            "Replicación sin agente y vCenter acaban en dic-2027"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "La instancia de cutover no recibe cambios posteriores",
+            "Hay que prever una subred de staging en tu VPC"
+          ]
+        }
+      ]
+    }
+  ]
+}

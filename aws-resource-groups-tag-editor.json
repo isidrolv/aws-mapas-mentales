@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Resource Groups y Tag Editor",
+  "subtitle": "Ancla mental: organiza recursos y edita etiquetas en conjunto",
+  "footer": "Fuente: AWS Resource Groups User Guide, https://docs.aws.amazon.com/ARG/latest/userguide/resource-groups.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Grupos de recursos", "leaves": ["Un grupo reúne recursos de una misma región", "La pertenencia se define mediante una consulta", "Permite gestionar recursos relacionados juntos"]},
+      {"label": "Criterios de agrupación", "leaves": ["Una consulta puede usar etiquetas y tipos", "Otra puede usar recursos de un stack CloudFormation", "Los grupos de una región pueden anidarse"]},
+      {"label": "Etiquetas de recursos", "leaves": ["Las etiquetas usan pares de clave y valor", "Sirven para identificar y clasificar recursos", "Varias etiquetas se combinan con la condición AND"]},
+      {"label": "Editor de etiquetas", "leaves": ["Tag Editor busca en una o varias regiones", "Añade, modifica o quita etiquetas en lote", "Puede buscar recursos sin etiquetas"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Vista organizada", "leaves": ["Reúne recursos de una aplicación en una página", "Distingue entornos de desarrollo y producción"]},
+      {"label": "Operación conjunta", "leaves": ["Agrupa recursos para aplicar tareas comunes", "Evita revisar cada servicio por separado"]},
+      {"label": "Gestión de etiquetas", "leaves": ["Permite editar varios recursos seleccionados", "Una búsqueda puede filtrar por claves y valores"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Datos sensibles", "leaves": ["AWS recomienda no guardar datos privados en etiquetas", "Las etiquetas son visibles para fines administrativos"]},
+      {"label": "Cobertura de tipos", "leaves": ["No todos los recursos admiten Tag Editor", "La disponibilidad puede variar según la región"]},
+      {"label": "Grupos dinámicos", "leaves": ["Un grupo puede incorporar tipos nuevos con el tiempo", "Una acción masiva podría afectar recursos inesperados"]}
+    ]}
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "lang": "es",
+  "title": "Amazon ECS",
+  "subtitle": "Ancla mental: contenedores Docker con orquestación AWS",
+  "footer": "Fuentes: Amazon ECS Developer Guide (What is Amazon ECS y zonas soportadas) y página de precios de Amazon ECS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Orquestador de contenedores gestionado",
+            "Despliegue, escala y administración de apps",
+            "Integrado con ECR y con Docker"
+          ]
+        },
+        {
+          "label": "Piezas",
+          "leaves": [
+            "Task definition: el plano de la app",
+            "Task: trabajo que corre y se detiene",
+            "Service: app larga duración sin estado",
+            "Cluster: la infra que lo soporta"
+          ]
+        },
+        {
+          "label": "Capacidad",
+          "leaves": [
+            "Fargate serverless o tus instancias EC2",
+            "Managed Instances: AWS opera la flota",
+            "Anywhere: servidores propios al cluster"
+          ]
+        },
+        {
+          "label": "Escalado",
+          "leaves": [
+            "Auto Scaling de servicios (tareas)",
+            "Auto Scaling de clúster (instancias)"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Orquestación sin coste adicional",
+            "Pagas el cómputo subyacente elegido"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Menos fricción",
+          "leaves": [
+            "Buenas prácticas de AWS ya integradas",
+            "Sin operar un plano de control propio",
+            "Te centras en la app, no en el entorno"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Linux y Windows; x86 y ARM (Graviton)",
+            "Corre en nube, on-prem o el edge",
+            "Fargate para no tocar servidores"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Con ECR, CloudWatch y ELB de serie",
+            "Balanceadores y monitoreo integrados",
+            "Local Zones, Wavelength y Outposts"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Cerrado a AWS",
+          "leaves": [
+            "No es Kubernetes: estándar propio AWS",
+            "Menos portable que K8s entre nubes"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Modo EC2: tú gestionas la capacidad",
+            "En EC2 mantienes las instancias subyacentes"
+          ]
+        },
+        {
+          "label": "Costes adicionales",
+          "leaves": [
+            "Anywhere cobra por instancia y hora",
+            "Managed Instances suma tarifa extra"
+          ]
+        }
+      ]
+    }
+  ]
+}

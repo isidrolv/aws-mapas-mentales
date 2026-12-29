@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "AWS Resource Access Manager (RAM)",
+  "subtitle": "Ancla mental: comparte recursos entre cuentas sin duplicarlos",
+  "footer": "Fuente: AWS RAM User Guide, https://docs.aws.amazon.com/ram/latest/userguide/what-is.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Recurso compartido", "leaves": ["Un resource share agrupa recursos y destinatarios", "La cuenta propietaria conserva el recurso", "Una subred VPC puede compartirse entre cuentas"]},
+      {"label": "Destinatarios", "leaves": ["Comparte con cuentas de AWS específicas", "También con una organización o unidad organizativa", "Algunos tipos admiten roles y usuarios IAM"]},
+      {"label": "Permisos gestionados", "leaves": ["Cada tipo compartido usa permisos gestionados", "El consumidor necesita los permisos IAM adecuados", "Las políticas SCP de la cuenta siguen aplicando"]},
+      {"label": "Ámbito regional", "leaves": ["Los recursos regionales se comparten en su región", "También admite tipos de recursos globales", "CloudTrail registra actividad de recursos compartidos"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Menos duplicación", "leaves": ["Un recurso puede servir a varias cuentas", "Reduce el trabajo de mantener copias"]},
+      {"label": "Gobierno central", "leaves": ["La organización se comparte sin listar cuentas", "El propietario ve qué principales tienen acceso"]},
+      {"label": "Modelo de coste", "leaves": ["RAM no cobra por crear recursos compartidos", "El uso se factura según el servicio propietario"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Tipos compatibles", "leaves": ["Solo se comparten tipos admitidos por RAM", "No todos admiten compartir con usuarios o roles"]},
+      {"label": "Acceso externo", "leaves": ["Fuera de la organización puede requerirse invitación", "El destinatario debe aceptar cuando corresponda"]},
+      {"label": "Responsabilidad IAM", "leaves": ["Compartir no elimina los controles IAM", "Los recursos regionales permanecen en su región"]}
+    ]}
+  ]
+}

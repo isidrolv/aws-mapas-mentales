@@ -1,0 +1,115 @@
+{
+  "lang": "es",
+  "title": "AWS Storage Gateway",
+  "subtitle": "Ancla mental: tu app local usando el storage de la nube",
+  "footer": "Fuentes: AWS Storage Gateway documentation (overview, tipos de gateway y conceptos) y AWS Storage Gateway pricing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Puente entre apps locales y storage de AWS",
+            "Se instala como VM o como instancia EC2",
+            "VMware, Hyper-V o KVM como virtualizadores"
+          ]
+        },
+        {
+          "label": "File Gateway",
+          "leaves": [
+            "Comparte S3 como carpeta SMB o NFS",
+            "Variante FSx para Windows en la nube"
+          ]
+        },
+        {
+          "label": "Volume Gateway",
+          "leaves": [
+            "Volúmenes de bloque expuestos por iSCSI",
+            "Los datos viven en S3 o se migran a EBS",
+            "Dos arquitecturas: en caché y almacenada"
+          ]
+        },
+        {
+          "label": "Tape Gateway",
+          "leaves": [
+            "Cintas virtuales para apps de backup",
+            "Almacena en S3 o en S3 Glacier",
+            "Reemplaza cintas físicas sin tocar el backup",
+            "Caché local de cintas para latencia baja"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Cifrado y registro de auditoría incluidos",
+            "Soporta almacenamiento WORM"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Acceso",
+          "leaves": [
+            "Apps locales sin cambiar flujos de usuario",
+            "Latencia baja con el dato caliente en local"
+          ]
+        },
+        {
+          "label": "Elasticidad",
+          "leaves": [
+            "Almacenamiento prácticamente ilimitado",
+            "No exige comprar nuevo hardware de storage"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Primeros 100 GB al mes gratis por cuenta",
+            "Tape Gateway con tope de $125 al mes por gateway",
+            "Traslado a la VM en EC2 de la misma región: gratis"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Backup de SQL, Oracle y SAP directo a S3",
+            "Ideal para alimentar data lakes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Operación",
+          "leaves": [
+            "Tú despliegas y mantienes la VM del gateway",
+            "Cada tipo de gateway cubre un caso distinto"
+          ]
+        },
+        {
+          "label": "Costes",
+          "leaves": [
+            "CloudWatch, si se configura, añade cargos",
+            "El uso de EC2 para el gateway se paga aparte"
+          ]
+        },
+        {
+          "label": "Requisitos",
+          "leaves": [
+            "Volume exige iSCSI en tus servidores",
+            "File necesita buckets S3 como almacén"
+          ]
+        }
+      ]
+    }
+  ]
+}

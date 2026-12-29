@@ -1,0 +1,20 @@
+# Sitio compilado y copias generadas dentro de docs/
+site/
+docs/img/
+docs/mapas/
+
+# Python
+__pycache__/
+*.pyc
+.cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Copia de la guía de examen de terceros; se enlaza desde la web oficial.
+AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf
+
+# Temporales de exportación
+*.tmp

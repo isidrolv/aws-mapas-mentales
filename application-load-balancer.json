@@ -1,0 +1,120 @@
+{
+  "lang": "es",
+  "title": "Application Load Balancer",
+  "subtitle": "Ancla mental: capa 7, decide por el contenido de la petición",
+  "footer": "Fuentes: Application Load Balancers User Guide (qué es, listeners, target groups, load balancers) y página oficial de precios de Elastic Load Balancing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Capa 7",
+          "leaves": [
+            "Funciona en la capa 7 del modelo OSI",
+            "Reenvía por ruta, host, cabeceras o query",
+            "Soporta HTTP, HTTPS, HTTP/2 y gRPC"
+          ]
+        },
+        {
+          "label": "Escuchadores",
+          "leaves": [
+            "Reglas con prioridad, condiciones y acciones",
+            "TLS terminado en el ALB con certificados ACM",
+            "Redirecciones y respuestas HTTP personalizadas"
+          ]
+        },
+        {
+          "label": "Destinos",
+          "leaves": [
+            "Tipos de destino: instancia, IP o Lambda",
+            "Un destino puede estar en varios grupos",
+            "Algoritmos: round robin, menos peticiones, aleatorio"
+          ]
+        },
+        {
+          "label": "Red",
+          "leaves": [
+            "Mínimo 2 subredes de zonas distintas",
+            "Cada subred pide /27 con 8 IPs libres",
+            "Cross-zone activado por defecto"
+          ]
+        },
+        {
+          "label": "Sesión y límites",
+          "leaves": [
+            "Sesiones pegajosas por cookie (LB o app)",
+            "Idle timeout de 60 s por defecto",
+            "Dual-stack: IPv4 e IPv6 para clientes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Microservicios",
+          "leaves": [
+            "Una URL para varios servicios y dominios",
+            "Varios servicios en la misma instancia, por puerto",
+            "Health checks por grupo: cada servicio a su medida"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Destinos nuevos reciben tráfico al pasar el check",
+            "DNS failover: saca la zona mala de la resolución"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Integración con AWS WAF en el propio ALB",
+            "Autenticación con Cognito u OIDC integrada",
+            "Security group como firewall de entrada"
+          ]
+        },
+        {
+          "label": "Funciones",
+          "leaves": [
+            "Lambda como destino para cargas serverless",
+            "Protección anti-desincronización HTTP (desync)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "0,0225 $/h en US East 1, más 0,008 $ por LCU",
+            "Lambda como destino consume más LCU por GB",
+            "Cada LCU extra se mide por el mayor de 4 ejes"
+          ]
+        },
+        {
+          "label": "Dependencias",
+          "leaves": [
+            "Lambda destino: una función por grupo; sin gRPC ni IPv6",
+            "WAF no funciona en subredes Local Zone",
+            "Outposts: sin WAF, sin stickiness, sin JWT"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Sin 8 IPs libres, la escala se queda atascada",
+            "Muchas reglas encarecen el eje de evaluaciones",
+            "Sin IPv6 en la autenticación hacia el IdP"
+          ]
+        }
+      ]
+    }
+  ]
+}

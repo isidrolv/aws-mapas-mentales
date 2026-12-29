@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS X-Ray",
+  "subtitle": "Ancla mental: radiografía de cada petición para ver dónde falla",
+  "footer": "Fuentes: AWS X-Ray Developer Guide (qué es, instrumentación y mapa de trazas), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Recoge datos de las peticiones que sirves",
+            "Traza peticiones, respuestas y llamadas externas",
+            "Ve llamadas a servicios AWS, BDs y APIs web"
+          ]
+        },
+        {
+          "label": "Segmentos",
+          "leaves": [
+            "Cada traza se compone de segmentos JSON",
+            "Metadata sobre cada petición registrada"
+          ]
+        },
+        {
+          "label": "Instrumentación",
+          "leaves": [
+            "SDKs, agentes y daemon para instrumentar",
+            "Muchos casos se resuelven con configuración",
+            "El daemon (UDP) sube segmentos por lotes"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Lambda envía trazas y corre el daemon por ti",
+            "Incluido en Beanstalk y Lambda"
+          ]
+        },
+        {
+          "label": "Mapa",
+          "leaves": [
+            "Trace map: cliente, front y backend",
+            "Detecta cuellos de botella y picos de latencia"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Diagnóstico",
+          "leaves": [
+            "Ve errores y rendimiento en detalle",
+            "Filtra y analiza sin logs manuales"
+          ]
+        },
+        {
+          "label": "Servicios integrados",
+          "leaves": [
+            "Servicios AWS ya integrados con X-Ray",
+            "Cabeceras de tracing entran solas"
+          ]
+        },
+        {
+          "label": "Visibilidad",
+          "leaves": [
+            "Sigue la petición entre microservicios",
+            "Detalle de downstream: BDs y APIs",
+            "Sin depender solo de métricas de host"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Instrumentación",
+          "leaves": [
+            "Hay que instrumentar tu aplicación",
+            "Apps sin instrumentar no aparecen"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "El daemon es una pieza más que operar",
+            "Tráfico UDP en tu red: planifícalo"
+          ]
+        },
+        {
+          "label": "Aprendizaje",
+          "leaves": [
+            "Conceptos de traza y segmento al principio",
+            "Hay que leer bien el mapa de servicio"
+          ]
+        }
+      ]
+    }
+  ]
+}

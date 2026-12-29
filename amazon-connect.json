@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "Amazon Connect",
+  "subtitle": "Ancla mental: tu contact center en la nube, pago por uso",
+  "footer": "Fuentes: Guía de administración de Amazon Connect Customer (qué es y capacidades), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Identidad",
+          "leaves": [
+            "Hoy: 'Amazon Connect Customer' (renombrado)",
+            "Contact center omnicanal en la nube"
+          ]
+        },
+        {
+          "label": "Canales",
+          "leaves": [
+            "Voz de calidad, IVR conversacional y chatbots",
+            "Chat, SMS, mensajería y email",
+            "Llamadas in-app/web e incluso vídeo",
+            "Campañas salientes y autenticación por voz"
+          ]
+        },
+        {
+          "label": "Agentes",
+          "leaves": [
+            "Workspace con vista unificada del cliente",
+            "Agent Assist y gestión de casos",
+            "Guías paso a paso para el agente"
+          ]
+        },
+        {
+          "label": "Supervisión",
+          "leaves": [
+            "Informes y dashboards en tiempo real",
+            "Analítica conversacional en directo",
+            "Pronóstico, planificación y turnos"
+          ]
+        },
+        {
+          "label": "Administración",
+          "leaves": [
+            "UI self-service: cambios en minutos",
+            "APIs y SDKs modernos para builders"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Modelo",
+          "leaves": [
+            "Pago por uso: sin licencias de teléfono",
+            "Crece de un agente a miles sin invertir"
+          ]
+        },
+        {
+          "label": "Equipo",
+          "leaves": [
+            "Onboarding de agentes sencillo",
+            "Encaminamiento inteligente de contactos"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Operación segura, fiable y escalable",
+            "Configurable en minutos, no en meses"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Complejidad",
+          "leaves": [
+            "Flows, colas y perfiles: curva de aprendizaje",
+            "La omnicanalidad real exige diseño"
+          ]
+        },
+        {
+          "label": "Marca",
+          "leaves": [
+            "Renombrado a Connect Customer: docs mixtas",
+            "El examen aún lo llama Amazon Connect"
+          ]
+        },
+        {
+          "label": "Costes por canal",
+          "leaves": [
+            "El precio varía según el canal de comunicación",
+            "Las llamadas pueden añadir tarifas de telefonía"
+          ]
+        }
+      ]
+    }
+  ]
+}

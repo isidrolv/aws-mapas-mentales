@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "AWS CodeBuild",
+  "subtitle": "Ancla mental: compilación gestionada; pagas por minuto de build",
+  "footer": "Fuentes: AWS CodeBuild User Guide (qué es, beneficios y precios), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Compila código y pasa tests unitarios",
+            "Produce artefactos listos para desplegar",
+            "Servicio de build totalmente gestionado"
+          ]
+        },
+        {
+          "label": "Entornos",
+          "leaves": [
+            "Entornos preempaquetados: Maven, Gradle y más",
+            "Personalizable con tus propias herramientas"
+          ]
+        },
+        {
+          "label": "Ejecución",
+          "leaves": [
+            "Se lanza desde consola, CLI o SDK",
+            "Se añade a CodePipeline como acción de build",
+            "Escala solo con la cola de builds"
+          ]
+        },
+        {
+          "label": "Consola",
+          "leaves": [
+            "Buscador de recursos con la tecla /",
+            "Solo ves recursos con permiso"
+          ]
+        },
+        {
+          "label": "Modelo",
+          "leaves": [
+            "Bajo demanda: sin aprovisionar servidores",
+            "Pagas por minuto de compilación consumido"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin servidores",
+          "leaves": [
+            "Nada que parchear ni mantener tú",
+            "Escalado automático en picos de builds"
+          ]
+        },
+        {
+          "label": "Rapidez",
+          "leaves": [
+            "Apunta a tu script y primer build en marcha",
+            "Entornos listos para los lenguajes top"
+          ]
+        },
+        {
+          "label": "Pago",
+          "leaves": [
+            "Solo pagas los minutos que consumes",
+            "Sin coste de infraestructura ociosa"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Cada minuto de build se factura",
+            "Colas largas = facturas largas"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Menos control que un servidor propio",
+            "Los entornos custom requieren mantenimiento"
+          ]
+        },
+        {
+          "label": "Acoplamiento",
+          "leaves": [
+            "Brilla integrado en CodePipeline",
+            "Debes configurar el acceso a la fuente de código"
+          ]
+        }
+      ]
+    }
+  ]
+}

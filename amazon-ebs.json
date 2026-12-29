@@ -1,0 +1,129 @@
+{
+  "lang": "es",
+  "title": "Amazon EBS",
+  "subtitle": "Ancla mental: discos duraderos que sobreviven a la instancia",
+  "footer": "Fuentes: Amazon EC2 User Guide (Amazon EBS volumes, Amazon EBS volume types, gp3, io2, st1 y sc1, Amazon EBS snapshots y Detach an Amazon EBS volume) (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Naturaleza",
+          "leaves": [
+            "Almacenamiento de bloques duradero para EC2",
+            "Por defecto, cada volumen vive en una sola zona"
+          ]
+        },
+        {
+          "label": "Tipos de volumen",
+          "leaves": [
+            "gp3: SSD general, de 1 GiB a 64 TiB",
+            "io2: SSD de IOPS provisionados, hasta 256.000 IOPS",
+            "st1: HDD de alto throughput para escaneos grandes",
+            "sc1: HDD frío para datos accedidos de vez en cuando"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "gp3: 3.000 IOPS y 125 MiB/s de base incluidos",
+            "gp3: hasta 80.000 IOPS y 2.000 MiB/s provisionables",
+            "io2: bajo 500 microsegundos con instancias Nitro"
+          ]
+        },
+        {
+          "label": "Snapshots",
+          "leaves": [
+            "Copia incremental de punto en tiempo en S3",
+            "Se replica entre todas las zonas de la región",
+            "Recupera un volumen nuevo exacto en cualquier zona"
+          ]
+        },
+        {
+          "label": "Ciclo de vida",
+          "leaves": [
+            "Multi-Attach: un volumen en varias instancias a la vez",
+            "Los volúmenes se pueden borrar para dejar de pagar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Persistencia",
+          "leaves": [
+            "La terminación de la instancia no borra sus datos",
+            "El sistema queda como estaba al volver a arrancar"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Elastic Volumes ajusta el volumen en caliente",
+            "Migra de gp2 a gp3 sin interrumpir la instancia"
+          ]
+        },
+        {
+          "label": "Copias",
+          "leaves": [
+            "Snapshot para backup y clonado de volúmenes",
+            "Restaura el disco tras un fallo o un borrado"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "gp3 mantiene de forma indefinida el IOPS provisionado",
+            "io2 entrega rendimiento submilisegundo estable"
+          ]
+        },
+        {
+          "label": "Uso",
+          "leaves": [
+            "Sirve como disco de arranque y para bases de datos",
+            "También para apps con escaneos continuos de disco"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Zona única",
+          "leaves": [
+            "Solo se puede montar en instancias de la misma zona",
+            "Si falla la zona de disponibilidad, el volumen se pierde"
+          ]
+        },
+        {
+          "label": "Backup",
+          "leaves": [
+            "AWS no crea snapshots automáticos por ti",
+            "Borrar un snapshot no siempre baja la factura"
+          ]
+        },
+        {
+          "label": "Detach",
+          "leaves": [
+            "Desmontar en caliente exige desmontar antes",
+            "El disco raíz no se puede desmontar sin detener la instancia",
+            "Un Force Detach puede dañar el sistema de archivos"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "El volumen desmontado sigue en la factura",
+            "st1 y sc1 rinden mal con I/O aleatorio pequeño"
+          ]
+        }
+      ]
+    }
+  ]
+}

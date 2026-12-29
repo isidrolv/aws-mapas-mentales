@@ -1,0 +1,103 @@
+{
+  "lang": "es",
+  "title": "AWS Organizations",
+  "subtitle": "Ancla mental: muchas cuentas, una gobernanza y una factura",
+  "footer": "Fuentes: AWS Organizations User Guide (qué es, características, SCPs, facturación y precios), consultada el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Estructura",
+          "leaves": [
+            "Agrupa cuentas en OUs",
+            "Crea cuentas por API, CLI o SDK",
+            "Facturación consolidada en una sola"
+          ]
+        },
+        {
+          "label": "Políticas",
+          "leaves": [
+            "SCPs limitan el máximo permiso posible",
+            "No otorgan permisos por sí mismas",
+            "RCPs protegen el uso de recursos"
+          ]
+        },
+        {
+          "label": "Servicios integrados",
+          "leaves": [
+            "GuardDuty, Config y CloudTrail centralizados",
+            "Compartir recursos con AWS RAM",
+            "Delegar administración a cuentas"
+          ]
+        },
+        {
+          "label": "Alcance de SCPs",
+          "leaves": [
+            "Solo afectan a cuentas miembro",
+            "No afectan a la management account",
+            "Tampoco a roles service-linked"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Gobierno a escala",
+          "leaves": [
+            "Políticas por OU, no cuenta a cuenta",
+            "CloudTrail que miembros no pueden apagar"
+          ]
+        },
+        {
+          "label": "Coste y visión",
+          "leaves": [
+            "Una factura para toda la organización",
+            "Gratis: pagas solo los recursos"
+          ]
+        },
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Root también queda limitado por SCP",
+            "Acceso central para el equipo de seguridad"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Riesgo de bloqueo",
+          "leaves": [
+            "Una SCP mal puesta puede dejarte fuera",
+            "Prueba en OUs pequeñas primero",
+            "Quitar FullAWSAccess sin sustituto rompe todo"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Management account paga todo el uso",
+            "La factura no refleja tus OUs",
+            "Desactivar SCPs pierde los adjuntos previos"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "SCPs exigen todas las funciones activadas",
+            "No sustituyen a las políticas IAM",
+            "Sin efecto en usuarios externos a la org"
+          ]
+        }
+      ]
+    }
+  ]
+}

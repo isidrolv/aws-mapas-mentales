@@ -1,0 +1,123 @@
+{
+  "lang": "es",
+  "title": "Amazon DynamoDB",
+  "subtitle": "Ancla mental: NoSQL serverless que responde en un dígito de ms",
+  "footer": "Fuentes: DynamoDB Developer Guide (componentes, cuotas, TTL) y páginas de producto y precios de Amazon DynamoDB (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Datos",
+          "leaves": [
+            "Tablas, elementos y atributos sin esquema fijo",
+            "Clave simple o compuesta (hash y sort)",
+            "Atributos anidados hasta 32 niveles"
+          ]
+        },
+        {
+          "label": "Índices",
+          "leaves": [
+            "Hasta 20 GSI y 5 LSI por tabla",
+            "GSI: otra clave; LSI: misma partición",
+            "Se actualizan solos con cada escritura"
+          ]
+        },
+        {
+          "label": "Capacidad",
+          "leaves": [
+            "On-demand: escala solo, sin provisionar",
+            "Provisioned: RCU y WCU que eliges por segundo",
+            "RCU: 4 KB por unidad; WCU: 1 KB por unidad"
+          ]
+        },
+        {
+          "label": "Streams y TTL",
+          "leaves": [
+            "Streams guarda cambios durante 24 horas",
+            "TTL borra lo caducado en pocos días",
+            "Ese borrado no consume capacidad de escritura"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "40.000 RCU y 40.000 WCU por tabla por defecto",
+            "2.500 tablas por cuenta y región",
+            "Sin límite práctico de tamaño de tabla"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Milisegundos con un solo dígito, a toda escala",
+            "Sin arranques en frío: recursos al instante"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Sin nodos, parches ni ventanas de mantenimiento",
+            "Abarca picos de tráfico sin preparativos"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas por petición; cero sin actividad",
+            "Reserved: hasta 77 % menos a 3 años",
+            "Free tier: 25 RCU/WCU y 25 GB al mes"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Streams activa Lambda con cada cambio",
+            "Global tables: multi-región activo-activo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Modelo",
+          "leaves": [
+            "Proyectas máximo 100 atributos en índices",
+            "Cada patrón de consulta pide su índice"
+          ]
+        },
+        {
+          "label": "Capacidad",
+          "leaves": [
+            "Provisioned: pagas lo reservado aunque no lo uses",
+            "Reducir provisionado: 27 veces por día"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Cada lectura de Streams se factura aparte",
+            "Standard-IA abarata GB, pero encarece peticiones"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "La consistencia fuerte duplica el coste de lectura",
+            "Global tables: cada escritura replicada se paga"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS CodeArtifact",
+  "subtitle": "Ancla mental: el almacén de paquetes de tu organización",
+  "footer": "Fuentes: Página de producto de AWS CodeArtifact (beneficios y casos de uso), consultada el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Gestión de paquetes segura y gestionada",
+            "Almacena y comparte entre cuentas",
+            "Sin montar servidor de artefactos"
+          ]
+        },
+        {
+          "label": "Repositorios públicos",
+          "leaves": [
+            "Proxy de npm Registry, Maven Central, PyPI y NuGet",
+            "Descarga paquetes públicos a demanda"
+          ]
+        },
+        {
+          "label": "Paquetes privados",
+          "leaves": [
+            "Publica paquetes privados de tu org",
+            "Repositorio central para toda la empresa",
+            "Comparte entre cuentas con permisos"
+          ]
+        },
+        {
+          "label": "Gobierno",
+          "leaves": [
+            "Flujos de aprobación con API y EventBridge",
+            "Visibilidad de uso con CloudTrail",
+            "Seguridad con IAM en cada paquete"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Pagas por paquetes almacenados",
+            "También por peticiones y datos salidos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Menos trabajo",
+          "leaves": [
+            "Sin infraestructura de repos que mantener",
+            "Niveles de acceso por equipo y por build"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "CodeBuild tira dependencias de aquí",
+            "Publica versiones nuevas desde tus builds"
+          ]
+        },
+        {
+          "label": "Auditoría",
+          "leaves": [
+            "Trazas de quién usó cada paquete",
+            "Aprobaciones antes de usar versiones"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Almacenamiento, peticiones y salida se cobran",
+            "Cada org grande debe vigilar el volumen"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Los formatos de repos tienen lista cerrada",
+            "El proxy público depende de terceros"
+          ]
+        },
+        {
+          "label": "Complejidad",
+          "leaves": [
+            "Configurar dominios y repos lleva pasos",
+            "EventBridge y API para aprobaciones: código"
+          ]
+        }
+      ]
+    }
+  ]
+}

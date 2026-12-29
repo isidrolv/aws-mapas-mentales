@@ -1,0 +1,113 @@
+{
+  "lang": "es",
+  "title": "AWS IAM Identity Center",
+  "subtitle": "Ancla mental: un solo inicio de sesión para tus cuentas y apps de trabajo",
+  "footer": "Fuentes: AWS IAM Identity Center User Guide (qué es, instancias, orígenes de identidad, sesiones y cuotas) y AWS IAM Identity Center FAQs (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué hace",
+          "leaves": [
+            "SSO para usuarios de trabajo en cuentas y apps",
+            "Antes se llamaba AWS Single Sign-On",
+            "Portal de acceso para elegir cuentas y roles"
+          ]
+        },
+        {
+          "label": "Instancias",
+          "leaves": [
+            "Instancia de organización: en la cuenta de administración",
+            "Instancia de cuenta: solo para apps en una cuenta",
+            "Solo la de organización da acceso multicuenta"
+          ]
+        },
+        {
+          "label": "Orígenes",
+          "leaves": [
+            "El directorio propio es el origen por defecto",
+            "IdP externo como Okta o Entra ID usa SAML y SCIM",
+            "Admite hasta 3 IdP externos por instancia"
+          ]
+        },
+        {
+          "label": "Cuotas",
+          "leaves": [
+            "Hasta 1.000.000 de usuarios y 100.000 grupos",
+            "Hasta 7.000 cuentas y 7.000 aplicaciones",
+            "Hasta 6 Regiones por instancia replicada",
+            "Una instancia de Identity Center por cuenta"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Una federación",
+          "leaves": [
+            "Configuras la federación una vez para toda la organización",
+            "Un único certificado SAML que mantener"
+          ]
+        },
+        {
+          "label": "Acceso central",
+          "leaves": [
+            "Asignas permisos por grupo a muchas cuentas",
+            "El usuario elige el rol menos privilegiado en el portal",
+            "Acceso a cuentas por consola, CLI o portal web"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "IAM Identity Center no tiene coste adicional",
+            "El portal muestra solo cuentas y apps asignadas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Alcance",
+          "leaves": [
+            "No es un directorio para consumidores de tus apps",
+            "Las instancias de cuenta no dan acceso multicuenta",
+            "No reemplaza a IAM: los permisos siguen en IAM"
+          ]
+        },
+        {
+          "label": "Orígenes",
+          "leaves": [
+            "Solo un origen de identidad por organización",
+            "Cambiar de origen tiene consideraciones y pasos",
+            "Simple AD (SAMBA4) no vale como origen de identidad",
+            "IdP externo: máximo 1 en Región opt-in replicada"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Los permisos se entregan como roles IAM por cuenta",
+            "Las APIs tienen límites de 20 TPS por instancia",
+            "Solo 15 asignaciones asíncronas pendientes a la vez"
+          ]
+        },
+        {
+          "label": "Dependencias",
+          "leaves": [
+            "Conectar AD on-premises exige AD Connector o Managed AD",
+            "La clave KMS propia solo vale en instancia de organización"
+          ]
+        }
+      ]
+    }
+  ]
+}

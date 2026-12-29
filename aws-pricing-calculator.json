@@ -1,0 +1,97 @@
+{
+  "lang": "es",
+  "title": "AWS Pricing Calculator",
+  "subtitle": "Ancla mental: prueba tu arquitectura antes de pagarla",
+  "footer": "Fuentes: AWS Pricing Calculator User Guide (What is AWS Pricing Calculator) (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué hace",
+          "leaves": [
+            "Herramienta web gratuita de estimación",
+            "Estima costes antes de crear recursos",
+            "Coste inicial, mensual y anual por servicio"
+          ]
+        },
+        {
+          "label": "Estimaciones",
+          "leaves": [
+            "Agrupa servicios según tu arquitectura",
+            "Muestra el cálculo detrás de cada precio",
+            "Precios que salen del Price List API",
+            "Enlace guardado en servidores de AWS"
+          ]
+        },
+        {
+          "label": "Trabajo",
+          "leaves": [
+            "Se usa en calculator.aws, sin instalar",
+            "Exporta los resultados a CSV o PDF",
+            "Comparte el enlace con tu equipo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Planificación",
+          "leaves": [
+            "Modela soluciones antes de construirlas",
+            "Explora el precio de cada servicio",
+            "Planifica el gasto antes de desplegar"
+          ]
+        },
+        {
+          "label": "Claridad",
+          "leaves": [
+            "Cada número enseña su cálculo",
+            "Encuentra oportunidades de ahorro",
+            "Vista por servicio o grupos de servicios"
+          ]
+        },
+        {
+          "label": "Decisiones",
+          "leaves": [
+            "Compara opciones antes de decidir",
+            "Sirve sin experiencia previa en AWS",
+            "Útil para presupuestar proyectos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Límites",
+          "leaves": [
+            "Solo estima lo que tú introduces",
+            "No incluye los impuestos aplicables",
+            "Ante discrepancia, manda el precio web"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Es una estimación, no una promesa de precio",
+            "El coste real depende de tu uso real"
+          ]
+        },
+        {
+          "label": "Enlaces compartidos",
+          "leaves": [
+            "Los enlaces de estimaciones guardadas son públicos",
+            "Cada cambio requiere generar un enlace nuevo"
+          ]
+        }
+      ]
+    }
+  ]
+}

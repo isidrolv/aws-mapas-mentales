@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28",
+  "title": "Design System: Infografías en mapa mental",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Papel Crema", "canonical": "#fbf8f0", "tonalRamp": ["oklch(25% 0.03 85)", "oklch(35% 0.035 85)", "oklch(45% 0.04 85)", "oklch(55% 0.045 85)", "oklch(65% 0.045 85)", "oklch(75% 0.04 85)", "oklch(85% 0.035 85)", "oklch(97% 0.015 85)"] },
+      "desk": { "role": "neutral", "displayName": "Mesa de Escritorio", "canonical": "#e6e0d1" },
+      "card-paper": { "role": "neutral", "displayName": "Ficha", "canonical": "#fffdf6" },
+      "paper-line": { "role": "neutral", "displayName": "Línea de Cuaderno", "canonical": "#c8dbed" },
+      "margin-red": { "role": "neutral", "displayName": "Margen Rojo", "canonical": "#f0a39a" },
+      "ink": { "role": "neutral", "displayName": "Tinta de Pluma", "canonical": "#2d2a32", "tonalRamp": ["oklch(12% 0.01 300)", "oklch(22% 0.015 300)", "oklch(30% 0.02 300)", "oklch(40% 0.02 300)", "oklch(52% 0.018 300)", "oklch(64% 0.015 300)", "oklch(78% 0.01 300)", "oklch(92% 0.005 300)"] },
+      "ink-soft": { "role": "neutral", "displayName": "Tinta Suave", "canonical": "#5b5566" },
+      "accent-link": { "role": "primary", "displayName": "Azul Tinta", "canonical": "#2f6fb2", "tonalRamp": ["oklch(25% 0.06 255)", "oklch(35% 0.09 255)", "oklch(45% 0.12 255)", "oklch(55% 0.14 255)", "oklch(65% 0.13 255)", "oklch(75% 0.10 255)", "oklch(85% 0.07 255)", "oklch(93% 0.03 255)"] },
+      "accent-link-hover": { "role": "primary", "displayName": "Azul Tinta Oscuro", "canonical": "#174a7d" },
+      "marker": { "role": "primary", "displayName": "Amarillo Marcador", "canonical": "#ffd84d", "tonalRamp": ["oklch(30% 0.06 95)", "oklch(42% 0.09 95)", "oklch(54% 0.12 95)", "oklch(66% 0.15 95)", "oklch(76% 0.16 95)", "oklch(86% 0.17 95)", "oklch(92% 0.14 95)", "oklch(96% 0.08 95)"] },
+      "marker-soft": { "role": "primary", "displayName": "Amarillo Marcador Suave", "canonical": "#ffe58a" },
+      "branch-blue": { "role": "secondary", "displayName": "Azul Propiedades", "canonical": "#2f6fe4", "tonalRamp": ["oklch(25% 0.08 262)", "oklch(35% 0.13 262)", "oklch(45% 0.17 262)", "oklch(55% 0.20 262)", "oklch(65% 0.17 262)", "oklch(75% 0.13 262)", "oklch(85% 0.08 262)", "oklch(94% 0.03 262)"] },
+      "branch-blue-ink": { "role": "secondary", "displayName": "Trazo Azul Propiedades", "canonical": "#1d4eb3" },
+      "branch-blue-tint": { "role": "secondary", "displayName": "Tinte Azul Propiedades", "canonical": "#e2ebff" },
+      "branch-green": { "role": "secondary", "displayName": "Verde Ventajas", "canonical": "#1f9d55", "tonalRamp": ["oklch(22% 0.06 150)", "oklch(32% 0.09 150)", "oklch(42% 0.12 150)", "oklch(55% 0.15 150)", "oklch(65% 0.14 150)", "oklch(75% 0.11 150)", "oklch(85% 0.07 150)", "oklch(93% 0.03 150)"] },
+      "branch-green-ink": { "role": "secondary", "displayName": "Trazo Verde Ventajas", "canonical": "#15743a" },
+      "branch-green-tint": { "role": "secondary", "displayName": "Tinte Verde Ventajas", "canonical": "#d9f3e2" },
+      "branch-red": { "role": "secondary", "displayName": "Rojo Desventajas", "canonical": "#dc3b30", "tonalRamp": ["oklch(25% 0.08 28)", "oklch(35% 0.12 28)", "oklch(45% 0.16 28)", "oklch(55% 0.20 28)", "oklch(65% 0.17 28)", "oklch(75% 0.12 28)", "oklch(85% 0.07 28)", "oklch(93% 0.03 28)"] },
+      "branch-red-ink": { "role": "secondary", "displayName": "Trazo Rojo Desventajas", "canonical": "#a1261c" },
+      "branch-red-tint": { "role": "secondary", "displayName": "Tinte Rojo Desventajas", "canonical": "#ffe1dc" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Título del índice y, a 60px, nodo central de los mapas." },
+      "headline": { "displayName": "Headline", "purpose": "Ramas principales del mapa." },
+      "title": { "displayName": "Title", "purpose": "Títulos de tarjeta en el índice." },
+      "body": { "displayName": "Body", "purpose": "Textos del índice, medida máxima 72ch." },
+      "detail": { "displayName": "Detail", "purpose": "Detalles de nivel 3 en los mapas." },
+      "label": { "displayName": "Label", "purpose": "Metadatos y notas secundarias." }
+    },
+    "shadows": [
+      { "name": "sheet-ambient", "value": "0 8px 26px rgba(60,45,20,.25)", "purpose": "La hoja del mapa flota sobre la mesa; desaparece al exportar o imprimir." },
+      { "name": "card-rest", "value": "0 3px 12px rgba(43,43,43,.12)", "purpose": "Presencia sutil de las tarjetas del índice." },
+      { "name": "card-hover", "value": "0 12px 26px rgba(43,43,43,.16)", "purpose": "La tarjeta se levanta al pasar el ratón, junto a translateY(-4px)." },
+      { "name": "toolbar-ambient", "value": "0 2px 10px rgba(60,45,20,.12)", "purpose": "Separación mínima de la barra de herramientas." }
+    ],
+    "motion": [
+      { "name": "sheet-enter", "value": "aparecer 250ms ease-out", "purpose": "Aparición suave de la hoja al cargar; desactivada con prefers-reduced-motion." },
+      { "name": "hover-lift", "value": "transform 180ms ease-out, box-shadow 180ms ease-out", "purpose": "Elevación de tarjetas al pasar el ratón." },
+      { "name": "button-hover", "value": "background 150ms ease-out", "purpose": "Cambio de fondo en botones y controles." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal (Abrir mapa): marcador amarillo con borde de tinta y radios asimétricos.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Abrir mapa</button>",
+      "css": ".ds-btn-primary { font-family: \"Patrick Hand\", \"Comic Sans MS\", cursive; font-size: 20px; background: #ffe58a; color: #2d2a32; border: 2px solid #3a3a35; border-radius: 12px 16px 10px 15px; padding: 3px 18px; cursor: pointer; transition: background .15s ease-out; } .ds-btn-primary:hover { background: #ffd94f; } .ds-btn-primary:focus-visible { outline: 3px solid #2f6fb2; outline-offset: 3px; }"
+    },
+    {
+      "name": "Toolbar Control",
+      "kind": "button",
+      "description": "Botón pequeño de la barra de herramientas del mapa (zoom, ajustar, imprimir).",
+      "html": "<button class=\"ds-control\" type=\"button\">Ajustar</button>",
+      "css": ".ds-control { font-family: \"Patrick Hand\", \"Comic Sans MS\", cursive; font-size: 19px; background: #fffdf6; color: #2d2a32; border: 2px solid #3a3a35; border-radius: 10px 14px 9px 13px; padding: 1px 12px; cursor: pointer; transition: background .15s ease-out; } .ds-control:hover { background: #ffe58a; } .ds-control:focus-visible { outline: 3px solid #2f6fb2; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "nav",
+      "refersTo": "link",
+      "description": "Enlace Azul Tinta con subrayado grueso y offset amplio.",
+      "html": "<a class=\"ds-link\" href=\"#\">Descargar PNG</a>",
+      "css": ".ds-link { font-family: \"Patrick Hand\", \"Comic Sans MS\", cursive; font-size: 20px; color: #2f6fb2; text-decoration-thickness: 2px; text-underline-offset: 3px; } .ds-link:hover { color: #174a7d; } .ds-link:focus-visible { outline: 3px solid #2f6fb2; outline-offset: 4px; border-radius: 6px; }"
+    },
+    {
+      "name": "Infographic Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Tarjeta del índice con vista previa, título Caveat y acciones; se eleva al pasar el ratón.",
+      "html": "<article class=\"ds-card\"><h3 class=\"ds-card-title\">AWS Transit Gateway</h3><p class=\"ds-card-meta\">3 ramas · 11 subramas · 30 detalles</p></article>",
+      "css": ".ds-card { background: #fffdf6; border: 2px solid #3a3a35; border-radius: 14px 18px 12px 20px; box-shadow: 0 3px 12px rgba(43,43,43,.12); padding: 18px 22px; max-width: 320px; transition: transform .18s ease-out, box-shadow .18s ease-out; } .ds-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(43,43,43,.16); } .ds-card-title { font-family: \"Caveat\", cursive; font-size: 40px; line-height: 1.1; margin: 0 0 8px; color: #1d1d1b; } .ds-card-meta { font-family: \"Patrick Hand\", cursive; color: #5c5c55; font-size: 16px; margin: 0; }"
+    },
+    {
+      "name": "Legend Chip",
+      "kind": "chip",
+      "description": "Punto orgánico coloreado por rama con etiqueta; explica el código de colores.",
+      "html": "<span class=\"ds-chip\"><span class=\"ds-chip-dot\"></span>Propiedades</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 7px; font-family: \"Patrick Hand\", cursive; font-size: 18px; color: #2d2a32; } .ds-chip-dot { width: 13px; height: 13px; border-radius: 52% 46% 55% 45%; border: 1.5px solid #3a3a35; background: #5b8fd4; display: inline-block; }"
+    },
+    {
+      "name": "Map Root Node",
+      "kind": "custom",
+      "description": "Nodo central del mapa: amarillo marcador, Caveat y subtítulo con el ancla mental.",
+      "html": "<div class=\"ds-root\">AWS WAF vs. AWS Shield<span class=\"ds-root-sub\">Ancla mental: WAF filtra solicitudes; Shield protege contra DDoS</span></div>",
+      "css": ".ds-root { display: flex; flex-direction: column; align-items: center; text-align: center; background: #ffd84d; color: #2d2a32; border: 3px solid #2d2a32; border-radius: 18px 22px 16px 24px; padding: 26px 40px 30px; font-family: \"Caveat\", cursive; font-weight: 700; font-size: 44px; line-height: 1.05; max-width: 420px; } .ds-root-sub { margin-top: 12px; font-family: \"Patrick Hand\", cursive; font-weight: 400; font-size: 20px; line-height: 1.15; }"
+    },
+    {
+      "name": "Map Branch Node",
+      "kind": "custom",
+      "description": "Rama principal: relleno del color de rama, texto blanco en Caveat.",
+      "html": "<div class=\"ds-branch\">Propiedades</div>",
+      "css": ".ds-branch { background: #2f6fe4; color: #fff; font-family: \"Caveat\", cursive; font-weight: 700; font-size: 32px; line-height: 1; border: 2.5px solid #1d4eb3; border-radius: 12px 16px 10px 14px; padding: 12px 22px; text-align: center; max-width: 240px; }"
+    },
+    {
+      "name": "Map Group and Leaf",
+      "kind": "custom",
+      "description": "Subrama con tinte de rama y detalle de nivel 3 con punto orgánico.",
+      "html": "<div class=\"ds-group\">Reglas flexibles</div><div class=\"ds-leaf\">Bloquea inyección SQL y XSS mediante reglas</div>",
+      "css": ".ds-group { background: #e2ebff; color: #2d2a32; border: 2px solid #2f6fe4; border-radius: 12px 16px 10px 14px; padding: 10px 14px; font-family: \"Patrick Hand\", cursive; font-size: 24px; line-height: 1.1; text-align: center; max-width: 252px; margin-bottom: 10px; } .ds-leaf { display: flex; align-items: flex-start; gap: 10px; font-family: \"Patrick Hand\", cursive; font-size: 22px; line-height: 1.2; color: #2d2a32; max-width: 300px; } .ds-leaf::before { content: \"\"; flex: 0 0 13px; width: 13px; height: 13px; margin-top: .42em; border-radius: 55% 45% 50% 50%; background: #2f6fe4; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Cuaderno de Campo",
+    "overview": "Apuntes de campo de quien explora AWS: un cuaderno abierto, con líneas azules, margen rojo, marcadores de colores y una idea ancla por página. El ambiente es cálido, didáctico, artesanal, ordenado y sobrio: la personalidad está en el trazo manual, no en el ruido visual ni en lo lúdico por sí mismo.\n\nHay dos superficies que comparten el mismo mundo: el índice (galería de tarjetas con vistas previas) y las páginas de mapa (la hoja de cuaderno a pantalla completa, con su barra de herramientas). Todo lo que se dibuje nuevo debe parecer hecho con el mismo rotulador sobre el mismo papel.",
+    "keyCharacteristics": [
+      "Papel crema con líneas azules y margen rojo como lienzo constante.",
+      "Amarillo marcador solo para el nodo central y las acciones primarias.",
+      "Contornos irregulares: radios asimétricos en CSS y trazo SVG con ruido en los mapas.",
+      "Sombras ambientales suaves con desplazamiento; nunca bloques duros ni halos.",
+      "Anti-referencias confirmadas: estética corporativa e iconos planos; gradientes y neón."
+    ],
+    "rules": [
+      { "name": "The Marker-Only Rule", "body": "El amarillo marcador pertenece al nodo central y a las acciones primarias. Las ramas y los enlaces nunca lo usan como color propio.", "section": "colors" },
+      { "name": "The Color-with-Meaning Rule", "body": "Azul = Propiedades, Verde = Ventajas, Rojo = Desventajas, en todos los mapas y en la leyenda del índice. El color es vocabulario, no decoración.", "section": "colors" },
+      { "name": "The Two-Handwritings Rule", "body": "Solo Caveat y Patrick Hand. Nada de tipografías de sistema como voz visible: el fallback cursivo existe solo para el modo sin conexión.", "section": "typography" },
+      { "name": "The Offset-Shadow Rule", "body": "Toda sombra lleva desplazamiento vertical y desenfoque suave. Ninguna sombra de bloque duro ni resplandores sin offset.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do mantener el código azul/verde/rojo de las ramas en cualquier mapa nuevo.",
+      "Do usar sombras suaves con desplazamiento y anillos de foco azules de 3px.",
+      "Do seleccionar texto con fondo Amarillo Marcador Suave.",
+      "Do ocultar la barra de herramientas al exportar a PNG y al imprimir (horizontal).",
+      "Do escribir los textos en español y citar las fuentes en el pie de cada mapa."
+    ],
+    "donts": [
+      "Don't usar estética corporativa, iconos planos de librería ni tipografías de sistema como voz visible.",
+      "Don't usar gradientes, neón ni texto degradado.",
+      "Don't añadir un cuarto nivel de profundidad a los mapas.",
+      "Don't recortar contenido para igualar la altura de los lados del mapa: con tres ramas, un lado es más alto y está bien."
+    ]
+  }
+}

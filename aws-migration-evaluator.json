@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "Migration Evaluator",
+  "subtitle": "Ancla mental: compara costes para justificar una migración a AWS",
+  "footer": "Fuentes: AWS Prescriptive Guidance y https://aws.amazon.com/migration-evaluator/ (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Caso de negocio", "leaves": ["Construye un caso inicial basado en datos", "Compara costes locales con escenarios en AWS", "Apoya la planificación de una migración"]},
+      {"label": "Inventario local", "leaves": ["Puede importar inventario de herramientas existentes", "Ofrece un colector local sin agentes", "Recopila perfiles y uso de servidores"]},
+      {"label": "Opciones económicas", "leaves": ["Compara licencias propias con licencias incluidas", "Ayuda a dimensionar instancias según utilización", "Puede identificar recursos sobredimensionados"]},
+      {"label": "Resultados y asistencia", "leaves": ["Produce una comparación de coste de propiedad", "Incluye apoyo de especialistas de migración", "La evaluación se ofrece sin cargo"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Decisiones informadas", "leaves": ["Muestra varios escenarios de coste en la nube", "Ayuda a alinear objetivos técnicos y financieros"]},
+      {"label": "Datos reutilizables", "leaves": ["Admite inventarios existentes o recopilación nueva", "Permite exportar los datos recopilados"]},
+      {"label": "Evaluación inicial", "leaves": ["Ofrece una primera comparación de costes TCO", "Especialistas ayudan a construir el caso de negocio"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Alcance del análisis", "leaves": ["El análisis inicial evalúa servidores x86", "No modela directamente el coste de migración"]},
+      {"label": "Calidad del inventario", "leaves": ["La estimación depende de los datos disponibles", "Las suposiciones deben revisarse con el equipo"]},
+      {"label": "Estimación orientativa", "leaves": ["Un caso inicial no garantiza ahorros futuros", "No reemplaza una planificación detallada"]}
+    ]}
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "lang": "es",
+  "title": "EC2 Instance Store",
+  "subtitle": "Ancla mental: disco local del host que muere con la instancia",
+  "footer": "Fuentes: Amazon EC2 User Guide (Instance store temporary block storage for EC2 instances y Data persistence for Amazon EC2 instance store volumes) (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Naturaleza",
+          "leaves": [
+            "Almacenamiento de bloques efímero en el host",
+            "Discos físicos pegados a la máquina de la instancia",
+            "Se expone como bloques ephemeral0 a ephemeral23",
+            "Cada tipo de instancia decide tamaño y número de discos"
+          ]
+        },
+        {
+          "label": "Ciclo de vida",
+          "leaves": [
+            "Solo se monta al lanzar la instancia, no después",
+            "No se puede desmontar y mover a otra instancia",
+            "Existe solo mientras la instancia sigue en marcha"
+          ]
+        },
+        {
+          "label": "Persistencia",
+          "leaves": [
+            "Sobrevive a un reinicio de la instancia o del sistema",
+            "Al borrar, se hace con borrado criptográfico",
+            "No deja rastro al crear una AMI basada en EBS"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Sin cargo extra: va incluido en el precio de la instancia",
+            "El tipo de instancia define si existe o no"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "No añade ni un céntimo a la factura de la instancia",
+            "Ideal para cachés, buffers y trabajo intermedio"
+          ]
+        },
+        {
+          "label": "Rendimiento",
+          "leaves": [
+            "Local al host: sin red ni cola de EBS de por medio",
+            "Apta para datos que se replican en la flota",
+            "Conviene para sitios web equilibrados en varias instancias"
+          ]
+        },
+        {
+          "label": "Sencillez",
+          "leaves": [
+            "No hay que gestionar volúmenes separados ni snapshots",
+            "Listo para uso tras formatearlo y montarlo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Riesgo de pérdida",
+          "leaves": [
+            "Apagar la instancia borra sus datos para siempre",
+            "Un cambio de tipo de instancia pierde los datos",
+            "Si el disco falla, se pierde todo lo que tenía"
+          ]
+        },
+        {
+          "label": "Limitaciones",
+          "leaves": [
+            "No genera snapshots: no hay copia del dato",
+            "No sirve para datos que deben conservarse",
+            "Hay que copiar a EBS, S3 o EFS si quieres retenerlo"
+          ]
+        },
+        {
+          "label": "Tamaño fijo",
+          "leaves": [
+            "El tamaño viene fijado por el tipo de instancia",
+            "No todos los tipos de instancia la traen"
+          ]
+        }
+      ]
+    }
+  ]
+}

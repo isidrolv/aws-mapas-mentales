@@ -1,0 +1,108 @@
+{
+  "lang": "es",
+  "title": "AWS Migration Hub",
+  "subtitle": "Ancla mental: el panel que sigue todas tus migraciones",
+  "footer": "Fuentes: AWS Migration Hub User Guide (qué es, región de inicio y API de Home Region), AWS Migration Hub availability change y AWS Migration Hub pricing (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Panel único",
+          "leaves": [
+            "Un solo sitio para descubrir, planificar y seguir",
+            "Sigue el estado de cada migración de aplicación",
+            "Ve conexiones y estado de servidores y bases de datos"
+          ]
+        },
+        {
+          "label": "Agrupación",
+          "leaves": [
+            "Agrupa servidores en aplicaciones",
+            "Puedes agrupar antes o durante la migración"
+          ]
+        },
+        {
+          "label": "Región de inicio",
+          "leaves": [
+            "Guarda ahí los datos de seguimiento de migraciones",
+            "Debes elegirla antes de cualquier acción de escritura",
+            "Puedes migrar a cualquier otra región compatible"
+          ]
+        },
+        {
+          "label": "Herramientas conectadas",
+          "leaves": [
+            "Recibe estado de MGN y de AWS DMS",
+            "Conecta cada herramienta desde la consola"
+          ]
+        },
+        {
+          "label": "Funciones incluidas",
+          "leaves": [
+            "Strategy Recommendations y Orchestrator",
+            "Instancias EC2 recomendadas y Journeys",
+            "Refactor Spaces para refactorizar a microservicios"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin coste",
+          "leaves": [
+            "Gratis descubrir, planificar y seguir migraciones",
+            "Pagas solo las herramientas y recursos que uses"
+          ]
+        },
+        {
+          "label": "Visión de cartera",
+          "leaves": [
+            "Un estado único para muchas herramientas y regiones",
+            "Detecta pronto qué migración se retrasa"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Empieza a migrar sin inventario completo",
+            "Combina rehosting y migración de bases de datos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Retirada",
+          "leaves": [
+            "Cerrado a clientes nuevos desde el 7-nov-2025",
+            "Se retira el 31-mar-2027 con Application Discovery",
+            "AWS Transform es la alternativa recomendada"
+          ]
+        },
+        {
+          "label": "Región fija",
+          "leaves": [
+            "Las escrituras desde otra región se rechazan",
+            "Cambiarla exige borrar y recrear el control"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Solo refleja el estado de herramientas conectadas",
+            "No ejecuta la migración: es un panel de control",
+            "Refactor Spaces sí se cobra por entorno y petición"
+          ]
+        }
+      ]
+    }
+  ]
+}

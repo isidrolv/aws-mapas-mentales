@@ -1,0 +1,112 @@
+{
+  "lang": "es",
+  "title": "AWS AppConfig",
+  "subtitle": "Ancla mental: cambia el comportamiento sin redesplegar código",
+  "footer": "Fuentes: AWS AppConfig User Guide (What is AWS AppConfig?, funcionamiento, beneficios, experimentación y precios) y AWS General Reference (AppConfig, endpoints y cuotas) (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Cambia el comportamiento de apps sin redeploy",
+            "Funcionalidad de AWS Systems Manager",
+            "Bandera de función, config libre y ajustes de IA"
+          ]
+        },
+        {
+          "label": "Perfiles",
+          "leaves": [
+            "Banderas para lanzar funciones a ciertos usuarios",
+            "Config libre: cualquier formato que elijas",
+            "Config para modelos y prompts de IA"
+          ]
+        },
+        {
+          "label": "Fuentes",
+          "leaves": [
+            "Config en Parameter Store, Secrets o S3",
+            "Almacén propio de AppConfig disponible"
+          ]
+        },
+        {
+          "label": "Despliegue",
+          "leaves": [
+            "Estrategias de despliegue gradual en el tiempo",
+            "Validadores de sintaxis y semántica opcionales",
+            "Validación fallida: despliegue se revierte"
+          ]
+        },
+        {
+          "label": "Recuperación",
+          "leaves": [
+            "Agente local expone un endpoint con caché",
+            "Sin agente: llama a la API de AppConfigData",
+            "Cada recuperación de config es un evento medido"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Seguridad",
+          "leaves": [
+            "Rollback automático si salta una alarma",
+            "Monitorea con CloudWatch, Datadog o New Relic",
+            "Auditable con CloudTrail y cifrado con KMS",
+            "Control de acceso fino con políticas IAM"
+          ]
+        },
+        {
+          "label": "Velocidad",
+          "leaves": [
+            "Activa o apaga funciones sin tocar código",
+            "Sin rollbacks de despliegue para revertir",
+            "Menos ramas largas: desarrollo trunk-based"
+          ]
+        },
+        {
+          "label": "Experimentación",
+          "leaves": [
+            "Pruebas A/B con tráfico de producción",
+            "Expón la función poco a poco y mide el impacto",
+            "Funciona en EC2, Lambda, ECS y EKS"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Pagas por cada recuperación de configuración",
+            "Usa el agente para no pagar de más en retrieval"
+          ]
+        },
+        {
+          "label": "Modelo",
+          "leaves": [
+            "Apps, entornos, perfiles y despliegues que aprender",
+            "Los validadores son opcionales: configúralos",
+            "El agente es otro componente que mantener"
+          ]
+        },
+        {
+          "label": "Riesgo",
+          "leaves": [
+            "Sin alarmas configuradas no hay rollback auto",
+            "El despliegue gradual toma tiempo en completarse"
+          ]
+        }
+      ]
+    }
+  ]
+}

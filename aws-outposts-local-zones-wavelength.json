@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "AWS Outposts, Local Zones y Wavelength",
+  "subtitle": "Ancla mental: AWS se acerca: tu sala, tu ciudad o el 5G",
+  "footer": "Fuentes: Amazon EC2 User Guide (Regions and Zones), AWS Outposts User Guide (What is AWS Outposts), páginas de producto de AWS Outposts (avisos de fin de venta), AWS Wavelength Developer Guide (What is AWS Wavelength y Available Wavelength Zones) y Amazon ECS Developer Guide (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Outposts",
+          "leaves": [
+            "Racks de AWS dentro de tu centro de datos",
+            "AWS los opera como parte de una región",
+            "Mismas APIs y consola que la nube",
+            "Subredes con EC2, EBS, RDS, ECS y EKS"
+          ]
+        },
+        {
+          "label": "Local Zones",
+          "leaves": [
+            "Extensión de la región en tu ciudad",
+            "Internet y Direct Connect propios",
+            "Hay que habilitarla y crear subred"
+          ]
+        },
+        {
+          "label": "Wavelength",
+          "leaves": [
+            "Zona dentro del datacenter del operador",
+            "Cómputo en el borde 5G del carrier",
+            "Carrier gateway: entrada y salida móvil"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Latencia",
+          "leaves": [
+            "Outposts: proceso junto a tus datos",
+            "Local Zones: baja latencia local",
+            "Wavelength: ultrabaja para 5G"
+          ]
+        },
+        {
+          "label": "Continuidad AWS",
+          "leaves": [
+            "Servicios y APIs estándar de AWS",
+            "La misma VPC se extiende a la zona",
+            "Todo se gestiona desde la región"
+          ]
+        },
+        {
+          "label": "Cuándo usarlas",
+          "leaves": [
+            "Outposts: datos que no salen del sitio",
+            "Local Zones: usuarios en una ciudad",
+            "Wavelength: apps para móviles 5G"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Disponibilidad",
+          "leaves": [
+            "Wavelength: solo 5 zonas, 3 regiones",
+            "Local Zones: pocas ciudades por región",
+            "Outposts: sitio, potencia y capacidad"
+          ]
+        },
+        {
+          "label": "Catálogo recortado",
+          "leaves": [
+            "Solo un subconjunto de servicios AWS",
+            "Fargate no corre en ninguna de las tres",
+            "En Outposts varía según la región"
+          ]
+        },
+        {
+          "label": "Barreras de entrada",
+          "leaves": [
+            "Opt-in previo y subred específica",
+            "Carrier IP desde un border group",
+            "Outposts: plazo y pago por pedido"
+          ]
+        },
+        {
+          "label": "Fin de venta Outposts",
+          "leaves": [
+            "Servidores 1U/2U ya no se venden",
+            "Servers sin clientes nuevos: a racks",
+            "Racks Gen1 sin pedidos desde 2027"
+          ]
+        }
+      ]
+    }
+  ]
+}

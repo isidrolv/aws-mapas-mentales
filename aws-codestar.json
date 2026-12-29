@@ -1,0 +1,106 @@
+{
+  "lang": "es",
+  "title": "AWS CodeStar",
+  "subtitle": "Ancla mental: el quick-start de proyectos que ya no existe",
+  "footer": "Fuentes: AWS General Reference (Services in Full Shutdown), blog oficial de lanzamiento de AWS CodeStar y aviso de discontinuación, consultados el 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué era",
+          "leaves": [
+            "Interfaz unificada para proyectos en AWS",
+            "Plantillas para EC2, Beanstalk y Lambda",
+            "Cinco lenguajes: JS, Java, Python, Ruby, PHP",
+            "Pipeline CD con CodeCommit, Build y Deploy"
+          ]
+        },
+        {
+          "label": "Piezas",
+          "leaves": [
+            "Creaba repos, pipelines y builds por ti",
+            "Sample app lista para desplegar"
+          ]
+        },
+        {
+          "label": "Equipo",
+          "leaves": [
+            "Roles de equipo: owner, contributor, viewer",
+            "Políticas IAM configuradas automáticamente"
+          ]
+        },
+        {
+          "label": "Panel",
+          "leaves": [
+            "Dashboard: commits, builds y despliegues",
+            "Seguimiento con JIRA integrado"
+          ]
+        },
+        {
+          "label": "Estado",
+          "leaves": [
+            "Consola y proyectos nuevos: fin el 31-jul-2024",
+            "Los recursos creados siguen funcionando",
+            "Connections vive: hoy es CodeConnections"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Arranque",
+          "leaves": [
+            "Toolchain completa en minutos",
+            "Código de ejemplo para empezar ya"
+          ]
+        },
+        {
+          "label": "Coste del servicio",
+          "leaves": [
+            "CodeStar no cobraba una tarifa propia",
+            "Los recursos AWS desplegados sí se cobraban"
+          ]
+        },
+        {
+          "label": "Trabajo en equipo",
+          "leaves": [
+            "Roles de equipo listos para colaborar",
+            "Un panel para todo el ciclo"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Cerrado",
+          "leaves": [
+            "Ya no existe: no lo uses en proyectos",
+            "AWS sugería CodeCatalyst como sucesor"
+          ]
+        },
+        {
+          "label": "Restricciones",
+          "leaves": [
+            "Plantillas limitadas a cinco lenguajes",
+            "Pipelines fijos con los Code* de AWS"
+          ]
+        },
+        {
+          "label": "Legado",
+          "leaves": [
+            "Una guía anterior de CLF-C02 incluía CodeStar",
+            "No lo confundas con CodeConnections"
+          ]
+        }
+      ]
+    }
+  ]
+}

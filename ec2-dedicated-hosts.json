@@ -1,0 +1,122 @@
+{
+  "lang": "es",
+  "title": "EC2 Dedicated Hosts",
+  "subtitle": "Ancla mental: un servidor físico entero, solo para ti",
+  "footer": "Fuentes: EC2 User Guide (Dedicated Hosts: resumen, facturación, límites y cuotas) y guía de decisión de opciones de compra de EC2 (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Hardware",
+          "leaves": [
+            "Servidor físico íntegramente para tu cuenta",
+            "Ves sockets, núcleos y el ID del host",
+            "BYOL: licencias por socket, core o VM"
+          ]
+        },
+        {
+          "label": "Colocación",
+          "leaves": [
+            "Afinitad: tus instancias siguen en su host",
+            "1 tipo de instancia o varios de una familia",
+            "Cada instancia consume núcleos del host"
+          ]
+        },
+        {
+          "label": "Facturación",
+          "leaves": [
+            "Por segundo, mínimo 60 s, por host activo",
+            "El precio varía por familia y región",
+            "Se libera cuando quieres para dejar de pagar"
+          ]
+        },
+        {
+          "label": "Descuentos",
+          "leaves": [
+            "Reservas: hasta 70 % menos que On-Demand",
+            "Términos de 1 o 3 años, 3 formas de pago",
+            "Savings Plans también cubren estos hosts"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Se puede compartir entre cuentas",
+            "Recuperación automática si el host falla"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Licencias",
+          "leaves": [
+            "Usa tus licencias de Windows o SQL Server",
+            "Sin recargo por software bajo BYOL"
+          ]
+        },
+        {
+          "label": "Cumplimiento",
+          "leaves": [
+            "Aislamiento físico para requisitos normativos",
+            "Rendimiento más predecible sin contendedores"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "Decides qué instancias corren en cada host",
+            "Mueves instancias entre tus hosts"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Evitas las licencias incluidas en el precio EC2",
+            "La reserva fija el precio por 1 o 3 años"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Se paga el host completo aunque esté hueco",
+            "Sin Free Tier para Dedicated Hosts"
+          ]
+        },
+        {
+          "label": "Restricciones",
+          "leaves": [
+            "No admite instancias de Amazon RDS",
+            "Sin Capacity Reservations sobre el host",
+            "No se lanzan en placement groups"
+          ]
+        },
+        {
+          "label": "Comercial",
+          "leaves": [
+            "Con reserva, no lo liberas hasta fin de término",
+            "El descuento cubre familia, no tamaño de instancia"
+          ]
+        },
+        {
+          "label": "Cuota",
+          "leaves": [
+            "Cuota inicial de 0 hosts por familia",
+            "Solo cuentan como cuota los hosts en ejecución"
+          ]
+        }
+      ]
+    }
+  ]
+}

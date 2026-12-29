@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "Amazon Translate",
+  "subtitle": "Ancla mental: traducción neural a demanda, texto a texto",
+  "footer": "Fuentes: Amazon Translate Developer Guide (qué es, casos de uso) y página de precios de Amazon Translate, consultadas el 28 y 29-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Núcleo",
+          "leaves": [
+            "Traduce texto con tecnología de ML",
+            "Servicio de traducción a demanda",
+            "Trabaja con texto no estructurado"
+          ]
+        },
+        {
+          "label": "Idiomas",
+          "leaves": [
+            "Lista oficial de idiomas y códigos",
+            "Estándar: traducción en 75 idiomas"
+          ]
+        },
+        {
+          "label": "Contenido",
+          "leaves": [
+            "Traduce contenido interno y chats",
+            "Analiza feeds y noticias en muchos idiomas"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Con Comprehend: entidades y sentimiento",
+            "Con Transcribe y Polly: subtítulos hablados",
+            "Con S3, DynamoDB, Aurora y Redshift",
+            "Flujos con Lambda o con Glue"
+          ]
+        },
+        {
+          "label": "Búsqueda",
+          "leaves": [
+            "eDiscovery en muchos idiomas",
+            "Experiencias multilingües de usuario"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin compromiso",
+          "leaves": [
+            "Sin contratos ni mínimos de uso",
+            "Sin servidores que mantener"
+          ]
+        },
+        {
+          "label": "Simple",
+          "leaves": [
+            "API directa: pegas texto y listo",
+            "Idiomas listos para usar"
+          ]
+        },
+        {
+          "label": "Usos",
+          "leaves": [
+            "Chats y correos en el idioma del cliente",
+            "Actas, informes y artículos de soporte",
+            "Social media y noticias en masa"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Calidad",
+          "leaves": [
+            "Máquina, no humana: revisa lo crítico",
+            "El matiz exige revisión editorial"
+          ]
+        },
+        {
+          "label": "Alcance",
+          "leaves": [
+            "Solo pares de idiomas soportados",
+            "Los idiomas y códigos tienen lista propia"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Se factura por carácter, espacios incluidos",
+            "Free tier: 2 M de caracteres al mes, 12 meses"
+          ]
+        }
+      ]
+    }
+  ]
+}

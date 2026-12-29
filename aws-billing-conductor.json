@@ -1,0 +1,107 @@
+{
+  "lang": "es",
+  "title": "AWS Billing Conductor",
+  "subtitle": "Ancla mental: factura a medida sin tocar la real",
+  "footer": "Fuentes: AWS Billing Conductor User Guide (What is AWS Billing Conductor; Document history), AWS Billing Conductor API Reference, página AWS Billing Conductor Pricing y avisos What's new de AWS (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Facturación personalizada (pro forma)",
+            "Para partners y chargeback interno",
+            "Crea una segunda versión de tus costes"
+          ]
+        },
+        {
+          "label": "Piezas",
+          "leaves": [
+            "Grupos de facturación de cuentas",
+            "Planes y reglas de precios",
+            "Líneas propias: cargos y abonos",
+            "Marcados y descuentos globales o concretos"
+          ]
+        },
+        {
+          "label": "Costes pro forma",
+          "leaves": [
+            "No cambia la factura real de AWS",
+            "Se consultan con billing views",
+            "Viven aparte del coste facturable",
+            "Cuadran al emitirse la factura final"
+          ]
+        },
+        {
+          "label": "Estado 2026",
+          "leaves": [
+            "Servicio activo, sin aviso de cierre",
+            "Nuevas funciones lanzadas en 2026",
+            "Origen para billing views personalizadas"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Chargeback",
+          "leaves": [
+            "Reparte costes por equipo, filial o cliente",
+            "Muestra a cada cliente su tarifa acordada",
+            "Presupuestos sobre coste pro forma"
+          ]
+        },
+        {
+          "label": "Análisis",
+          "leaves": [
+            "Margen: tarifa aplicada contra real",
+            "Se analiza en Cost Explorer y el CUR",
+            "Informes de cobertura de RI y SP"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Grupos automáticos para cuentas indirectas",
+            "Avisos por email si cambia la configuración",
+            "Notificaciones con EventBridge"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Dos realidades",
+          "leaves": [
+            "El pro forma difiere de la factura real",
+            "Las cuentas del grupo solo ven pro forma"
+          ]
+        },
+        {
+          "label": "Complejidad",
+          "leaves": [
+            "Planes, reglas y líneas que configurar",
+            "Hay que vigilar altas y bajas de cuentas",
+            "Tiene cuotas y restricciones propias"
+          ]
+        },
+        {
+          "label": "Coste extra",
+          "leaves": [
+            "Los grupos estándar se cobran por cuenta",
+            "Plan propio de transfer: 50 USD/organización",
+            "La prueba gratis acabó el 31-may-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "lang": "es",
+  "title": "Amazon VPC",
+  "subtitle": "Ancla mental: tu propia red aislada dentro de AWS",
+  "footer": "Fuentes: Amazon VPC User Guide (qué es, cuotas, security groups, network ACLs) y página oficial de precios de Amazon VPC (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Estructura",
+          "leaves": [
+            "Red virtual aislada que defines por región",
+            "Subredes: una por zona de disponibilidad",
+            "200 subredes por VPC por defecto"
+          ]
+        },
+        {
+          "label": "Direcciones IP",
+          "leaves": [
+            "IPv4 e IPv6 para VPCs y subredes",
+            "BYOIP: trae tus propios rangos a AWS",
+            "5 bloques CIDR IPv4 por VPC, hasta 50"
+          ]
+        },
+        {
+          "label": "Enrutamiento",
+          "leaves": [
+            "Una tabla de rutas por subred",
+            "500 rutas estáticas por tabla, hasta 1.000",
+            "100 rutas propagadas por tabla, fijas"
+          ]
+        },
+        {
+          "label": "Firewalls",
+          "leaves": [
+            "Security groups: con estado, por recurso",
+            "NACL: sin estado, a nivel de subred",
+            "60 reglas por sentido en cada security group"
+          ]
+        },
+        {
+          "label": "Conectividad",
+          "leaves": [
+            "Gateways de internet, NAT y VPN",
+            "Endpoints privados hacia servicios AWS",
+            "Peering y Transit Gateway entre VPCs"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Control",
+          "leaves": [
+            "Redes aisladas por entorno: prod, dev, etc.",
+            "Subredes públicas y privadas a tu medida",
+            "Cada subred en su zona: resiste fallos de zona"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "La VPC en sí no tiene coste adicional",
+            "Security groups y NACLs son gratis"
+          ]
+        },
+        {
+          "label": "Observabilidad",
+          "leaves": [
+            "Flow logs registran el tráfico de tus interfaces",
+            "Traffic Mirroring copia tráfico a tus appliances"
+          ]
+        },
+        {
+          "label": "Compartir",
+          "leaves": [
+            "Subredes compartidas entre cuentas (hasta 100)",
+            "El dueño de la VPC ve las ENIs de los participantes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes",
+          "leaves": [
+            "NAT gateways, EIPs e IPAM se pagan aparte",
+            "IPs públicas IPv4 con cargo por dirección",
+            "Solo 5 EIPs por región por defecto"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "5 VPCs por región por defecto (ampliable)",
+            "20 reglas por sentido por NACL (hasta 40)",
+            "5 security groups por interface por defecto"
+          ]
+        },
+        {
+          "label": "Diseño",
+          "leaves": [
+            "Un solo IGW por VPC en todo momento",
+            "Sin estado: hay que permitir el retorno",
+            "CIDRs solapados: AWS los desaconseja"
+          ]
+        }
+      ]
+    }
+  ]
+}

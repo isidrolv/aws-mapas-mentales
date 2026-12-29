@@ -1,0 +1,105 @@
+{
+  "lang": "es",
+  "title": "AWS Batch",
+  "subtitle": "Ancla mental: lotes en cola, sin servidores que tocar",
+  "footer": "Fuentes: AWS Batch User Guide (What is AWS Batch, components y array jobs) y páginas oficiales de AWS Batch y sus precios (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Servicio gestionado de cómputo por lotes",
+            "Planifica, programa y ejecuta trabajos",
+            "Cargas de ML, simulación y analítica"
+          ]
+        },
+        {
+          "label": "Piezas",
+          "leaves": [
+            "Cola de trabajos con prioridades",
+            "Definición de trabajo: plano del contenedor",
+            "Fargate, EC2 o ECS Managed Instances",
+            "Planificación FIFO o fair-share"
+          ]
+        },
+        {
+          "label": "Trabajos array",
+          "leaves": [
+            "Un array lanza hasta 10.000 hijos",
+            "Hermanos con misma definición y vCPUs",
+            "Dependencias SEQUENTIAL o N_TO_N"
+          ]
+        },
+        {
+          "label": "Coste",
+          "leaves": [
+            "Sin coste extra: pagas los recursos",
+            "Vale con Spot, Savings Plans y RI"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Sin infraestructura",
+          "leaves": [
+            "Sin instalar software de gestión de lotes",
+            "Cientos de miles de trabajos sin servidores",
+            "Escala el cómputo según los trabajos"
+          ]
+        },
+        {
+          "label": "Optimización",
+          "leaves": [
+            "Reparte trabajos para bajar el coste",
+            "Colas de prioridad: lo urgente primero",
+            "Lanza y libera cómputo según demanda"
+          ]
+        },
+        {
+          "label": "Integración",
+          "leaves": [
+            "Sobre ECS, EKS, Fargate, EC2, SageMaker",
+            "Encola entrenamientos de SageMaker",
+            "Redes, roles IAM y VPC de AWS de serie"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Curva de aprendizaje",
+          "leaves": [
+            "Definiciones, colas y entornos que montar",
+            "Exige manejar contenedores, VPC e IAM",
+            "Prioridades y shares se ajustan a mano"
+          ]
+        },
+        {
+          "label": "Límites de uso",
+          "leaves": [
+            "Todo trabajo corre como contenedor",
+            "Pensado para lotes, no para servicios web",
+            "Entornos no gestionados: nodos a tu cargo"
+          ]
+        },
+        {
+          "label": "Coste oculto",
+          "leaves": [
+            "Mínimos de vCPU se pagan sin trabajos",
+            "Umbral de Spot bajo: lotes en espera"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "lang": "es",
+  "title": "AWS Amplify",
+  "subtitle": "Ancla mental: un push a Git y tu web viva en AWS",
+  "footer": "Fuentes: AWS Amplify User Guide (Getting started, conceptos clave y backends) y página de producto AWS Amplify (consultadas el 29-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Qué es",
+          "leaves": [
+            "Compila, publica y escala apps web en AWS",
+            "Detecta tu framework y monta el build",
+            "Hosting, base de datos y sign-in en una cuenta"
+          ]
+        },
+        {
+          "label": "Frontend",
+          "leaves": [
+            "18 frameworks: React, Next.js, Nuxt, Astro",
+            "Soporta SSR, streaming e imágenes optimizadas"
+          ]
+        },
+        {
+          "label": "Backend",
+          "leaves": [
+            "PostgreSQL gestionado por Amplify",
+            "Sign-in con Better Auth gestionado",
+            "Data API HTTPS compatible con PostgREST"
+          ]
+        },
+        {
+          "label": "Entornos",
+          "leaves": [
+            "preview y production desde el inicio",
+            "Entornos con URL, secrets e IAM propios",
+            "Cada entorno guarda su data en ramas propias"
+          ]
+        },
+        {
+          "label": "CI/CD",
+          "leaves": [
+            "Publica con cada push a GitHub o GitLab",
+            "También desde tu equipo con la CLI",
+            "Deployments inmutables con URL única",
+            "Vista previa de cada cambio antes de publicar"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Velocidad",
+          "leaves": [
+            "De código a URL viva en menos de un minuto",
+            "Redespliegue en segundos tras cada cambio",
+            "Rollback de un paso si algo se rompe"
+          ]
+        },
+        {
+          "label": "Sin fricción",
+          "leaves": [
+            "Sin CloudFormation, CDK ni JSON de IAM",
+            "IAM y credenciales gestionados por Amplify",
+            "Integraciones vía variables de entorno"
+          ]
+        },
+        {
+          "label": "Escala",
+          "leaves": [
+            "Crece en la infraestructura AWS sin migrar",
+            "Conecta S3, Aurora DSQL o Bedrock"
+          ]
+        },
+        {
+          "label": "Equipo",
+          "leaves": [
+            "Invita al equipo sin coste extra",
+            "Tope de gasto configurable"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Repositorios",
+          "leaves": [
+            "Solo GitHub y GitLab: ni Bitbucket",
+            "Sin repo: solo despliegue local con CLI"
+          ]
+        },
+        {
+          "label": "Backend",
+          "leaves": [
+            "Un solo backend por app, sin más",
+            "El push a Git no crea el backend",
+            "Borrar la app borra también el backend"
+          ]
+        },
+        {
+          "label": "Control",
+          "leaves": [
+            "La infra se genera desde tu código",
+            "Menos control fino que un IaC explícito"
+          ]
+        },
+        {
+          "label": "Precio",
+          "leaves": [
+            "Precio por plan, no el pago por uso clásico",
+            "El plan cubre hosting, backend y equipo"
+          ]
+        }
+      ]
+    }
+  ]
+}

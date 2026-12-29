@@ -1,0 +1,115 @@
+{
+  "lang": "es",
+  "title": "Amazon S3 Intelligent-Tiering",
+  "subtitle": "Ancla mental: S3 que rebaja solo el precio, nunca el acceso",
+  "footer": "Fuentes: Amazon S3 User Guide (Managing storage costs with Amazon S3 Intelligent-Tiering y How S3 Intelligent-Tiering works), Amazon S3 storage classes y Amazon S3 Pricing (consultadas el 28-dic-2026).",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Niveles automáticos",
+          "leaves": [
+            "Frequent Access: nivel inicial al cargar el objeto",
+            "A los 30 días sin acceso, baja a Infrequent Access",
+            "A los 90 días, baja a Archive Instant Access"
+          ]
+        },
+        {
+          "label": "Niveles opcionales",
+          "leaves": [
+            "Archive Access: tras 90 días; recupera en 3 a 5 horas",
+            "Deep Archive Access: tras 180 días; recupera en 12 horas",
+            "Ambos requieren RestoreObject antes de leer"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Sin duración mínima ni coste de transición entre niveles",
+            "Objetos menores de 128 KB no se vigilan ni se mueven",
+            "Los menores de 128 KB pagan siempre tarifa Frequent"
+          ]
+        },
+        {
+          "label": "Fiabilidad",
+          "leaves": [
+            "Durabilidad del 99,999999999 % (once nueves)",
+            "Disponibilidad diseñada del 99,9 % con SLA del 99 %"
+          ]
+        },
+        {
+          "label": "Costes",
+          "leaves": [
+            "Cada objeto paga un cargo mensual de vigilancia",
+            "Cero cargo de recuperación en ningún nivel"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Ahorro",
+          "leaves": [
+            "El nivel Infrequent ahorra hasta un 40 % de storage",
+            "El nivel Archive Instant ahorra hasta un 68 %",
+            "Deep Archive ahorra hasta un 95 % en datos fríos"
+          ]
+        },
+        {
+          "label": "Sin fricción",
+          "leaves": [
+            "El ahorro se aplica objeto a objeto sin tocar nada",
+            "Si el objeto vuelve a leerse, sube solo a Frequent",
+            "No exige crear reglas de S3 Lifecycle"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Puede ser la clase por defecto del bucket",
+            "Compatible con replicación, cifrado y Object Lock"
+          ]
+        },
+        {
+          "label": "Cero riesgo",
+          "leaves": [
+            "No hay que adivinar el patrón de acceso",
+            "Ahorro automático aunque el acceso cambie cada mes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Costes fijos",
+          "leaves": [
+            "El cargo de vigilancia se paga aunque el dato no se mueva",
+            "Miles de objetos vigilados suman en la factura"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "Con objetos pequeños no hay ahorro de tiering",
+            "Si se activan A o DA, el acceso pasa a ser asíncrono"
+          ]
+        },
+        {
+          "label": "Expectativas",
+          "leaves": [
+            "Con patrón fijo, una clase fija puede ser más barata",
+            "Si se lee a diario, pagas tarifa Frequent más vigilancia"
+          ]
+        }
+      ]
+    }
+  ]
+}

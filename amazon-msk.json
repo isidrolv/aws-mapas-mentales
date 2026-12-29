@@ -1,0 +1,114 @@
+{
+  "lang": "es",
+  "title": "Amazon MSK",
+  "subtitle": "Ancla mental: Kafka gestionado donde tú eliges brokers y zonas",
+  "footer": "Fuentes: Amazon MSK Developer Guide (qué es, clústeres, brokers, cuotas) y página de precios de Amazon MSK, consultadas el 28-dic-2026.",
+  "branches": [
+    {
+      "label": "Propiedades",
+      "color": "blue",
+      "groups": [
+        {
+          "label": "Clúster",
+          "leaves": [
+            "Mínimo 1 broker por zona de disponibilidad",
+            "Hasta 30 brokers por clúster (60 en modo KRaft)",
+            "Cada AZ usa su propia subred VPC del clúster"
+          ]
+        },
+        {
+          "label": "Brokers",
+          "leaves": [
+            "Dos tipos: brokers Standard y brokers Express",
+            "Storage de 1 GiB a 16.384 GiB por broker Standard",
+            "MSK Serverless: AWS gestiona los brokers por ti"
+          ]
+        },
+        {
+          "label": "Gestión",
+          "leaves": [
+            "AWS detecta fallos y sustituye brokers automáticamente",
+            "Reutiliza el storage del broker caído al recuperarse",
+            "Puedes sumar o quitar brokers, siempre múltiplo de AZ"
+          ]
+        },
+        {
+          "label": "Metadatos",
+          "leaves": [
+            "KRaft: controladores incluidos sin coste extra",
+            "ZooKeeper: el modo clásico para coordinar metadatos"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ventajas",
+      "color": "green",
+      "groups": [
+        {
+          "label": "Gestión",
+          "leaves": [
+            "Sin operar Kafka: AWS gestiona control y recuperación",
+            "Compatible con el ecosistema Apache Kafka sin cambios"
+          ]
+        },
+        {
+          "label": "Resiliencia",
+          "leaves": [
+            "Recuperación automática con mínima interrupción",
+            "Tras la recuperación, los brokers conservan su IP"
+          ]
+        },
+        {
+          "label": "Flexibilidad",
+          "leaves": [
+            "Escala el clúster sumando brokers sin migrar",
+            "Upgrade in situ de Standard a Express brokers"
+          ]
+        },
+        {
+          "label": "Ecosistema",
+          "leaves": [
+            "MSK Connect para conectar fuentes y destinos",
+            "MSK Replicator duplica datos entre clústeres y regiones"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Desventajas",
+      "color": "red",
+      "groups": [
+        {
+          "label": "Coste",
+          "leaves": [
+            "Standard: pagas hora de instancia y GB-mes de storage",
+            "Serverless: cobra por clúster, por partición y por GB",
+            "Cross-region: Replicator suma la transferencia de datos"
+          ]
+        },
+        {
+          "label": "Límites",
+          "leaves": [
+            "90 brokers por cuenta y región por defecto",
+            "Aumentar cuotas de brokers se pide en Service Quotas"
+          ]
+        },
+        {
+          "label": "Operación",
+          "leaves": [
+            "Tú creas los topics y gestionas productores y consumidores",
+            "Solo versiones de Apache Kafka soportadas por MSK"
+          ]
+        },
+        {
+          "label": "Zonas",
+          "leaves": [
+            "Los brokers viven en tu VPC: hay que planear subredes",
+            "Express brokers requieren 3 zonas de disponibilidad"
+          ]
+        }
+      ]
+    }
+  ]
+}

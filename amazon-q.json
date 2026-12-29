@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "title": "Amazon Q",
+  "subtitle": "Ancla mental: asistentes de IA para desarrollar y consultar datos",
+  "footer": "Fuentes: Amazon Q Developer y Q Business User Guides, https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html (29-dic-2026).",
+  "branches": [
+    {"label": "Propiedades", "color": "blue", "groups": [
+      {"label": "Q Developer", "leaves": ["Asistente de IA para crear y operar aplicaciones AWS", "Responde preguntas sobre servicios y buenas prácticas", "En el IDE ayuda a completar y mejorar código"]},
+      {"label": "Q Business", "leaves": ["Responde preguntas basadas en datos empresariales", "Puede incluir citas de las fuentes consultadas", "Respeta los permisos de acceso del usuario"]},
+      {"label": "Integración de datos", "leaves": ["Q Business admite conectores como S3 y SharePoint", "Puede generar resúmenes y ayudar con tareas", "Q Developer está construido sobre Amazon Bedrock"]},
+      {"label": "Disponibilidad actual", "leaves": ["Q Business ya no admite clientes nuevos", "En la consola AWS, Q Developer pasó a AWS assistant", "AWS anuncia fin de soporte de plugins IDE en 2027"]}
+    ]},
+    {"label": "Ventajas", "color": "green", "groups": [
+      {"label": "Ayuda al desarrollo", "leaves": ["Puede explicar y generar código en el IDE", "Ayuda a consultar documentación y recursos AWS"]},
+      {"label": "Consultas empresariales", "leaves": ["Busca respuestas en contenido de la organización", "Puede citar documentos usados para responder"]},
+      {"label": "Puntos de acceso", "leaves": ["Developer ofrece opciones gratuitas y de pago", "Business se integra con aplicaciones de trabajo"]}
+    ]},
+    {"label": "Desventajas", "color": "red", "groups": [
+      {"label": "Cambios de producto", "leaves": ["Q Business está cerrado a nuevas altas", "Los plugins IDE tienen fin de soporte anunciado"]},
+      {"label": "Fuentes y permisos", "leaves": ["Las respuestas empresariales dependen del contenido", "Hay que configurar conectores y permisos de usuario"]},
+      {"label": "Revisión humana", "leaves": ["Conviene comprobar las respuestas generadas", "El código sugerido necesita revisión y pruebas"]}
+    ]}
+  ]
+}
