@@ -2,7 +2,7 @@ site_name: "Mapas mentales de AWS"
 site_description: "Infografías handwritten de servicios de AWS: propiedades, ventajas y desventajas con fuentes oficiales."
 site_url: https://isidrolv.github.io/aws-mapas-mentales/
 theme:
-  name: material
+  variant: classic
   language: es
   features:
     - navigation.indexes
@@ -25,8 +25,7 @@ theme:
         icon: material/weather-sunny
         name: "Cambiar a modo claro"
 plugins:
-  - search:
-      lang: es
+  - search
 markdown_extensions:
   - admonition
   - attr_list

@@ -1,8 +1,8 @@
 # AGENTS.md
 
-Handwritten mind-map infographics (HTML and PNG), plus a MkDocs site with one Markdown page per map. Map text is in Spanish, like the existing maps.
+Handwritten mind-map infographics (HTML and PNG), plus a Zensical site with one Markdown page per map. Map text is in Spanish, like the existing maps.
 
-The collection has a small unittest suite and is intended for publication with MkDocs.
+The collection has a small unittest suite and is published with Zensical.
 
 ## Sources of truth
 
@@ -32,14 +32,13 @@ python tools/validate_maps.py     # validates every JSON and rebuilds every HTML
 python tools/build_index.py       # regenerates index.html (accordion + carousels)
 python tools/readme_tables.py     # regenerates the README tables and the map count
 python tools/gen_docs.py          # regenerates docs/ (one .md per map) and mkdocs.yml
-python -m mkdocs build --strict  # compiles the site into site/
-python -m mkdocs gh-deploy       # publishes to GitHub Pages (gh-pages branch)
+python -m zensical build --strict  # compiles the site into site/
 python -m unittest discover -s tests -v
 ```
 
 - These scripts refuse to run if any catalogued map is missing its `.json`, `.html` or `.png`.
 - The `.md` files under `docs/` are generated from the JSONs: edit the JSON, never the Markdown. `docs/mapas/` holds regenerated copies and is git-ignored.
-- The planned deployment builds from `main` and publishes the compiled site to `gh-pages`.
+- GitHub Actions builds from `main` and publishes the compiled site to GitHub Pages.
 
 ## Conventions
 

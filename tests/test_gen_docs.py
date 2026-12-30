@@ -1,11 +1,14 @@
 """Pruebas del generador de documentación sin tocar la colección real."""
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
@@ -35,6 +38,44 @@ def valid_spec(title):
 
 
 class DocumentationGeneratorTests(unittest.TestCase):
+    def test_generated_site_configuration_uses_zensical_classic_and_spanish_search(self):
+        cats = [("computo", "Cómputo", [("ejemplo", {"title": "Servicio: ejemplo"})])]
+        config = yaml.safe_load(gen_docs.mkdocs_yml(cats))
+        self.assertEqual(config["theme"].get("variant"), "classic")
+        self.assertNotEqual(config["theme"].get("name"), "material")
+        self.assertEqual(config["theme"]["language"], "es")
+        self.assertIn("search", config["plugins"])
+        self.assertEqual(config["nav"][1]["Cómputo"][1],
+                         {"Servicio: ejemplo": "computo/ejemplo.md"})
+
+    def test_generated_site_builds_with_zensical_and_indexes_spanish_content(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "ejemplo.png").write_bytes(b"png de prueba")
+            (root / "ejemplo.html").write_text("Mapa interactivo", encoding="utf-8")
+            spec = valid_spec("Servicio de ejemplo")
+            catalog = [("pruebas", "Pruebas", "Pruebas", ["ejemplo"])]
+            with (
+                patch.object(gen_docs, "ROOT", root),
+                patch.object(gen_docs, "DOCS", root / "docs"),
+                patch.object(gen_docs, "CATS", catalog),
+                patch.object(gen_docs, "check_complete", return_value=[]),
+                patch.object(gen_docs, "load_spec", return_value=spec),
+            ):
+                gen_docs.main()
+            built = subprocess.run(
+                [sys.executable, "-m", "zensical", "build", "--strict"],
+                cwd=root, capture_output=True, text=True, encoding="utf-8", errors="replace",
+            )
+            self.assertEqual(built.returncode, 0, built.stdout + built.stderr)
+            page = (root / "site" / "pruebas" / "ejemplo" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("Detalle Propiedades 0 primero", page)
+            self.assertIn("../../mapas/ejemplo.png", page)
+            index = json.loads((root / "site" / "search.json").read_text(encoding="utf-8"))
+            self.assertEqual(index["config"]["lang"], ["es"])
+            self.assertTrue(any(item["title"] == "Servicio de ejemplo" for item in index["items"]))
+            self.assertEqual((root / "site" / "mapas" / "ejemplo.png").read_bytes(), b"png de prueba")
+
     def test_existing_unmanaged_docs_are_preserved_and_assets_work_together(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -131,10 +172,19 @@ class DocumentationGeneratorTests(unittest.TestCase):
             snapshot = root / "sources" / "ec2-spot-instances.json"
             snapshot.parent.mkdir()
             snapshot.write_text(json.dumps(valid_spec("Spot")), encoding="utf-8")
+            builder = root / "build_mindmap.py"
+            builder.write_text(
+                "import json, pathlib, sys\n"
+                "spec = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))\n"
+                "pathlib.Path(sys.argv[3]).write_text(spec['title'], encoding='utf-8')\n"
+                "print('OK')\n",
+                encoding="utf-8",
+            )
             with (
                 patch.object(categorias, "ROOT", root),
                 patch.object(categorias, "SPOT_JSON", root / "missing.json"),
                 patch.object(validate_maps, "ROOT", root),
+                patch.object(validate_maps, "BUILD", builder),
                 patch.object(validate_maps, "all_slugs", return_value=["ec2-spot-instances"]),
                 patch.object(validate_maps, "check_complete", return_value=[]),
             ):

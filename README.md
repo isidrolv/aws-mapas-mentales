@@ -7,6 +7,8 @@ oficiales en el pie. Todas las afirmaciones técnicas proceden de la documentaci
 
 ## Ver las infografías
 
+Visita el sitio publicado en [Mapas mentales de AWS](https://isidrolv.github.io/aws-mapas-mentales/).
+
 Abre **`index.html`** en un navegador: incluye la introducción y las fichas agrupadas en un
 acordeón por categoría de AWS; cada categoría despliega un carrusel con sus fichas. Hay
 **154 mapas** en 13 categorías:
@@ -273,24 +275,25 @@ y los límites de contenido; `AGENTS.md` recoge las reglas de esta carpeta.
    python tools/gen_docs.py          # regenera docs/ (un .md por mapa) y mkdocs.yml
    ```
 
-## Documentación web (MkDocs)
+## Documentación web (Zensical)
 
 La carpeta `docs/` contiene **un Markdown por mapa**, generado desde su JSON con
 `tools/gen_docs.py` (título, ancla mental, las tres ramas con subramas y detalles, fuentes,
 PNG incrustado y enlace al mapa interactivo). `mkdocs.yml` se genera en el mismo paso, con la
-navegación por categorías.
+navegación por categorías; Zensical puede usar esta configuración existente.
 
 ```powershell
 python -m pip install -r requirements-docs.txt
 python tools/gen_docs.py     # genera docs/ y mkdocs.yml
-python -m mkdocs build --strict  # compila y comprueba el sitio en site/
-python -m mkdocs serve           # previsualiza en http://127.0.0.1:8000
-python -m mkdocs gh-deploy       # publica en GitHub Pages (rama gh-pages)
+python -m zensical build --strict  # compila y comprueba el sitio en site/
+python -m zensical serve           # previsualiza el sitio localmente
 python -m unittest discover -s tests -v
 ```
 
 Las copias de los PNG y de los HTML dentro de `docs/mapas/` se
 regeneran en cada ejecución y no se versionan (están en `.gitignore`); los `.md` sí.
+GitHub Actions ejecuta estas tareas y publica el sitio en GitHub Pages al recibir cambios en
+`main`; el flujo también puede iniciarse manualmente desde la pestaña **Actions**.
 
 ### Convenciones
 
@@ -305,4 +308,4 @@ regeneran en cada ejecución y no se versionan (están en `.gitignore`); los `.m
 
 - **Solo ver:** un navegador (con internet para las tipografías).
 - **Regenerar mapas:** Python 3, el skill `infografia-mapa-mental` y Edge o Chrome para el PNG.
-- **Compilar el sitio:** Python 3 y las dependencias de `requirements-docs.txt`.
+- **Compilar el sitio:** Python 3.11 o superior y las dependencias de `requirements-docs.txt`.

@@ -30,10 +30,10 @@ es la chuleta visual fiable que complementa a la documentación.
 
 ## Operating Context
 
-- Colección mantenida localmente y preparada para publicarse como sitio de GitHub Pages.
+- Colección mantenida localmente y publicada como sitio de GitHub Pages.
 - `index.html` es la puerta de entrada; cada mapa se abre como HTML con zoom o se comparte como PNG.
 - Los mapas se crean y regeneran con el skill `infografia-mapa-mental`;
-  el JSON es la fuente del contenido y MkDocs publica una página por mapa.
+  el JSON es la fuente del contenido y Zensical publica una página por mapa.
 - Para imprimir o guardar en PDF se usa el navegador, en orientación horizontal.
 
 ## Capabilities and Constraints

@@ -36,4 +36,4 @@ clave y cita las fuentes oficiales al pie.
 
 Estas páginas se generan con `python tools/gen_docs.py` a partir del JSON de cada
 mapa (la fuente de verdad del contenido). Si cambias un mapa, regenera la
-documentación y vuelve a compilar con `mkdocs build`.
+documentación y vuelve a compilar con `python -m zensical build --strict`.

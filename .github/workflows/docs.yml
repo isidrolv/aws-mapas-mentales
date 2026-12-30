@@ -1,0 +1,52 @@
+name: Publicar documentación
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener la colección
+        uses: actions/checkout@v7
+      - name: Preparar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Instalar Zensical
+        run: python -m pip install -r requirements-docs.txt
+      - name: Generar páginas y recursos
+        run: python tools/gen_docs.py
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v
+      - name: Compilar documentación
+        run: python -m zensical build --strict
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v6
+      - name: Preparar artefacto
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar sitio
+        id: deployment
+        uses: actions/deploy-pages@v5

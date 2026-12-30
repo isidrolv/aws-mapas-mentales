@@ -99,7 +99,7 @@ def home(cats):
         "",
         "Estas páginas se generan con `python tools/gen_docs.py` a partir del JSON de cada",
         "mapa (la fuente de verdad del contenido). Si cambias un mapa, regenera la",
-        "documentación y vuelve a compilar con `mkdocs build`.",
+        "documentación y vuelve a compilar con `python -m zensical build --strict`.",
         "",
     ]
     return "\n".join(out)
@@ -111,7 +111,7 @@ def mkdocs_yml(cats):
         f"site_description: {q('Infografías handwritten de servicios de AWS: propiedades, ventajas y desventajas con fuentes oficiales.')}",
         f"site_url: {SITE_URL}",
         "theme:",
-        "  name: material",
+        "  variant: classic",
         "  language: es",
         "  features:",
         "    - navigation.indexes",
@@ -134,8 +134,7 @@ def mkdocs_yml(cats):
         "        icon: material/weather-sunny",
         f"        name: {q('Cambiar a modo claro')}",
         "plugins:",
-        "  - search:",
-        "      lang: es",
+        "  - search",
         "markdown_extensions:",
         "  - admonition",
         "  - attr_list",
